@@ -1,451 +1,7 @@
 {
- "generated_at": "2026-12-07T17:28:12+05:30",
- "generated_display": "07 Dec 2026, 05:28 PM IST",
+ "generated_at": "2026-12-08T19:06:53+05:30",
+ "generated_display": "08 Dec 2026, 07:06 PM IST",
  "open": [
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
-   "name": "Encube Ethicals",
-   "open_date": "2026-12-03",
-   "close_date": "2026-12-07",
-   "ipo_date_text": "3 to 7 Dec, 2026",
-   "listing_date": "Thu, Dec 10, 2026",
-   "face_value": "₹ 1 per share",
-   "issue_type": "Bookbuilding IPO",
-   "sale_type": "OFS only",
-   "listing_at": "BSE, NSE",
-   "type": "Mainboard",
-   "lot_size": 22,
-   "price_band": "₹625 to ₹657",
-   "price_high": 657.0,
-   "issue_size_cr": 2830.79,
-   "min_application": {
-    "label": "Retail (Min)",
-    "lots": 1,
-    "shares": 22,
-    "amount": 14454.0
-   },
-   "financials": {
-    "periods": [
-     "30 Sep 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      3107.9,
-      2792.1,
-      2300.1,
-      1871.8
-     ],
-     "Total Income": [
-      1091.9,
-      1911.8,
-      1369.0,
-      1098.2
-     ],
-     "Profit After Tax": [
-      280.3,
-      436.7,
-      249.6,
-      156.1
-     ],
-     "EBITDA": [
-      410.5,
-      663.3,
-      452.1,
-      297.6
-     ],
-     "NET Worth": [
-      null,
-      1953.6,
-      1512.8,
-      1258.4
-     ],
-     "Reserves and Surplus": [
-      2151.1,
-      1915.2,
-      1495.2,
-      1243.4
-     ],
-     "Total Borrowing": [
-      213.2,
-      221.7,
-      230.5,
-      228.1
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [],
-   "kpis": {
-    "ROE": "13.70%",
-    "ROCE": "17.69%",
-    "Debt/Equity": "0.11",
-    "RoNW": "13.42%",
-    "PAT Margin": "26.33%",
-    "EBITDA Margin": "38.56%",
-    "NAV": "73.27",
-    "P/B (x)": "8.97"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "14.32",
-     "post": "18.38"
-    },
-    "P/E (x)": {
-     "pre": "45.88",
-     "post": "35.75"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹20,033.65 Cr.",
-     "post": "₹20,033.65 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 12,
-    "May Apply": 1,
-    "Neutral": 1,
-    "Avoid": 0
-   },
-   "legal_name": "Encube Ethicals Ltd.",
-   "about": [
-    "Incorporated on September 7, 1995 as Encube Ethicals Private Limited, Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. Global Generics, Global Contract Development and Manufacturing Organisation (“Global CDMO”) and India Branded Formulations. The Company’s product portfolio includes a wide range of non-sterile topical formulations such as creams, lotions, gels, pastes, solutions, non-aerosol sprays, transdermal patches and hormone products. Its Global Generics business develops, manufactures and commercialises generic topical pharmaceutical products, primarily for the US market. Its Global CDMO business provides formulation development and manufacturing services to pharmaceutical companies, while its India Branded Formulations business focuses on branded topical products, including the Soframycin brand.",
-    "The Company operates an integrated business model supported by research and development, manufacturing, quality management and supply chain capabilities. It has two manufacturing facilities located in Goa and Indore, with an aggregate installed capacity of 21,384 metric tonnes as of September 30, 2026. Its manufacturing facilities have approvals from 11 regulatory authorities, including the USFDA, EU GMP, Japan PMDA, Health Canada, Brazil ANVISA and TGA Australia. The Company also operates the Encube Advanced Research Centre in Palava, Mumbai, which is approved by the USFDA and supports formulation development, analytical research and advanced drug delivery systems.",
-    "The Company has established a presence in international markets through its Global Generics and Global CDMO businesses, serving over 160 pharmaceutical companies across 50 countries through its CDMO operations. Its India Branded Formulations business is supported by a distribution network comprising over 500,000 retailers and more than 2,500 distributors. The Company has also developed a portfolio of generic topical products for regulated markets, with 54 ANDAs commercialised cumulatively as of September 30, 2026.",
-    "As of September 30, 2026, the Company had 1,815 permanent employees, including personnel across production and operations, quality control and assurance, research and development, supply chain, human resources, administration and other functions. In addition, it engaged 1,183 factory workers and 164 third-party field force personnel."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Integrated R&D and Manufacturing Capabilities.",
-     "Strong Position in the US Topical Generics Market.",
-     "Strong Quality and Regulatory Compliance Track Record.",
-     "Established Brand Portfolio and Pan-India Distribution Network.",
-     "Long-Standing Relationships with Global Pharmaceutical Customers.",
-     "Large-Scale Manufacturing Infrastructure with Global Regulatory Approvals.",
-     "Established Global Presence in Complex Topical and Transdermal Formulations.",
-     "Diversified Business Model Across Global Generics, CDMO and India Branded Formulations."
-    ]
-   },
-   "strengths": [
-    "Integrated R&D and Manufacturing Capabilities.",
-    "Strong Position in the US Topical Generics Market.",
-    "Strong Quality and Regulatory Compliance Track Record.",
-    "Established Brand Portfolio and Pan-India Distribution Network.",
-    "Long-Standing Relationships with Global Pharmaceutical Customers.",
-    "Large-Scale Manufacturing Infrastructure with Global Regulatory Approvals.",
-    "Established Global Presence in Complex Topical and Transdermal Formulations.",
-    "Diversified Business Model Across Global Generics, CDMO and India Branded Formulations."
-   ],
-   "status": "open",
-   "day_label": "Closes today",
-   "subscription": {
-    "as_of": "Dec 07, 2026 13:00",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 5.53
-     },
-     {
-      "category": "Non Institutional",
-      "times": 41.36
-     },
-     {
-      "category": "Retail Individual",
-      "times": 4.77
-     },
-     {
-      "category": "Employee Reservations",
-      "times": 4.09
-     }
-    ],
-    "total": 12.79
-   },
-   "gmp": {
-    "gmp": 230.0,
-    "gmp_pct": null,
-    "est_listing": null,
-    "updated": "7 Dec 2026",
-    "trend": "↑"
-   },
-   "ipowatch_url": "https://www.ipowatch.in/encube-ethicals-ipo-details/",
-   "insights": {
-    "metrics": [
-     "FY26 income ₹1,911.8 Cr",
-     "PAT ₹436.7 Cr",
-     "PAT margin 26.3%",
-     "Income +40% YoY",
-     "PAT +75% YoY",
-     "Post-issue P/E 35.8x"
-    ],
-    "flags": [
-     {
-      "tone": "good",
-      "text": "Strong growth: income +40%, profit +75%"
-     },
-     {
-      "tone": "good",
-      "text": "Profit up 3 years in a row"
-     }
-    ],
-    "partial": "Period to 30 Sep 2026: income ₹1,091.9 Cr, PAT ₹280.3 Cr (part-year, not compared)"
-   },
-   "business_news": [
-    {
-     "title": "Encube Ethicals Limited Stock () - Quote Bombay S.E.",
-     "source": "www.marketscreener.com",
-     "date": "06 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMnJJMmEtTnh0VW11dWxlLVBkUDlhRmdhWDdOV0s0ckp5Z1gzWkQ4Vm40QVUzaTZRQ0NwWHAxcWN5dmw3YllObVU5S1J5cExJN0RSQ0xBZTgySk8ydUQ3NC1vRmo3SDBqSXlVZ3FsMWNPWXpRQmdrc3ZpZXk1UmN4RnRuWQ?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Encube Ethicals director Mehul Shah buys sea-facing Juhu apartment for over INR 100 crore",
-     "source": "PropNewsTime",
-     "date": "11 Aug 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOHc1YkFKYTg4aU1QenFjc0YzRGY1TFQtQWV1aHA5akpzN1JFaWRmcFBsUG9QRFhETThzcW9mSUVYX25JWmY4eVZNMGY2QzVFc3pjRzQxS0dWZ2Q3aUNSbDZyQXUyWnVUczhraGVHa05xc0VJQlJROXZ6UTlDZXRzeEtpOWFvekZBUmJJWGNtWWlIZkU2SF9aT0F0ckdvSUVJQlhUbEYxR3BEZ0tYZWhQbUVjOG15TEJfTDdRemVjNDdTbmExYkllRERYbWx4cklVbzBxTGlVdUs?oc=5",
-     "tone": ""
-    }
-   ],
-   "news": [
-    {
-     "title": "Encube Ethicals IPO Subscription Status Day 3: Radhakishan Damani-Backed Issue Booked Over 18 Times on Final Day",
-     "source": "Kotak Neo",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0JHR00wS09iMDF0bDVFOUpDakZkVEt6TEhwU3hLZG9fLUJFVjYtZ3lxTHhpQ3NOMmZacVlaRlBUS0RHcFhkdHFvYTI0ZjVPTVRsV2V0Zlp3OW9lMUFFVVZJckN1cGlxWm55T1BDZ3RqUVRMMVkzWlprcFA1OXVLZg?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Encube Ethicals IPO subscribed 35.81 times so far on Day 3: Check allotment date and steps",
-     "source": "Upstox",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWFFNa2E3M0t4X3JDaEVlclZPNmwwYVlSSFJRNjNTZDZuYmNhNjlySTR3Qk5IbUtnVE1XQnU4VzN4aTdlQ1FBWEVZeDRseUpHaWMzbWFaUUcwRlNfdWxKWFVYN2tGckZNQjNHU3RFelI1bVJtcFF4UTUtQmpqY1ljTC1JUmJoTGFHSG1oRnVtVnVSRUgycUJrc1JpeFVKbjg5aVI2bE5nZDNkM1EtWTRCV01OanZZQk5TLWdhbU11dE5RaXhNTXpvYll4dlVaQ3RETE90RjhkRlMtbUthYUE?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Encube Ethicals IPO booked 8x so far on Day 3; QIBs, retail investors lead demand",
-     "source": "Moneycontrol.com",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNi1kOHhLYTg2dHQ2MFRNUGJjdTRhTHp4RHFpbjc0alluaGdBWWNUMkRtWmZKaFBMaG9EbUMyLUpxOXJ0R0w0dmllanVQYmZTMUZheml2UnRVc1RrZWQxRU9JX2ZNYUs5ZWRxLW1nVDlwS25HYmZEOEo5R0EwZVNpa2RwME8tVWlEczVRaDRENUJlb0FiMFRsdHdoN0dwVTFjeXhsUDhpNFo4Q3BnNllHQVRKUmNBWGg1TlZ2VjN4dlVCZzJpcUJkOTlXeDNhQk83YVU4akxfONIB3AFBVV95cUxNUWNRNlZPN2E1MndTemJmdzZjQ3RHNlAxMURlVmVZdGVQaWNVNkI0TEtfRDFOQU16ZzRncUlwam1XYy1iVWMwa2NyVW9mTFkzSHZ5VDlKbU1iT0Y5RzgxR3N3M1BORUEwc3E4QUxpQXJqSmpvSHlFVUhZNWlBXzRMVkZZaDNRX1BFZXNYYTRkVU1qbjJiU3AzRzF0RWFSbHFIeEtkczJaTl9IYUN6Z3M5RDRLZE83YzNtVTJ4UHE4WEZvcXJhM1dSS284LVdDUjBOaHY0SjdJc2t0V2tR?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "encube ethicals"
-  },
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/vishwas-refoils-consumer-ipo/3230/",
-   "name": "Vishwas Refoils & Consumer",
-   "open_date": "2026-12-03",
-   "close_date": "2026-12-07",
-   "ipo_date_text": "3 to 7 Dec, 2026",
-   "listing_date": "Thu, Dec 10, 2026",
-   "face_value": "₹ 10 per share",
-   "issue_type": "Bookbuilding IPO",
-   "sale_type": "Fresh capital only",
-   "listing_at": "BSE SME",
-   "type": "SME",
-   "lot_size": 1600,
-   "price_band": "₹85 to ₹90",
-   "price_high": 90.0,
-   "issue_size_cr": 25.78,
-   "min_application": {
-    "label": "Individual investors (IND) (Min)",
-    "lots": 2,
-    "shares": 3200,
-    "amount": 288000.0
-   },
-   "financials": {
-    "periods": [
-     "30 Jun 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      29.6,
-      28.56,
-      20.06,
-      15.02
-     ],
-     "Total Income": [
-      62.06,
-      310.27,
-      237.3,
-      79.79
-     ],
-     "Profit After Tax": [
-      0.71,
-      5.06,
-      2.74,
-      0.73
-     ],
-     "EBITDA": [
-      1.24,
-      7.74,
-      4.55,
-      1.3
-     ],
-     "NET Worth": [
-      15.74,
-      3.87,
-      6.95,
-      15.04
-     ],
-     "Reserves and Surplus": [
-      9.09,
-      8.38,
-      2.76,
-      0.73
-     ],
-     "Total Borrowing": [
-      10.44,
-      10.79,
-      9.95,
-      8.47
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "To fund capital expenditure for setting up new facility for refining edible oil",
-     "amount_cr": 19.3
-    },
-    {
-     "object": "General corporate purposes",
-     "amount_cr": null
-    }
-   ],
-   "kpis": {
-    "ROE": "4.61%",
-    "ROCE": "4.27%",
-    "Debt/Equity": "0.66",
-    "RoNW": "4.61%",
-    "PAT Margin": "1.15%",
-    "EBITDA Margin": "2.00%",
-    "NAV": "23.59",
-    "P/B (x)": "3.82"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "7.56",
-     "post": "2.98"
-    },
-    "P/E (x)": {
-     "pre": "11.9",
-     "post": "30.2"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹60.17 Cr.",
-     "post": "₹85.94 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 0,
-    "May Apply": 0,
-    "Neutral": 0,
-    "Avoid": 0
-   },
-   "legal_name": "Vishwas Refoils & Consumer Ltd.",
-   "about": [
-    "Incorporated on March 18, 2023, Vishwas Refoils & Consumer Limited, is engaged in the processing, manufacturing, and packaging of edible oils. Its product range includes refined palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean, and rice bran oils, along with filtered mustard oil and mild mustard oil. The company sells these products under its own brand, “ Vishwas ”, in various packaging formats, including pouches, bottles, jars, and tins. It also supplies edible oils in bulk to food processing businesses that require large quantities. Its products are used by households and businesses, including bakeries, snack manufacturers, hotels, restaurants, and caterers."
-   ],
-   "about_lists": {
-    "Business Model": [
-     "Processing and value addition of refined edible oils",
-     "Manufacturing of filtered mustard oil (kachi ghani) and filtered mild mustard oil",
-     "Trading of Edible Oil.",
-     "Established supply and distribution network: The company has developed a supply chain covering the procurement, processing, packaging, and distribution of edible oils.",
-     "Strong regional presence: It has established itself in the Gujarat edible oil market, particularly in Saurashtra and Ahmedabad.",
-     "Diversified customer base: Its customers include wholesalers, food processing companies, bakeries, and snack manufacturers.",
-     "Multiple product formats: The company offers edible oils in various pack sizes and formats, including bulk, allowing it to meet diverse customer requirements.",
-     "Own brand: Products are sold under the “Vishwas” brand, helping the company build recognition in its target markets."
-    ]
-   },
-   "strengths": [],
-   "status": "open",
-   "day_label": "Closes today",
-   "subscription": {
-    "as_of": "Dec 07, 2026 14:59",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 2.76
-     },
-     {
-      "category": "Non Institutional",
-      "times": 15.62
-     },
-     {
-      "category": "Retail Individual",
-      "times": 6.75
-     }
-    ],
-    "total": 7.64
-   },
-   "gmp": {
-    "gmp": 1.0,
-    "gmp_pct": null,
-    "est_listing": null,
-    "updated": "7 Dec 2026",
-    "trend": "↑"
-   },
-   "ipowatch_url": "https://www.ipowatch.in/vishwas-refoils-consumer-ipo-details/",
-   "insights": {
-    "metrics": [
-     "FY26 income ₹310.3 Cr",
-     "PAT ₹5.1 Cr",
-     "PAT margin 1.1%",
-     "Income +31% YoY",
-     "PAT +85% YoY",
-     "Post-issue P/E 30.2x"
-    ],
-    "flags": [
-     {
-      "tone": "good",
-      "text": "Strong growth: income +31%, profit +85%"
-     },
-     {
-      "tone": "good",
-      "text": "Profit up 3 years in a row"
-     }
-    ],
-    "partial": "Period to 30 Jun 2026: income ₹62.1 Cr, PAT ₹0.7 Cr (part-year, not compared)"
-   },
-   "business_news": [
-    {
-     "title": "From a Local Oil Trading Business to a Rs 300 Crore Company: Vishwas Refoils Charts Its Next Phase of Growth",
-     "source": "Mid-Day",
-     "date": "13 Nov 2026",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUzg5TjhSRW5QVFI5RjZtUjJpeVB1bGU2djZIOXd6cFh3YjhfckJpTDhQandSQU1HUHZCRFM5NmVjNnZ0bmpQZ01VYm4xNFRtTmtQSms0emp4VzRQWEluMkZsMDZUVllWTUEtalBUR2s2T0NOdFAxdDdTSkNyaFlZMV91UXlQUjJWR2o5dGJwcDJmdy1MMUNtbnlmN3VxT2RqbHQ4cldSUlY0RmJjaXJ5SFF1RkFrbU9GRXE5TFBVRU5MM1RORTM5dmhhWjdoS3RyUmhSd2ZydDh1MXdjRzAzUUlleUs5YjlxQ3c?oc=5",
-     "tone": ""
-    }
-   ],
-   "news": [
-    {
-     "title": "Vishwas Refoils & Consumer IPO Day 3: Subscribed 5.11x; Retail demand surges to 4.52x",
-     "source": "scanx.trade",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUC1WeWY2WXFvc2pmMFItZ1ZJZHFDLTQtZGF2ajl2VHRnTHRvSHVBMXlFYzR1dThJR3MtTUJNWXV3amYwNUx4ajVWN2szLUl3Ni1xVFVxbl9Hd2hicnZVekRSOEFLeVdEbXBSZXFVV01CeVFaWUJFUmFRNTF3OGt4aFdtMkF2bFRhQWFQR01ERklsNkhXUDhkb0JIRWZnQ3dMcmdsX2ZMajV0Zi1VQm05VFhwU3c3ZjRITktrVUV2MWZzMjA4T1ZPYTlBV2ItcjgtWl9WRGdR?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Vishwas Refoils & Consumer IPO Allotment Status: 3.60x Subscribed, Check Online",
-     "source": "Univest",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNDZnQVNHUU1ZTlhOS2tsckRMNWpEWTZwOXpGRG91UzlnU3kzWHM1ekFJQnZWN2ZpM25GU1JoQUhxMTI3WWdXajdIS21ZUmtBRzh3VFpkTmwxUlA5UUJNRUkyaWxVYVZaVWprbEFBRlBZMERaclBhRGF4SkpmWUMyUXprYnoxd3hNcmNN?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Vishwas Refoils & Consumer IPO Subscription Status Day 2: Issue Subscribed 3.60 Times",
-     "source": "HDFC Sky",
-     "date": "04 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOHR2QW5GbkpveVZHTFhVX2haOW5qa0tQelhXbXlnLVd5RWFERVVGaTBUUEthLUJKMmZBekVJYVVKVTVUbWhBcDJnb29hQ1VLZ2pfWVc2ejVRV2xlYnNlSnFQTUw0OFlMdkQxQzVucmd0WmNyUGdtOTlkUGFUQ3lnR0FMcmZ1UQ?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "vishwas refoils consumer"
-  },
   {
    "chittorgarh_url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
    "name": "Integris Medtech",
@@ -576,31 +132,31 @@
    "about_lists": {},
    "strengths": [],
    "status": "open",
-   "day_label": "Closes tomorrow",
+   "day_label": "Closes today",
    "subscription": {
-    "as_of": "Dec 07, 2026 16:59",
+    "as_of": "Dec 08, 2026 17:53",
     "rows": [
      {
       "category": "Qualified Institutional",
-      "times": 0.01
+      "times": 1.52
      },
      {
       "category": "Non Institutional",
-      "times": 0.29
+      "times": 2.85
      },
      {
       "category": "Retail Individual",
-      "times": 0.78
+      "times": 2.0
      }
     ],
-    "total": 0.23
+    "total": 1.97
    },
    "gmp": {
-    "gmp": 10.0,
+    "gmp": 6.0,
     "gmp_pct": null,
     "est_listing": null,
-    "updated": "7 Dec 2026",
-    "trend": "↓"
+    "updated": "8 Dec 2026",
+    "trend": "↑"
    },
    "ipowatch_url": "https://www.ipowatch.in/integris-medtech-ipo-details/",
    "insights": {
@@ -652,24 +208,24 @@
    ],
    "news": [
     {
-     "title": "Integris Medtech IPO: Debt Reduction, Business Expansion and Earnings Risks",
-     "source": "Dalal Street Investment Journal",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ05BWldSRkRBWDNkMXFwcWRrVXF3TGRmejMwVU9kdUNlZUtZRVgyUW1xRXZ2dDVrUFM5RVp2aC0ydVBmZGk0YWpsVDhfWHJTendiUkVqODlTNWVndGR2eDRIQkdmSjRsR0dKOFp2VWRDODh6QTNza1hIMC1kb3ZwQ3VlbnAtdFRuOE9LaWVZVmxRcHZMeFV0MWpYaHFQbzJaOUtKWV9EcjVscDF4WWpnU2RtRXRJZlZlUm9ubzBBYw?oc=5",
-     "tone": "good"
-    },
-    {
-     "title": "Integris Medtech IPO 16% subscribed by Day 2, led by strong retail interest",
-     "source": "FlipItMoney",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORWJoeUY2ZmdteC1YSndNX3dYazVuUnNkb3Y0VTFLamtQWHN6WFhnWEV4OU9tNy1FSXZlc3ZJMXpqV2pteXQ3dF90di1NYTVYLXY1S24yZDNjd29SNUlvM0Y2d29nNjFjd1hHakdqY2JlX0tHaDBkcXhNZmJDc1U2QTd1R1RXNl80ZFpIcEZMejdPQnUyRl9jQVFEOHFXS3JRWmc?oc=5",
+     "title": "Integris MedTech IPO Subscribed Nearly 2 Times on Last Day",
+     "source": "Rediff MoneyWiz",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHBJWHRIQUlJaHdSVjdZVzhZZDBMY1M1TktCWE5yeFZHc2laNThCZkdjVzBGOUJpd3ZWOTFSSkh2NUV2QUlwVVRKdlhnSVh6N3dKaWszcW9NdzkzTlM2dm93WjAzbV96ZGljVnJ3SUVKRUp4UDV5RDJLai0wM21vcVdHZWdGNWFWSVJLV2JYVUppVkFBd1hYWDR6b3FWQkEtUWNMRWdIN0NPLWlQU1hV0gG0AUFVX3lxTFBJTE0zRHlGekNMYXJ2VE5rMmVqWlFhSzR2WVZmZ0k0Qy1GMV9hdHJRUEZQZUpXMWg1OW5oMWVyS0laUTlTVEFQZTE5UTVILXRWY1Yyb1NSTmQ4M0FmaEZFcWU3b2UyLTc0TVBFQjVLcDBpaTQ0ZFprT05fVER6Umd5Qm1vZmJXS3p1S180bUFlZkVGdG1UWHR6aHlOTzVSR3VjRGxuQmFqVEJHdXR3bXRSTVZ3WQ?oc=5",
      "tone": ""
     },
     {
-     "title": "Integris Medtech IPO subscribed 16% on Day 2 so far; retail investors drive demand",
-     "source": "Moneycontrol.com",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3d5TFFaTk9UaHgtbWlzUFZ5bHNTeG9xWmROWHlQd1BxenJxZy1PR3VqU3ByV0VRdnBWQXh2bV9saUZoTGdzLVJGNXJoM0xLcVJNUFdyLXBVZTdnc2V3QVpRdnh2RmtDcWJ6SEtMWTRLU3dSbjloV1ZDU3Vtay1aaWk3N3FEaGktWXBRTHdHTGRZUE9zcm02cGZvUGhxakN3NURpT1FMVmNFRExfSVZyRTJMdm1DTU44LWEwZ3VkWWFrMkVIX21ZRFJtbEE4YXhTNWl3VWlqbkPSAd4BQVVfeXFMUEZYa0UwSmFHYWZYUzc1YlFpTGFFdVgtNVJJVmwtV0FReXFkaXp4TjI4TXVYSUZmczRUVVVGWU5xalFhVGZsRGFzV21Vb1hTYXJ5VWw1aVVYb1c3cUhIdG5zZnBUMndHX3JSZWNUTkUwcWstd045NEw2b1pYQVdPN0dIQ2M5N1A2VjVNNnYxaEVMWThXb1RpRDl5ZF9obTZFdjE2ZGhRa0hwMkxjTWYxSnNoa21GNTk2dVBEYjF6bU5FcjRBS3lGNExJbnNvTmZPd2s5WWpfTkl1ZVBiRUtB?oc=5",
+     "title": "Integris Medtech IPO Subscription Status Day 3: Issue Subscribed 1.97 Times",
+     "source": "HDFC Sky",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MUjhYb0ZkRjExR1dfeEtUc3Fvb0lKNWd2OGhBdTgwQWJzbV9EZFNCYWVMZ3A1TlhESE1UazNqUWJDUVloUnFsa0N3WlhJQUtMc2VsbVhCcllKWlpJM0w4WmRGNU5IUGNGZzN0VEUzN1E4WkVrUlhETTV3NA?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Integris Medtech Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+     "source": "ET Now",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOHZlVWk0VDU5a3Uyb3Fmb25qUURQa1gzQmZVcnJLcnliVVk1aVh0RC1KdlpuOHFSWm9MbFRUaE1uY1dUNXoyZ0xGVXFBNjk3SF9LRGtIRU5JY1JZTXlETk9NbElOUW5fNTVqbkItSkt5VmlkRjAyYWtwU2lDU1hXeDhZVnEzUQ?oc=5",
      "tone": ""
     }
    ],
@@ -799,31 +355,31 @@
    "about_lists": {},
    "strengths": [],
    "status": "open",
-   "day_label": "Closes tomorrow",
+   "day_label": "Closes today",
    "subscription": {
-    "as_of": "Dec 07, 2026 12:58",
+    "as_of": "Dec 08, 2026 15:53",
     "rows": [
      {
       "category": "Qualified Institutional",
-      "times": 0.24
+      "times": 1.42
      },
      {
       "category": "Non Institutional",
-      "times": 0.01
+      "times": 0.1
      },
      {
       "category": "Retail Individual",
-      "times": 0.19
+      "times": 0.47
      }
     ],
-    "total": 0.17
+    "total": 0.89
    },
    "gmp": {
     "gmp": 0.0,
     "gmp_pct": null,
     "est_listing": null,
-    "updated": "7 Dec 2026",
-    "trend": "↓"
+    "updated": "8 Dec 2026",
+    "trend": "→"
    },
    "ipowatch_url": "https://www.ipowatch.in/travelstack-tech-ipo-details/",
    "insights": {
@@ -853,24 +409,24 @@
    ],
    "news": [
     {
-     "title": "Travelstack IPO: Offer size, financial report card, risk factors & other takeaways",
-     "source": "MediaNama",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3M2ZXo0ODNSaVczRHpYRHBVeTE5NE9jRGJscGN1dmFqSDJMbHRjRVlOT01VU1hrZHE2WVBkMnVDWmdsVG8wSXJYTmFDWDR4MVRrbkd5YnVLU3lTVDBON1VOdnByU1YxamlrVnBVU1lQYVpMQTYtZFZZWjdJQzU3VnBSMXZUcHhpZUE?oc=5",
+     "title": "Travelstack Tech IPO Subscription Status Day 3: Issue Subscribed 0.95 Times",
+     "source": "HDFC Sky",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xeG0tRDBRYTJUVGQ3SHg3SjRXM3BLcnU5TjlQX3lETXVqeWpYb2p6VWVoNjg2VXh1RWlZSWZ1S205XzhCeTNzdFdNVHVFWjJlMmwtNWdrdTF3T2hETmdGSkZSS0tWeF84OGRKaE1PcXllbWxNU1VHWDJQaw?oc=5",
      "tone": ""
     },
     {
-     "title": "Travelstack Tech IPO sees 17% subscription on Day 2, led by QIB interest",
-     "source": "FlipItMoney",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ19sZWdmYWlrMjdGYWt3a2tCU2RuQjNwT0FFRjlwX2ZUM2lwaV85SlRvSXR5RGRVWDZGWFdDT2lUOXZjSmJ0MDhlQ1c1VTk2Wk02TnZNY1JaakNNMzFOR1B2ZWlmOTVNbUtvdGZzLW15bTRUSVh3THVqbWR1SElfTkM5eGJ4dTJ1dVZXaW1RTkZ6N3B2ZlQ0cjBFTEc1Zw?oc=5",
+     "title": "Travelstack IPO: Issue Subscribed 65% On Day 3 So Far",
+     "source": "Inc42",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa053aWZoeDhnTGhpbXVQZWVlZHhFbExfOEFCTFFMT0NVU0hkZmlKWHJvU19tUnZTVXhFdk5NRXdMc1lXQVpBdHZhVzUxUlVPaWt0bldjUldsaFJvSkpUTzlYWXBEcUhJeVExdmV6SU84c3E2UVNPOW42cmF5WDlHNQ?oc=5",
      "tone": ""
     },
     {
-     "title": "Travelstack Tech bets on corporate travel boom to drive profit growth",
-     "source": "CNBC TV18",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGY5bWVrRXpuWkdVTHNHVHkycmc4NWtiYXF0aUxKWmVVQTdyQ1VQZGYtMEpqdzRCOXE2RFdvQTNmc1FGSDh1VmNZNW1heUNwclByUTVJUThiRFZBMS15ZWRJSjRFYVRiWEdfRl9EVENQX2NjRTJxdE83V21hU0ZILXNDNDFUbi1JR0NYZzVKeGRnMFNQRXVFVE0ydWRJcUpaTFRvRmdWaXMzN29WY2xndUM2NWR5aXfSAbwBQVVfeXFMUGVIMDl0SnNIVE9KYlFTWjcxZkJlZTBCUVp0YVBWTEpyX0FxUDN5WF84VHJVSUYwcWx6YkdnWHVjUURjX21sNWhGRlFVaHNSc0JCaHZfNV81ZDFDVzI5ZGhuTUNTMWg1dzZUSFZocldmZ2dLX3pwdDVla3N4UUFyMjJ6SVE5NWctTW5zQjE2aUVoMDlLU0VEUFZSX0pCZkltSVlGYU15SmZlWjlZazFFQXRYWXJRV1M3UkZOMUE?oc=5",
+     "title": "TMC Transformers IPO fully subscribed, Integris Medtech, Travelstack Tech underwhelmed",
+     "source": "NewsBytes",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmo3TVhHTHlPU25oQnZmWk52YkNaaFdJSmZaRUxqbWZ4X1lXLThtWko3WFZEUnBrczNLTlAySkNJYWlpTG5kNTFkS1p4SXVUZ18xeDBhNnIyUUJsMl9YcmdkQVBULXZvOEZ2UTB4czRVcXVfUFAzbC0tS3Zvb2Vka05LSm9oVm50cWM3VFM4M184dkNSQ1E1aUx1RXQ5Q0ZMaWc5RzB4WTRtSnkteFpZMjJJV2xEamZaRWhCMkFSX093VEZ6aUNTbUFscU0?oc=5",
      "tone": ""
     }
    ],
@@ -998,30 +554,34 @@
    "about_lists": {},
    "strengths": [],
    "status": "open",
-   "day_label": "Closes tomorrow",
+   "day_label": "Closes today",
    "subscription": {
-    "as_of": "Dec 07, 2026 12:58",
+    "as_of": "Dec 08, 2026 15:53",
     "rows": [
      {
+      "category": "Qualified Institutional",
+      "times": 1.98
+     },
+     {
       "category": "Non Institutional",
-      "times": 0.41
+      "times": 5.2
      },
      {
       "category": "Retail Individual",
-      "times": 1.46
+      "times": 4.66
      },
      {
       "category": "Employee Reservations",
-      "times": 1.43
+      "times": 2.43
      }
     ],
-    "total": 0.39
+    "total": 3.34
    },
    "gmp": {
-    "gmp": 29.0,
+    "gmp": 15.0,
     "gmp_pct": null,
     "est_listing": null,
-    "updated": "7 Dec 2026",
+    "updated": "8 Dec 2026",
     "trend": "↑"
    },
    "ipowatch_url": "https://www.ipowatch.in/tmc-transformers-ipo-details/",
@@ -1056,24 +616,24 @@
    ],
    "news": [
     {
-     "title": "Tmc Transformers IPO Day 2: Subscribed 0.30x; Retail leads at 1.17x",
-     "source": "scanx.trade",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdGFMTVNQYkJwMDVtRXZneTM0MFotT3pWWTVEb1hfQWRPakVNMmRBdFlNeDl4TDVFaENQTkxaczc5b3RyQWE2OFhaSWVMRUR3VU5hZTJJWFlpOXBoNkI1elJ1dHBiZUk0aldjUEtSbmExaXFTZ1lpa3NwVk03RWFsQm1PMUktLWt5M29MVXZrODlXRXN4X1c1UzM5enFEQnc3cDVCbWdDVzA3YU9pVllObEp5NVprcmdmUHZMMEM2OVFzRFN3M0w4aERWaDlxQ2ZoZlE?oc=5",
+     "title": "TMC Transformers (India) IPO Subscription Status Day 3: Issue Subscribed 3.50 Times",
+     "source": "HDFC Sky",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnVCNENCcGVYVkRweloydDdicWpaUkVaOFM1ZUpYQU4wVlc4NnVSd2t2Z0hPWUQ3MHFOTGZPcmZSeXVBTWNJdFNOMFh2anE0VzdFekNvc1hpVjJfd19lSU5WXy1RUmo5U1JpVXV1bTAybU1ELUhuSExWSnlOMFJ0THh5aw?oc=5",
      "tone": ""
     },
     {
-     "title": "TMC Transformers IPO Day 2: Issue Subscribed 29% So Far; Check Status, Timeline, Other Details",
-     "source": "شبكة تواصل الإخبارية",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lOXVhRlZBbGpqSC14SjNGeFB1czVSVkhPWDJWMHNENVY1azRpeXdXRGczWDBEVDBaRGNuV3lnU002aTEtMnFSOTI2VXF4SUt6eVM4?oc=5",
+     "title": "Tmc Transformers India Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+     "source": "ET Now",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmFkY3FZclFDZ3NTYWN5dS1LajZHS2Z3UUt6SjlaY2h2ZXFQU0V3Z0g3SFZMTkNVZDR4dFpLVzNsV29nVm8wMkwxd2pSRkpnMTVoU0lPMGFTcHpBbFc0aFBzckJkbVQtMmd2OFl4X3JHS0Zxa0JvRmVQbUNCV3JQS2NRcmtEN3VKLW1KZHhR?oc=5",
      "tone": ""
     },
     {
-     "title": "TMC Transformers IPO Day 2 Subscription 7 Dec 2026",
-     "source": "Univest",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeVZkTWN2el9TTVJ1bXU3bHgtcnlIamwyMmgteWJQZEU0WS1PNG5wbWxBV2VJYmlMTFhOeF8yM1FlV0hiYlp2VHpnOElIVmR1THA1cm04N0U0LUVPVTFtSThtTWREUFVsQ2NvZU5rdUM3YXdhRlNKYllrcURzRTF1RUk5Sk5zS1FkcWlyWUt5bmlQMDgtT2s3aU1ybUtSMnYwaEE?oc=5",
+     "title": "TMC Transformers IPO fully subscribed, Integris Medtech, Travelstack Tech underwhelmed",
+     "source": "NewsBytes",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmo3TVhHTHlPU25oQnZmWk52YkNaaFdJSmZaRUxqbWZ4X1lXLThtWko3WFZEUnBrczNLTlAySkNJYWlpTG5kNTFkS1p4SXVUZ18xeDBhNnIyUUJsMl9YcmdkQVBULXZvOEZ2UTB4czRVcXVfUFAzbC0tS3Zvb2Vka05LSm9oVm50cWM3VFM4M184dkNSQ1E1aUx1RXQ5Q0ZMaWc5RzB4WTRtSnkteFpZMjJJV2xEamZaRWhCMkFSX093VEZ6aUNTbUFscU0?oc=5",
      "tone": ""
     }
    ],
@@ -1231,26 +791,26 @@
     "Customised Packaging Solutions Catering to Diverse Industrial Requirements."
    ],
    "status": "open",
-   "day_label": "Closes tomorrow",
+   "day_label": "Closes today",
    "subscription": {
-    "as_of": "Dec 07, 2026 13:00",
+    "as_of": "Dec 08, 2026 17:55",
     "rows": [
      {
       "category": "Non Institutional",
-      "times": 0.03
+      "times": 0.6
      },
      {
       "category": "Retail Individual",
-      "times": 0.47
+      "times": 4.59
      }
     ],
-    "total": 0.25
+    "total": 2.61
    },
    "gmp": {
     "gmp": 0.0,
     "gmp_pct": null,
     "est_listing": null,
-    "updated": "7 Dec 2026",
+    "updated": "8 Dec 2026",
     "trend": "→"
    },
    "ipowatch_url": "https://www.ipowatch.in/shree-balajee-tapes-packaging-ipo-details/",
@@ -1278,24 +838,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Shree Balajee Tapes & Packaging IPO Day 2: Subscribed 0.28x; Retail leads at 0.45x amid weak institutional demand",
+     "title": "Shree Balajee Tapes & Packaging IPO Subscription Status Day 3: Issue Subscribed 2.61 Times",
+     "source": "HDFC Sky",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0NHX2FUcTVqUGJrZUhZeHZmRTRCU3ZQQWd3cHF5QVlXanVFSTRSQ0hnMnByamVhSENoMGVkTmJHNWFFNEhWWWtiUkVuN1hYTjhoRE5lZXpqVEpheklsMm5oOTlLY1N1cUFqdUdaaWdLYUdJZDlRajVHNl84cEdEU0VuQnBmTTBOa3lRVA?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Shree Balajee Tapes & Packaging IPO Day 2: Subscribed 0.42x; Retail demand surges 55.6%",
      "source": "scanx.trade",
-     "date": "05 Dec 2026",
+     "date": "07 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajI4VHFhU1dnTmlQXzhjWmpqSDlldXlsdkt1TS15V25tbHBlenJrb3ZLdkRQSFlHQXFhTVZXXzh6eUE2c2k5Qmxra2VJWFVQSHdreVIxQnNZblBoV0Q3Y3JCMXc3bWJVSjBRcE1UaHNvZXRfRjVENHZIdVBic1N3eTZfU3NEQUhrRVUyWmVCbjYzUFBBa0ZSaG4tUUZ4bU1LaGQ5dTJoYWQ0Vm11aHBuZlBvOEl4MEdJcS1TVG52NHlKT1BqMVpRcVE4NlpsNlU0WnlJNFFPSUM4NVE?oc=5",
      "tone": ""
     },
     {
-     "title": "Shree Balajee Tapes & Packaging IPO: ₹16.53 crore fresh issue; FY26 revenue up 20.88%; lists Dec 11",
+     "title": "Shree Balajee Tapes & Packaging IPO Day 3: Subscribed 0.49x; Retail leads at 0.85x",
      "source": "scanx.trade",
-     "date": "04 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWTR1cmtqdm5TenNiWExvMlZXangwMkh5QzNmVm9QRldwU1dLMi1nTWlPaVFrQ3FwcjdZSThpNmN4WFh0US1DUHVTTC1RYlpubThPSzl3Z0d6dW5LZHpteXdDNVR0RmZ6MFRaWHVOTnNOSVp6UjVWaWloUVFRVGFIZHQ3SDctbjVXRlNWMjFpeG9DQ0FuOFRMVkZPZk84elVUVF95U0lObWdVekpfbjBybHBZNTJUWFpNZHZGVHlYbWUtR0lVeHVVMF9sUE1BQ3lGem5PTmZaRDVCZw?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Shree Balajee Tapes & Packaging IPO Subscription Status Day 1: Issue Subscribed 0.25 Times",
-     "source": "HDFC Sky",
-     "date": "04 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkNuNHBQbHJMZjdRbFJCSEUtWTN2U1ZlbVNiR3JSdk9oSk5tQmN1cnFWd0o4ZG8zQmNxLTVnSnhReVdxZVBnbzNSUXNVbEdka3ZyUFc1c2ZQMDZveWtvX3BXUHRMdHdYVmxYSVVseWpjNm9GTlF2RFI1WWM5dUlsZkxUbHBUWXFOWHdLcQ?oc=5",
+     "date": "07 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUnBnNVVUNnoyaktuQXZxc2Z4MlB5cFYwNnhNN19fZV9aT3FrOXdXRUtnSEptRWlWNXdDRG5mWjRvNWFwZC1fQzgyaEdjNEVSVHNaLUtBQmxYRHJmUDNKVENpdjVTYkdZaXBaZ3N6NDExdFc2Y0Y2YjQzdlRKSEItOEFaUE9mR1R1angycmJMSHc5ZXZwNnFKMEMydE0tb2Y5N2Q0RjJRRXVub1J2UnVpMWx0bFZFUWt4V09Xcl9pWWFWMmRXQVc2SVpXcjdxOWdBLWUyUnhreFdMZVU?oc=5",
      "tone": ""
     }
    ],
@@ -1444,25 +1004,33 @@
     "Experienced promoters and management team, having domain knowledge."
    ],
    "status": "open",
-   "day_label": "Closes in 2 days",
+   "day_label": "Closes tomorrow",
    "subscription": {
-    "as_of": "Dec 07, 2026 16:59",
+    "as_of": "Dec 08, 2026 17:04",
     "rows": [
      {
       "category": "Qualified Institutional",
-      "times": 0.72
+      "times": 0.74
      },
      {
       "category": "Non Institutional",
-      "times": 1.06
+      "times": 2.41
      },
      {
       "category": "Retail Individual",
-      "times": 0.49
+      "times": 1.04
      }
     ],
-    "total": 0.68
+    "total": 1.25
    },
+   "gmp": {
+    "gmp": 7.0,
+    "gmp_pct": null,
+    "est_listing": null,
+    "updated": "8 Dec 2026",
+    "trend": "↓"
+   },
+   "ipowatch_url": "https://www.ipowatch.in/gujarat-victory-forgings-ipo-details/",
    "insights": {
     "metrics": [
      "FY26 income ₹834.1 Cr",
@@ -1495,24 +1063,24 @@
    ],
    "news": [
     {
-     "title": "Gujarat Fluro zooms 81% since April, hits new high; what's driving stock?",
-     "source": "Business Standard",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXZRc3RXUWpTam5tV19qT3ZTS1dWSnY4YjVveURkV1FzQjA0U2g2d1Z2Ui1ib3ZNTFlxRnpWMWRPUVJBbER0YktNVi1JTjc1cmI5RVEtaTVPeVdQZFkzTDZDUEU2N0UwbDNPN0o5bkl1WUJqZHJ5MXM5N2hQX05tbGpsZ2pXMy13NjFpNG44NW4xdzNKRmV6SU45c2M3dldxSVk3VHc3dF9oUkh2NFVGSE43M3R1X3lUNy1HRHFWSXB1aG1vSVYyaUN4YzFpZnRMelHSAdcBQVVfeXFMUFZoNEdXamtSZ2xDaG9OUElONGlSYUJfVzdIOHUxQ3dqd3lVMWU3U0V1NTJlaWZoTzFKbmlDN0FsZFZjVEtlODF6ckZKOG1WZ0pVRHJBX19lOWRlSVJfc19NNmRDaEhWZ0pnQWkwcUpWMDlUbThucjFLZ3JiQTdjbkxyQ1JVUHZmckIyU2lFUlNZeVlqcVNoYkY4MGxVMXZJc2o1VnRTVTdvWmg3S1p5ZVhCMks2TG9vaTdBUjZkNFBRVDMzYWRUbzVtWmdoSHR3NjVWYU1obUk?oc=5",
+     "title": "Gujarat Victory Forging IPO Subscription Status Day 2: Issue Subscribed 1.25 Times",
+     "source": "HDFC Sky",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaW1pSzZ0UTQtcUNkMm1HVjBaV3pTVF9kSFJzSVU5X3ZaMXBUeThINEpRcHlSSmRIZVdWb2lMWFluR09jLVdqV1h0UndaRUxpa3hSTE4wdDg3Yl9IdEUxaWtubnBmYUFzdTBqT2poRU4xVlJFeC1keks2ZlRQNS0yX2tEX3o?oc=5",
      "tone": ""
     },
     {
-     "title": "Gujarat Victory Forging IPO Day 1: Subscription Status, Timeline & Key Issue Details",
-     "source": "Dailyhunt",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPR3pJNmNhY1VQb2FRUjRfYVAxa1ZfU19RblRHOU05Sm5rTlNkOUdwOUMxWmdjZjRWLWRJMVh0TVJwejBzakRzYk1faGdsLXhHV3pmSlc1Mm43czRFdWJFYkxwVEFCcFA3VXRvXzJEMXotXzMtZUVndU95NzdPbndXUVFKY1RMTzByeFByUTRyVE1WQ1BpNC1MdU5UdnJLZUs0Q1RXZlJVMUh5bVpJMHRIajVybzMwZ21BdXdnX01fM3F3VVJ2OXFHbk9oSWZaZUlPQVJhTjUyUExZQ1dKVlA3TlY3a2JUY2RiTENKS180dw?oc=5",
+     "title": "Gujarat Victory Forgings Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+     "source": "ET Now",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE51cHRPQ2dSVnpTaG54UVF5SVlta2Z3LWNveHR4c1g2cHhkQk5IMlk0NmswblVnTmJWMGJRQ2xKeE55RjZRLTJvNVRUNE1oT2FfTnZ0VkI1UlFGY1RwUk1hcENtRDBEQUdXRVRuTnAwRlNXYUdQdDlUcmJ5UlgtMEJIQUk3Zi15UHE5M1FLMDQ?oc=5",
      "tone": ""
     },
     {
-     "title": "Gujarat Victory Forging IPO Opens: Issue subscribed 23% so far; check price band, lot size",
-     "source": "Zee Business",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaEwwakduWTdydXdqdGxEWlcyQXF5RXVkME1zREpxd2FsN3I3Qk9PQ1poRUZkMzBuSTJVQXR1OWtUR291eTh2UXd0MWxET2FfVnJ0NXNfQmZ5OVhwRmZlWTRYNHZuV2xPX0NqRmtfdUtFU3E4UVhZbmF2ald0OERIZDl6QjNfaU5LZm1pc1Rlb2FmSVlETlpndnFpWkFxRE42c3RmRTBfR3dnSGVVV0ZWR0hwOWQ3WC1JOUJ3NVZ4NFhEcWQ0cUJJcGdTMElSUQ?oc=5",
+     "title": "Gujarat Victory Forging IPO Day 2: Rs 281-cr issue booked 95% so far, NII portion fully booked",
+     "source": "The Economic Times",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ1JGdE81RUZ5b1NLUm5TZ2daVi1YUUZtUkpxZ0YwT2FwTkVfQk91UHdiRzBlSVdhbVRpdENWd0Y2ZEh6MTNDNG50VWR3MWhpV1VsSk9CSk82cHd2YWphLXU3ZjM2S0Q0VHQzc3RGUUp4RHkxVGUtXzExZV9RMGpCZG5uRllld0cwNEVhUlk0MjZxWUZrUXhHQ0NzcVY0OWxGSV83UEtXa29NZVg3Y1hYbDdQRTJNQjRIcjZUZnNQUllNOVJJclR5N1JJcFJMOXpmZjg3T2cxUE15SzBHNHJWbGpFbGN3UVVLRHZZeGJDamNyVExmY2fSAfsBQVVfeXFMTkNqbFV2WjJwNzU1ZUFhOHJibms1d1hWU0R0YVo5MU9uMU1ERjBpcHVfV1ZKTFpJcHp3QWktZmx5M0ZNVTRGWS1JVjlmNDhud0NGSG1DUGhsTmx3c3JKVDIzUktGNm1PNmkxc3Z0WmxUTzE1cXJVOGllTHh4UDQ5TDI0dlMweE1OdXVqMkFFVThQTm9BaXpqNzQyVUpoQ21RQmdHYmRiY0VjU3ZuUW5tNnZkS0ZSMjc0VW9oZkdyOFQzcklNeW4zTG96bWxCb1NyZW5rVU1rTzV1aHFFcTF5UVdJSnpnX0I1b1ZPcFlMMktGY3prNUd0N1Ztckk?oc=5",
      "tone": ""
     }
    ],
@@ -1654,9 +1222,9 @@
     "Sectoral Diversification Enabling Business Resilience"
    ],
    "status": "open",
-   "day_label": "Closes in 2 days",
+   "day_label": "Closes tomorrow",
    "subscription": {
-    "as_of": "Dec 07, 2026 14:00",
+    "as_of": "Dec 08, 2026 17:55",
     "rows": [
      {
       "category": "Qualified Institutional",
@@ -1664,14 +1232,14 @@
      },
      {
       "category": "Non Institutional",
-      "times": 3.32
+      "times": 5.34
      },
      {
       "category": "Retail Individual",
-      "times": 0.06
+      "times": 0.5
      }
     ],
-    "total": 1.75
+    "total": 2.4
    },
    "insights": {
     "metrics": [
@@ -1696,24 +1264,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Shreyas Fabtech IPO Day 1: Subscribed 0.23x; QIB interest remains at zero",
-     "source": "scanx.trade",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSk5ndEZTQXh6TUdQMzduODdFb191RVFwdWlXeUo1eTBXbGFvbnEzS290bHNQS05IRDVJTk1tV2dvMGFZaG9xZXhPT0VUeUtUUU9zTHh0ZHc1aWRaOVRCeEhxdlJLcVczWDJVVzNTSmtlcFlwX3plenhYZGNFRGh3WjdtQUxMY3N5WnRFU2NmblBHU1dUaGlYT2FDMTNGeGg3VG9BLVRNQ21zdjIxY0dlbzY5d0hWY3Fyb2tSd19ZUE5rRW51VXRGS0JWX0RCV01kY2dYOU9abGdNQQ?oc=5",
+     "title": "Shreyas Fabtech IPO Subscription Status Day 2: Issue Subscribed 2.40 Times",
+     "source": "HDFC Sky",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SY0tjbUVQQmxCYzgwcTNZV1ZPR3NxcjRSNE1TVXUwVEVZTXlPTmxXMktWV20ycU9ySGluOFpqUWZ5TVZmNFZGRFNzR0xIMXdESlkzWWZrYTRseURhdk1DdHpTMWdyLTNWWDFCaXZiYThDbnJzMXlTME5B?oc=5",
      "tone": ""
     },
     {
-     "title": "Cloud Interiors, Shreyas Fabtech among 3 SME IPOs opening today; aim to raise Rs 136 crore. Check price ba",
-     "source": "The Economic Times",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRHFYZVpkMG43UTZKeE9LTHNWOVVPTno2N0J1TkhGbEhJT3VIdzZVeHM4bXJZREhQZkFyeFowc0JscWd0UFNFeTYwNDg3YzIxblhwbWlwLU9JSWQta0tGZkktRnlUcWFscUU4eTNtdGdlQjBGcDBLclc0ZGxWZmhoN1VIT0hCaGtfa2Y0eGFESW5WVURLZlc3Y0xZcjM3cWhrcE9CNHFQN3lhNlJiODdZX1JTaDdjY1hLOC1hVkxMYmM5cXMzbUh4MFFmQ1JfOFM0ek5WV25NcWt4cHlpbThtTk45ejlTTWk1dWduRklqQUZTS1FiZUxYbnNadlRsTHNOZnNlRlllMUdYdm5qOVJEaHYzNzc3SjFjNFJEdTVTYWZtYUp4aDhLRU8za9IBsAJBVV95cUxOR2FIMEE0VDdORFJtQndDQ1JJNHVMbC1oUXc3QUVlSWQ5aDgtTmJHZ0JlaE9leGZacEx6SnZpMWxUV2hnMFctTXNkVTRoekE3RU5rdUctdkctUWZFUXd5TGlhV2g4cmZDdXVVLWZ2dkxVbFhjYXRtbHdTWi1QUnZRYVhGWEJ0M3lTWTdmaWw2UG9CNjFyY2hOaDFDQmlZR01VOUxNdjh0cWs3bnJNZjBYel95WUV3MzVXLVY0T3V2QXRzUUVROTRLVGRsZ25WemQ3MHNHZXY3VDY5dmI3Ql96WUd0ODZUVUdnRUtMdkk4cnpZbURWYlJPSUFFS2dGWnBWYWdIN3A1Um03MFdPNzVHYUFvc2o1MmVFRnRHT091NWI5SVM3cF9qTDZIazgyQjRp?oc=5",
+     "title": "Shreyas Fabtech IPO Allotment Status: Check Online on MUFG Intime, NSE SME for Live Updates",
+     "source": "Kotak Neo",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGp5eDJzZnplazkzMmpYZnRrcDBfRUJQZnJyVTNrZm8tcVpEVlRFbjUzaVRFSktUdTB5bFdiVUtMMUNJS1RyNFk2dnZpQkNMOW4ycFQyc3JJQmlFd1FrNUJ4VDA3Umw4T0ozX253VDNsMVozbmJqSjkwMXo3VU1KeWF1WWZHczVDbUdXeHRn?oc=5",
      "tone": ""
     },
     {
-     "title": "IPOs This Week: Gujarat Victory Forging, Shreyas Fabtech, Yogiraj Powertech And More",
-     "source": "شبكة تواصل الإخبارية",
-     "date": "06 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuMVlMZkRvdFlCc3BxLU5hRmZNZ1ZyR0tnSDVGZVdFMEwxaWxPYmVmSUZBUVFlZHF0VjlEZldNRkNQdFV6dEhlVlFwWnVfZ3YzaWRV?oc=5",
+     "title": "From Precision Parts to Public Trust: How Shreyas Fabtech is Building a Diversified Manufacturing Powerhouse",
+     "source": "Ahmedabad Mirror",
+     "date": "07 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbXBVaWpZVnhjTVhJLVZFb0dTUHVRZzUzaG1WWDVkOWZQWlZrdUVETURQeldfY3E2RC11ckZLREV6TzFkeGNiLWFuR2t5aXhyaWZBakZMc3l0NS1sZ3ppQ3BHLUl2RDZJd0Q2TlBPOVp1YmI2YnNpMHBFVDR3NFhYa25zWENMN05fVW8tbHYzaDJjNFZPd0JxSDYzemFEV2VOclZ2dTRTeURmeklzV3ZWcDF4MlhjaUZuWEsyTmg0dzRJZHF0UHRDYmVtYlBiMk92UV91UnlKT1NtTm9DWnUzcFdCN0phaFNJ?oc=5",
      "tone": ""
     }
    ],
@@ -1871,16 +1439,20 @@
     "Presence in Critical Infrastructure Segments, Including Power Distribution, Water Supply and Irrigation."
    ],
    "status": "open",
-   "day_label": "Closes in 2 days",
+   "day_label": "Closes tomorrow",
    "subscription": {
-    "as_of": "Dec 07, 2026 13:00",
+    "as_of": "Dec 08, 2026 17:54",
     "rows": [
      {
+      "category": "Non Institutional",
+      "times": 0.1
+     },
+     {
       "category": "Retail Individual",
-      "times": 0.05
+      "times": 0.72
      }
     ],
-    "total": 0.02
+    "total": 0.41
    },
    "insights": {
     "metrics": [
@@ -1902,24 +1474,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Yogiraj Powertech IPO Day 1: Subscribed 0.01x; retail bids 0.02x; institutional interest absent",
-     "source": "scanx.trade",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUJwLUo4SVRKV3VQU3Y3NURQY1paWGxxX2NkVmVWTnVRSjZDRnhvMzJZZFdnaE5EQ0dmenExOHc5YVNMektxOC1zcXRlZmlvRDg1bmhZanpmZ2Nkd1h6V3hhbldWckt5Mm9OMGd3MDloLUhWME01XzFDazR6czJLTWVnaXREX0x6UlM5UzEwbUkzei1PZ2dZajUyYW9jbk90UjF2TjI3aWNFbmxvdGhxeS1qS3E2eVl3Uk1XdGZJRThDVnp2M3ZNMGQyRjhkdjd1OGc?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "IPOs This Week: Gujarat Victory Forging, Shreyas Fabtech, Yogiraj Powertech And More",
-     "source": "شبكة تواصل الإخبارية",
-     "date": "06 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuMVlMZkRvdFlCc3BxLU5hRmZNZ1ZyR0tnSDVGZVdFMEwxaWxPYmVmSUZBUVFlZHF0VjlEZldNRkNQdFV6dEhlVlFwWnVfZ3YzaWRV?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Yogiraj Powertech IPO 2026: Price, Dates & Details",
+     "title": "Yogiraj Powertech IPO Subscription Status Day 2: Issue Subscribed 0.40 Times",
      "source": "HDFC Sky",
-     "date": "05 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnMzlzS0tNUUw1MHM1VlpxRlhjVmhEdThwSTl0YU1mVTZmOTN5UHM3T3RnMVZ5NWNKMlJfY3FWRlB3VF8wZG01V2hkdUdCVk0wOGxEQk5wb0VqT3Zjb3c?oc=5",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pV1E0UUtscURSbDZrdU5jWnpTRFM0bl9UMGo2ZmpuX2ZoaDlQcVNzeXdoNllSSGFXNGh3cTNuektPSktuRWcxNmNCaXJ1cjFQTHRTR0xlMlV5SHduaUdiQWtCaEJxTzRSRV9TMFNfYTVDWkFHRFZmVFpOOVU?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Yogiraj Powertech IPO Allotment Status: Check Online on Integrated, NSE SME for Live Updates",
+     "source": "Kotak Neo",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzk3YjhOYi1GbGJ5NTlUcEM1ZjdYQmdkNFNkc3c0VlJ5SkR0ckNJTjc1cUhBQ2VXRzJxd2FNczFNNmlzZlVfSEdTR1hNUi1fNjZFUUI5cGEyWlBKOGY5RTRDQzVkTHBTcnJmbE9ZQWkteUFCcDNCTUxab1ZhOWFtUVVFUl9qcUg1X0gtYTFYOGI?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Yogiraj Powertech Share Price Today, Yogiraj Powertech Stock Price Live NSE/BSE Updates",
+     "source": "The Economic Times",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUlrMklGM09DVGQxYnRXUU5yTUV5OTVZTThkUVJLNU9POWNIT1dZckhLT0hxeVpXWDhQUTJ2X2RXSHdqaVFrMk92LVdZRkszYWhrdU9vODZycGRkN0REWk93RFJtNXBCajF6ZGt1akJfdVFMRzJRZHJRZlFmQ25SbmNvTk4?oc=5",
      "tone": ""
     }
    ],
@@ -2076,9 +1648,9 @@
     "Integrated Execution Across Interior, Mechanical and Electrical Works."
    ],
    "status": "open",
-   "day_label": "Closes in 2 days",
+   "day_label": "Closes tomorrow",
    "subscription": {
-    "as_of": "Dec 07, 2026 14:59",
+    "as_of": "Dec 08, 2026 17:03",
     "rows": [
      {
       "category": "Qualified Institutional",
@@ -2086,15 +1658,23 @@
      },
      {
       "category": "Non Institutional",
-      "times": 5.07
+      "times": 9.01
      },
      {
       "category": "Retail Individual",
-      "times": 0.03
+      "times": 0.1
      }
     ],
-    "total": 1.39
+    "total": 2.42
    },
+   "gmp": {
+    "gmp": 0.0,
+    "gmp_pct": null,
+    "est_listing": null,
+    "updated": "8 Dec 2026",
+    "trend": "→"
+   },
+   "ipowatch_url": "https://www.ipowatch.in/cloud-interiors-ipo-details/",
    "insights": {
     "metrics": [
      "FY26 income ₹51.2 Cr",
@@ -2127,31 +1707,29 @@
    ],
    "news": [
     {
-     "title": "Cloud Interiors Limited IPO Opens on Monday, December 7, 2026",
-     "source": "TheWire.in",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjlBN2p0VmowQ3h3clpoS3FaU2V0WDdrRTcyREszMU9USW5tOTlpTFJ0RnlVWTZhbXBnRk92ekR3S0tkTXc4dWdrWVRCeTZZcF9jNHpBbkVxTnNWNzVjdlcxaFN0LUcwdFVXSkJ2UW8tTUxLV3lRaWlGdldONFdVS3hvY2kzQ2RqaVhmMHA1eGlEUlJFQ0VxTzRLLUxYV0nSAaQBQVVfeXFMTzBHRDBCMXdGTkhqc05yUlJxc3VqdWt0b0xCSHdmbmI1MHNsaDZuZk9DMTN4M2ZCU1B1S0h1WGhobHBENWF5UERBNERWNXFlaUliOW5ZMnF1Y0VBTzREc2hnMkZTRW56LTR4VnNYcE5UYVpZb0o2ZGNENENsaGp3RXhaUVdMTXNOalBGZ1BuYzR6TTlHTi14eVlJakdrTU5yR2FfdW4?oc=5",
+     "title": "Cloud Interiors IPO Subscription Status Day 2: Issue Subscribed 2.42 Times",
+     "source": "HDFC Sky",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNExPcnhZTVhLZGVlRUt3ZUxfbGdPaENBYzFTYXh5MmlQYmR5Nl9HTTJsU3gza0xXMVBpa1hJdW14U3hRQ1RCLVRWbkgtd0lwNk1ZZWY0NGE3dWZRRnZKLXB0SG5pUC1IOE9GR0k5dGhnNno4N3RRaFFB?oc=5",
      "tone": ""
     },
     {
-     "title": "Cloud Interiors IPO Day 1: QIBs bid 9.74x; Retail lags at 0.01x",
-     "source": "scanx.trade",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYVpqenY3emtvUWVSOXpMU1NiaUtQcG1xVjRBdjlyLWVNN0JpSTJLdlFwbmxzOHI2RnZFWUlzalBxeEtTQTVZYUdjTUpxWm5tNVk3bzB0QmduYkNVZDhwUjJONkxuRTY2UnhPZWp0UDd0TFpzU29pOHBESTJ5Y2tnbDYxcGw4WjRWeVlNY24zMllueHN6Rm1mQXNXenpJNW1LWFpsX0ZTYVlUbVJrT1FXM1BCUWo4aUtDRHE2dURCLUhGcGpVNWRzb2dzV2s?oc=5",
+     "title": "Cloud Interiors IPO Allotment Status: Check Online on Bigshare Services Pvt.Ltd. , BSE SME for Live Updates",
+     "source": "Kotak Neo",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVREY1VsVVJHSHFXVHNMQWFPUUNwR1JZay1rZDByeHJvUHFzamIzMEFjZHd4LU9Namw1Uko2NmNKVmtWV0xzWWxJVXpjS3p1b3RaSkd4ZFRzX2JZd1hhU0hrbjdzaUd4Nno4WkFxRjM2dEc4eENlU2lablpJY2ktNnhIcGNMRy1IYXBQVGt3?oc=5",
      "tone": ""
     },
     {
-     "title": "Cloud Interiors, Shreyas Fabtech among 3 SME IPOs opening today; aim to raise Rs 136 crore. Check price ba",
-     "source": "The Economic Times",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRHFYZVpkMG43UTZKeE9LTHNWOVVPTno2N0J1TkhGbEhJT3VIdzZVeHM4bXJZREhQZkFyeFowc0JscWd0UFNFeTYwNDg3YzIxblhwbWlwLU9JSWQta0tGZkktRnlUcWFscUU4eTNtdGdlQjBGcDBLclc0ZGxWZmhoN1VIT0hCaGtfa2Y0eGFESW5WVURLZlc3Y0xZcjM3cWhrcE9CNHFQN3lhNlJiODdZX1JTaDdjY1hLOC1hVkxMYmM5cXMzbUh4MFFmQ1JfOFM0ek5WV25NcWt4cHlpbThtTk45ejlTTWk1dWduRklqQUZTS1FiZUxYbnNadlRsTHNOZnNlRlllMUdYdm5qOVJEaHYzNzc3SjFjNFJEdTVTYWZtYUp4aDhLRU8za9IBsAJBVV95cUxOR2FIMEE0VDdORFJtQndDQ1JJNHVMbC1oUXc3QUVlSWQ5aDgtTmJHZ0JlaE9leGZacEx6SnZpMWxUV2hnMFctTXNkVTRoekE3RU5rdUctdkctUWZFUXd5TGlhV2g4cmZDdXVVLWZ2dkxVbFhjYXRtbHdTWi1QUnZRYVhGWEJ0M3lTWTdmaWw2UG9CNjFyY2hOaDFDQmlZR01VOUxNdjh0cWs3bnJNZjBYel95WUV3MzVXLVY0T3V2QXRzUUVROTRLVGRsZ25WemQ3MHNHZXY3VDY5dmI3Ql96WUd0ODZUVUdnRUtMdkk4cnpZbURWYlJPSUFFS2dGWnBWYWdIN3A1Um03MFdPNzVHYUFvc2o1MmVFRnRHT091NWI5SVM3cF9qTDZIazgyQjRp?oc=5",
+     "title": "Cloud Interiors Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+     "source": "Moneycontrol.com",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ia0M3aGRnN0wzYlZTNTNEVnRGWUVscDBaOE9RVDFwTU81cHJ3Q1FBU3lDTUZGRi1SMWU1c3N6bkgtTzJiRjZTXzNYOGtBX2NDRnhic2lZSGxfQUJKMUdDM1E3S0R0ODZfNnV4TTg5UjYyckMtOE4w?oc=5",
      "tone": ""
     }
    ],
    "key": "cloud interiors"
-  }
- ],
- "upcoming": [
+  },
   {
    "chittorgarh_url": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
    "name": "Milestone Gears",
@@ -2268,15 +1846,29 @@
    "reviews": {
     "Subscribe": 0,
     "May Apply": 0,
-    "Neutral": 1,
+    "Neutral": 3,
     "Avoid": 0
    },
    "legal_name": "Milestone Gears Ltd.",
    "about": [],
    "about_lists": {},
    "strengths": [],
-   "status": "upcoming",
-   "day_label": "Opens tomorrow",
+   "status": "open",
+   "day_label": "Closes in 2 days",
+   "subscription": {
+    "as_of": "Dec 08, 2026 17:05",
+    "rows": [
+     {
+      "category": "Qualified Institutional",
+      "times": 0.54
+     },
+     {
+      "category": "Retail Individual",
+      "times": 0.04
+     }
+    ],
+    "total": 0.17
+   },
    "insights": {
     "metrics": [
      "FY26 income ₹734.1 Cr",
@@ -2304,6 +1896,13 @@
    },
    "business_news": [
     {
+     "title": "Milestone has the EV Edge, Needs to Widen Footprint",
+     "source": "TradingView",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2JkVHNfSWNpdVRkT0dqWWV0Y3NGSGJDT0taVnR2WW54UkMxYWd1MHQ0WWN3c001am9xS1plb2g0bHdzekFqWjFnWWd5U0QxNmhMNjRzMnZkNkJibENtNXE0ZjhybGZxNmVBOW53Qkx4UDdiaWJTUVBuR1ZnOVJWNzc3V0F1RHY5dmZ0c29YVlptQklQMk9tdE5Pb0NhbEtObWxSbG5pUDFGTmc?oc=5",
+     "tone": ""
+    },
+    {
      "title": "Milestone Gears Limited Initial Public Offer of ₹ 9,750.00 million to open on December 8, 2026",
      "source": "Metro Vaartha",
      "date": "04 Dec 2026",
@@ -2311,33 +1910,33 @@
      "tone": ""
     },
     {
-     "title": "Southern Bank of Tennessee hits new milestone, gears up for future growth",
-     "source": "The Business Journals",
-     "date": "04 Aug 2026",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDg4cDluYUNIRDdUV3lpYVo3OXVpSnlPX2xrNnc4TWQ1UWhXQmxXSWpLWmwyd2Zsa1kwcnFKZzFDUVc2NEhqUWtaMHlGeXhtU25lSk4yOUdaTURYSFd1b2QtRUxpWEtfNGZUNTZYY01SU0dxa0NGcml1VnRNa2FPZElwd3M2TlRNYnV3cXZlVGJxSE9vb3NvNXV6WG5aWGp3dFBLSHd0UEJaMV9CYUE?oc=5",
+     "title": "Milestone Gears Sees EVs to be Major Growth Driver as Contribution Rises to 14% in FY26",
+     "source": "Autocar Professional",
+     "date": "03 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTBqMmVWblk3NTdNb3QteVlQTEZvd09nbUw5cGJTZC01cUQ0ZnM4WGRETmdLTnl4YzBRbWJrVmh1eGpCY2lOOEhlVVQtU1VGd1FCc191bUlpVWUydDQ5T196d0NrU0trV3pIdkcyUUdNaFRSZ3V4VXJFeGxuRFFaZWRjZTlrU2dyTnpQUkphNG1LOFpjTUtibGdYT01DWFdKbHpmVm9MMVNzOXVpS2tSUEJHemllMVFudTFHV0VaU0J2a3N4alR2ajc4RmnSAdQBQVVfeXFMTUdaWWZ3YkVqOUUzZ3RqaDN0OEJVSlgzUnZsbTh1b1ptV2V2WU5jVVBvak9mWnpHZGktQmE2NXhTS3hmdC1EMnNTNUV1Mnd5RE9RR3lKY09Zbl9EQV9xeDlYWUN6STcyS1B1MUlvMVdQbXVvMWx6YU5XcjlZVEwyQjAzbkRfU0d5cVRGV3ZfXy01cWVyeGszRExMNEhZYTlSU0s3b3lLQjJYMDBJbm55dkdwNGlUMFRmejZ5dWxOQkg5aGRwaXVVaWt4VE1BTTlVblZIb2s?oc=5",
      "tone": ""
     }
    ],
    "news": [
     {
-     "title": "Milestone Gears sets December 8 launch for INR 975 crore IPO, plans debt repayment and new project investment",
-     "source": "PropNewsTime",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdHVEMmxkd08xeTBCeUZDMk5sNjBKakN4cEJ3ZDJKcHp1WXBuNy1KVGQxTE92aXFSMmdZalJRX2pNNkZpZTB2R3E2ZjNSUTdUSlViYTJBTXRINE1QTmJabVQ4S2p4ZUZRZ1NzLUg3MXV3UWtpT3p5c0FrQ1hPRmQ0c1JZOVdaVU5ZSjZXSzdOSzg1bGxrV2pESllaVTk4RHF6OE1KOG1QeVE4RUM0QnlaM3BINHA1Z01KczY1MFZvRTNaVFZTV2xzb3FIU1FwMTFlOTFXdjNobm5XX3pVcUFFSlR3UnBCRTBoQ25TSUZqRmg5QQ?oc=5",
-     "tone": "good"
-    },
-    {
-     "title": "Upcoming IPOs This Week: InCred Holdings, Veritas Finance, Milestone Gears Among 7 Mainboard Issues To Open",
-     "source": "Outlook Money",
-     "date": "06 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnU0UXE5ZVFNX1BCaW5OSkFBdGtXNW9mM1VOU0hLS0dtX2hTQk8zTnlBaVBsNUNCVG50WHB2YjBYeXUzM2h6cFFaNXg2ckp4djlrSkJlbk52VVhFTWU5V2VPeFllX3BfX2kzdkhXcmh3UUxkcjVtcW8wRk12SnFHMUlKNTloY2xocEhuMHhfT0wyM0QtcUxEd0xNY3JSS0I1M2dDM1daa09TcklQSFo3YUdCc0ZPSUZtMmtFX3Rn0gHLAUFVX3lxTFBRZ1lINld2Qmhpcm82UVFUeURYRF9tRXNoYnR0R2o1VFhCYm4zcmpUTzk1UmF6Y3lFbzd4aUNmaWhEaDRUa241SUEyTUo4YTc3OGFWSmdPY292NXl5MG9jOGdaR3pReGVySnNTcGxVQ0JRUzlKSnNmNEJjMXBYdjJFT2FoT1NpLTZLVTJqVmppZlRDcnRNaWJmT0RXcHJMY05DcUF0RWx6Nm9WLWh4VkVCQ1pOcE8yamRJLUJUTG0yQzE3VDlHekRWM1FV?oc=5",
+     "title": "Milestone Gears IPO: ₹728.10 crore FY26 revenue; opens Dec 08, 2026",
+     "source": "scanx.trade",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMzdiMkN2ckpQRTF6X1JZamRqS1oyVnUzVUxfamhjU0JyQlNwZXZOc05EUzJPRkI0VUF2eU9UT25ETFp3RUxUOHg5WDFJd0YtMk14Q2FOV1NrVFJEd0IzVk1RMmF1cm9IUzgxV2Q5Y1RYUnJPc3VPeldmaHJBRktaa29mc0d5Nm5lbzNuczRicGpZQnk2bFBveHFGVmNidlZWVDRYQmRvdl9Ea243RmEtb2ZwS3hzOGxhcGxDcFJsazllMHU4ejhyRHJnMHkxdW5NRlFN?oc=5",
      "tone": ""
     },
     {
-     "title": "All You Need to Know About Milestone Gears IPO",
+     "title": "Milestone Gears IPO Subscription Status Day 1: Issue Subscribed 0.17 Times",
      "source": "HDFC Sky",
-     "date": "05 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFd5N1hXMWkyNmZtanRVYWdRTnZmLTBzOEwyakJuSjJJV3NyMHc3Q3ZvcWJuSTBsRGpEVHgyNW1PblhpdzZEeGRUWjBOcVlyQ1V3SUpqRTNiSkFCblpnT3pUR1VrYzFUVWp3ZDBITkRvRmJYUFFCa3N3UjlzV1BvUlNqMFJQelU?oc=5",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lLTZsMllaSlBhOXlWc2I3VVFJS2M1NHhxdmhQVnhRNUdqdzRoaHBaWFFBN1Uxal9pckc0Q21hcG1DbDExNlZhNURIcUtRdm91RHJocU9HRnd5MWo1eVMtU2JxcWVzTmhyZUNjX2xuZFhPTTZValU2NE53?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Milestone Gears Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+     "source": "ET Now",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNek1zTlB3U0F6MXRldl9HNEt0TTRYaVVHTHgzNXVOYlhrOWZpUWtWSGxacURhSEpiNDNxZHJvWkJKa3JYdG4xSjB2YWFxMU4tSEU5dmRBakVWMG1uSmZjVjZCSlVIa0tTTXhadF9rU25DaWduOGJ5UGJmOWJKZ0JnLUYyUjU?oc=5",
      "tone": ""
     }
    ],
@@ -2458,7 +2057,7 @@
    "reviews": {
     "Subscribe": 0,
     "May Apply": 0,
-    "Neutral": 0,
+    "Neutral": 2,
     "Avoid": 1
    },
    "legal_name": "Mehta Hitech Industries Ltd.",
@@ -2492,8 +2091,30 @@
     "Continuous Product Portfolio Expansion Through New SKU Introductions.",
     "Established Customer Base Across Multiple Industries and Geographies."
    ],
-   "status": "upcoming",
-   "day_label": "Opens tomorrow",
+   "status": "open",
+   "day_label": "Closes in 2 days",
+   "subscription": {
+    "as_of": "Dec 08, 2026 15:03",
+    "rows": [
+     {
+      "category": "Qualified Institutional",
+      "times": 1.0
+     },
+     {
+      "category": "Non Institutional",
+      "times": 1.04
+     },
+     {
+      "category": "Retail Individual",
+      "times": 0.88
+     },
+     {
+      "category": "Employee Reservations",
+      "times": 0.94
+     }
+    ],
+    "total": 0.95
+   },
    "insights": {
     "metrics": [
      "FY26 income ₹330.3 Cr",
@@ -2514,24 +2135,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Upcoming IPOs this week: 5 mainboard issues, including Gujarat Victory Forging and Mehta Hitech Industries, to open from December 7; check price band, lot size and minimum investment",
-     "source": "ET Now",
-     "date": "06 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPRllWcG9CNWR5S0dHU19jWGlZM3ZLeXRWakxfaUVkMWRyNENkRmNLZGc1Smt3OXZhU21hOHhqYVZaUVBnd1hkOVRMOFZwMXRXb3FYeFkyR2hGd0NOS0V6elV0dDBacmZHWWdRQ0hGZmRMYWtaUHZFMGZvZ0pWcFhfTExCSkp5dzZqSXV3V2V5RHFyaTBISUdZZlRSMlpSSFh1UlV3WE1MWEpvRTJCeEJLT2NyOG00VmI1RFdiWmRieC1CRVlGVTdGTXhQZGluUGxLZzlnSGM4NzlyRG9ubEtCV0Z6b2tTanllYl96ZUtOYnJiS3ZoTjJMMktleFd2YllRam5DTTNMRms5eXJkZFZGakhldnBhQWZDalFpRmRqb3F5WUc1NmJRdFNZRkNUZjRYVjZzUFBOZGJsM0V5Ti05NXNOWDlrbXU5MV9FbEpB0gHTAkFVX3lxTE5tNHBRa0l5YmFabjlCSkhjLUFrUTdVSHlWbDltdUpQTG9DRkpDM2VPRjhiQ1BtRzhNSDdYWDUzRWMzNFBIazZKeFNlcWNudUVLSFdScmZtUURiNTUtNWhmTl9sQXVKRlFKWWlValBvOGlXdUlmN3lwWXJqVTZ0bEVQRVpmTC1wckp6N0w5ZFM4RFdIS19Ob2tFcUxpRlkyUThCeUFzMzJUMlI5NHZHTDc2aS12U0U5VnNvVVVhYUNTd1RqMVRRSU5EVGtTVzM1VHQzNzVmbURoRllEQkF1NEFmVEdQbUkzNGxMcmpXRlp6UUhDaVpqUC1GM2I3WnZpU1NhQmg2NVNsODFHN1hwWFh1WHFBTDgtRmllbGRJeURJT0habVR6ZHNzclZhLWgwTC1GMkdpbE9WUC1DQkluX1Z4SDJVR0V1UmxsQzkyeWI1bTl3QQ?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "All You Need to Know About Mehta Hitech Industries IPO",
+     "title": "Mehta Hitech Industries IPO Subscription Status Day 1: Issue Subscribed 1.30 Times",
      "source": "HDFC Sky",
-     "date": "05 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWZlbVo0QURWYmxEbTQ2ZmU2dXBybHFKdkFnM21RUlJseVpSZFEwLVpOOXVwM3duYWsxeUJtWndzU0pEWktMb2x5M1VUT3RIZXpWM2dPNm9qUE9FNURKYnJoeDhfeUtCZUJmNmNCZlphZ29UWmZCRHBSd24zU2RmdTQtbFhjTWh2bUFMYVQyS01WUQ?oc=5",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUR2ZEtUSnZHMzB1TjFUMzhLRlRUM1lLZEpXcy1HU1JvMWVOLVVrdHFaVFk0SmYzSXhIX250dmQ1VUIwQjl4VGJteFFmaFN5emNBNDQxVXBTMnNneVJpblo4S0pJZUFlUTNpTWEtNWpYTTBWZ2l0Y0dvSlFxSzVIazBTS1U?oc=5",
      "tone": ""
     },
     {
-     "title": "Mehta Hitech Industries Ltd – Share Price, Fundamentals & Ratios",
-     "source": "Multibagg AI",
-     "date": "04 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YcmRPeWhlS0VId3h6R3V5cDdBMTA1X0ZlYVgwdXJiYk1aZGl5TlQxUndkcFRyUXY1LXFGQzlWb1dQejZGYkE0ZzctVmVlSVVwSUxIYmVLMlB6TkRfSzZ5M21kNHg5Nl9CVFJmRHBOLTJ3RzRnNTJxYw?oc=5",
+     "title": "Mehta Hitech Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+     "source": "ET Now",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVDd2MVp5cmFKSGh2bXdGVnlYM3kyVWgtR2xYOXBwZXh6cDZYckhzQXB1Skd2dXM0X2VQaEpNSGhSeEQ3OE9nV1BoZzlWY0lfSmtobURoY3lVaDVrNlZhSzBzWFo3UVMxNjdGNkllcXRzaGN1aDEycHExSDllTTZZaA?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Mehta Hitech Industries IPO | Should You Subscribe? | Issue Size, Price Band and CNC Machinery",
+     "source": "Business Today",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZl95YXd1YkpXTmtLaDdEYTdvaWJOcUVlcXJMMExZdGt4NVN5aWNOZGlvSWZDSWI0Wi02Um9LODJBS3d3MGFRaFBQQmFteFotclZCdDJDUnBvOEdUWnJDaVZYTVpHdmJfdWJLa19JZzl4WGRrbmdmT2QxN0Z5a3pIT21hU1JkQk5Zc3BXeG5fbUhSLW55NzFXeUp3M2NVeW1sdkJtNDlyYk1ZRlM4RkNGMXVEOF9sTHJOQU9TWlBhMFZma1VYLW9uYXVYYWY3Y1k0Q09vUExPMFlkd2ZDQS1EczVDQngxeE5qNFJBNFVB0gHzAUFVX3lxTE5nMmxMY3MxTFdzZEE3V2hWX1ZwRURWTmVneFcyOTRkZkprOC1DeVpwZEtZTlJzN0UyT3pxRDFJSUJ0bFA0ejBhTGZEZHZJc0Vlak5xRXdZSlMyWDBwOGh0c3JUdFp3RmJYODlnZHYzS3I2SklkdFYwYk5yZWwyREhfeTRVamlqdm9BMVNiYmlnN2V0dm9JdXBnV3hrbno3X0hjTmM3TkpPRFN0YnpISHJHbHpVRmZQVnEwcE1fOVZvbGczMkxFaVgxNkQ1bnpUOHRUZVpPWWt1U05XQjVYYjdWU2hTa2lzaHllUEd3clhHVDlzYw?oc=5",
      "tone": ""
     }
    ],
@@ -2685,8 +2306,22 @@
     "Quality Control Standards Across Procurement and Processing Operations.",
     "Established Procurement Capabilities and Strong Client–Supplier Relationships."
    ],
-   "status": "upcoming",
-   "day_label": "Opens tomorrow",
+   "status": "open",
+   "day_label": "Closes in 2 days",
+   "subscription": {
+    "as_of": "Dec 08, 2026 17:05",
+    "rows": [
+     {
+      "category": "Non Institutional",
+      "times": 0.16
+     },
+     {
+      "category": "Retail Individual",
+      "times": 0.12
+     }
+    ],
+    "total": 0.09
+   },
    "insights": {
     "metrics": [
      "FY26 income ₹154.2 Cr",
@@ -2707,29 +2342,31 @@
    "business_news": [],
    "news": [
     {
+     "title": "Mother Agri Food IPO Subscription Status Day 1: Issue Subscribed 0.09 Times",
+     "source": "HDFC Sky",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uNXR0RWQ0dFZnangyT2ZncVV4OVdqQW1SZ1dNemlhNWpoVGh0MENQR19HQ1RtWnhLQVZCdnZoaTdKQk01ZUZTMFRjQkNld2JBclg2MVdHU0pHb3pJZkdidENPeDB3NjJMeUFHS0JOaWVZX05FaHJ3ZnZZUQ?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Mother Agri Food Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+     "source": "ET Now",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0p2MWNGaXpESU9kWWtkcG15ZlhDempkOUhacXpCdlUwNEVHVjVxRkpzb2xJMzB0aDUyZzNVa3JUcHFZa0JkOEloZXVpb1NEa2RjcmtwMUlmUWdaM09Ka1lqalZKbWhkRzVja0lTemd3ZnRCaDdUZ29tSUUxTnRDNHNjem9nUQ?oc=5",
+     "tone": ""
+    },
+    {
      "title": "Mother Agri Food Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
      "source": "Moneycontrol.com",
-     "date": "05 Dec 2026",
+     "date": "08 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YRHNJejRHSFN3OHRwMC0yLWlKbk9veGJmRGE2X0tfaHh2UHozY3VRbmpBSzRzTUNFamNQeTN5bUkwVUdtaldlYXkyMVBoODhRTGd4dlVXSXZVb3VmNmkzRmYwY2h4VFZJdjF2cllMRVpSX3B6eGhaMw?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Mother Agri Food Ltd – Share Price, Fundamentals & Ratios",
-     "source": "Multibagg AI",
-     "date": "04 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02LWtMVG9NUnZTLTU0UFhRZy0zVzJpUVNjWW5Od3plZzJuTWJWUVQyUVRPU2VSU1RZREZ5bFJZaTNzU05uYVkxOGVHSndJUndRRTJaT3MxdzVOZndMc1N1YU9rMy1nYXVMc1dtWEdrWQ?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Mother Agri Food Limited: two crops made 78% to 92% of sales",
-     "source": "Multibagg AI",
-     "date": "03 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNk5ud2J0UW1HSmV5cGVEdFR0Q0hkbE9IYlBCRmd4Wk91QWQzVEtWa2ZETld6TmZKbzA0akhmakt3dXBQTXhKQXY2aHMyS2lpZ2JhX2xDT2Y2VTdBcGx2UFNnOUp2aWp6NkRwVXRlS3J1QkFIY1RtcTZRcF9ySThKU2ZnbGYyZ09kN0ZYcnRDOUhDdTlqcjdMbnVyenFqZm9nQUJCSkVmZVlEczZTaHdzSkVn?oc=5",
      "tone": ""
     }
    ],
    "key": "mother agri food"
-  },
+  }
+ ],
+ "upcoming": [
   {
    "chittorgarh_url": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
    "name": "Veritas Finance",
@@ -2835,7 +2472,7 @@
    "reviews": {
     "Subscribe": 0,
     "May Apply": 0,
-    "Neutral": 0,
+    "Neutral": 1,
     "Avoid": 0
    },
    "legal_name": "Veritas Finance Ltd.",
@@ -2843,7 +2480,7 @@
    "about_lists": {},
    "strengths": [],
    "status": "upcoming",
-   "day_label": "Opens in 2 days",
+   "day_label": "Opens tomorrow",
    "insights": {
     "metrics": [
      "FY26 income ₹1,848.6 Cr",
@@ -2886,24 +2523,24 @@
    ],
    "news": [
     {
-     "title": "Veritas Finance IPO: Good Growth Story, But Is the Price Right?",
-     "source": "Dalal Street Investment Journal",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU2ZBQzRmRTNhX0VFSlNhS0c0LXlUaVc1WXFQOUd3d29SUUZEVWg4dFRaVXFqYnJPTjZBeHBfaEQtWTg0MnhxSTZ2THVuN19PaDAyd0hsYVJvbmw1Um5jLXdUdVcxNVVGelhIT0VEVXNXT2ZiRngtdWxrOHVobS1GNi1sWl9mdzlOTDZ5Z1hsSDBteFZwc3dNbDdfUkdLMFJRMEJDWlRnNGZPR29zU3c?oc=5",
+     "title": "Veritas Finance Share Price Today Live NSE/BSE - Stock Price, News and Chart Updates 8 December 2026",
+     "source": "ET Now",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRk94VTZoNjVfcWkzcjY0UEJCU0NNSjhzYTh5TFc3TzNENWxYTzN6THVVMUZwT0UwOUdSTk9Jcm5sc240ZVlNU1paTXdSdWRBeUhEcDhYYWJiXzl0R1BKOGN6YkJZQ3BteDhqcENKbUc3UGlpMDJtMmp1X1hVV3l2cWJaMHM?oc=5",
      "tone": ""
     },
     {
-     "title": "Upcoming IPOs This Week: InCred Holdings, Veritas Finance, Milestone Gears Among 7 Mainboard Issues To Open",
-     "source": "Outlook Money",
-     "date": "06 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnU0UXE5ZVFNX1BCaW5OSkFBdGtXNW9mM1VOU0hLS0dtX2hTQk8zTnlBaVBsNUNCVG50WHB2YjBYeXUzM2h6cFFaNXg2ckp4djlrSkJlbk52VVhFTWU5V2VPeFllX3BfX2kzdkhXcmh3UUxkcjVtcW8wRk12SnFHMUlKNTloY2xocEhuMHhfT0wyM0QtcUxEd0xNY3JSS0I1M2dDM1daa09TcklQSFo3YUdCc0ZPSUZtMmtFX3Rn0gHLAUFVX3lxTFBRZ1lINld2Qmhpcm82UVFUeURYRF9tRXNoYnR0R2o1VFhCYm4zcmpUTzk1UmF6Y3lFbzd4aUNmaWhEaDRUa241SUEyTUo4YTc3OGFWSmdPY292NXl5MG9jOGdaR3pReGVySnNTcGxVQ0JRUzlKSnNmNEJjMXBYdjJFT2FoT1NpLTZLVTJqVmppZlRDcnRNaWJmT0RXcHJMY05DcUF0RWx6Nm9WLWh4VkVCQ1pOcE8yamRJLUJUTG0yQzE3VDlHekRWM1FV?oc=5",
+     "title": "Veritas Finance sets December 9 opening for INR 1,184 crore IPO, targets valuation of INR 5,508 crore",
+     "source": "PropNewsTime",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWTd2R24ydFl4Y1ZyZ1IyS0tIUGJjYktjZE01bnZzRHhUbXYwMnAzUkc3bnJfMExLWVE0Q0lBZ1ctSlJrT1dIay1ZRFNMcUhjN1VyLUhWdXdGMjVvY3FnTm92ZnZIS2FnUlFXWEo1VmZDVEFKX2JIRFVXemJ0bkZRT0IzLVN1Z2FOQmMxaXQzUy1fWGxFaVdXTFp6bi1WT0UybEp5MWxPLW1Ral9PMnpPeWt0bVBsRlZQRW14ZllSb2ZDa2NWRGJDd1ZXZDY0dTRGZngtMWNVTjVBdGd3UEJ1NnRVeWl0bVE?oc=5",
      "tone": ""
     },
     {
-     "title": "IPO Rush Returns With Seven Issues Worth Nearly ₹6,000 Crore, InCred & Veritas Finance Lead The Fundraising",
-     "source": "Free Press Journal",
-     "date": "06 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZF9KQ21MUWRCRnBEMmtHbmFSeFFHZEpHODYycmVfQ0g5T1lWSTNNUThiM0lyTGV3b2xCdkVnZTFhZmlrWEQ4cVdtUnlQQVk1YUw4Z0JMVkprSk4zYlNKbTJBVmlmbWJrdXBwU1ZZU0ZoU1gtSGhIRlBzM2ZfNUJMeFU0WlY4OWZqakxiUnB1Qzc1akNBX3NGUVhUTkNDWGtuQUFqc0g0QzI1cHdTRXBFMjJWcW9wcDdmeHlhMzVlU29vbEJsTUlFa3pMajZIVmw5OGx6TzVOME9iazY2QW9kUWhR0gHnAUFVX3lxTE1DLTR3UFp6VFE1dDZlSWp2ZTE3ajhnQmVST2J0dUg1RVJ5OFZSTkkxQjk3bTV6NEVDWEJhSDNHUTRUdkRJVjY2NEFDcGNyRmRjbEpNR2tJbzR6aW1aWm1CTTJjdHVrS3g2UUluaGZKUHJWeG9iTFo2RVpTVWhWaTNNVkxYc1NRWGIzUWUzcjJwT0xrUlJwVXQ0cGt1SkV5el8zS3R6dUxoOW45aXk0YzNTQW9BWUxEaEFyOFlodHA4S09hTnFIYV9CamlsQ3JjNlMtbUR0X25pdVI1WUQtY1pYd2R5aVdRbw?oc=5",
+     "title": "Veritas Finance IPO review: high yields, weak returns on equity",
+     "source": "Value Research",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2lKTnRtbGdWYW9XM2pqRnpOaWdYaVNFWnNUWThUNjhhLUp6X2wwemNiOGZic19iRVNfb3Ruak5HVTNZdHU2aTRxY2JfX2RTVXhiTlAwa0xSWERpMDVRZWVHVHd4NHhjN0F4ZkZVNDRoNWhWQl9hdmhTdjY5ZXlKWDdwRGw?oc=5",
      "tone": ""
     }
    ],
@@ -3014,7 +2651,7 @@
    "reviews": {
     "Subscribe": 0,
     "May Apply": 0,
-    "Neutral": 0,
+    "Neutral": 2,
     "Avoid": 0
    },
    "legal_name": "InCred Holdings Ltd.",
@@ -3022,7 +2659,7 @@
    "about_lists": {},
    "strengths": [],
    "status": "upcoming",
-   "day_label": "Opens in 2 days",
+   "day_label": "Opens tomorrow",
    "insights": {
     "metrics": [
      "FY26 income ₹2,572.7 Cr",
@@ -3055,25 +2692,25 @@
    ],
    "news": [
     {
-     "title": "Incred Holdings IPO GMP, Date, Price Band & Review",
-     "source": "IndiaIPO",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MdmdWZHFQUnoyajBNT1pEbWRaZ1ptU043TTNLM3hhUXFlZnBIallkblNqNGNya28yWE5MaGx1NUNXbDFFRGo2WmRhWW8wTGw1SmlfaEhxZkJDWVRKSXNpemFzaw?oc=5",
+     "title": "InCred Holdings IPO review: Why the lender is cheaper than peers",
+     "source": "Value Research",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkVjWWF0LXB1NzN5RldjSHloY0lQS25aQUdtWVdGMFBrSkVSTGo0N3hzSEc2MTlXa0NoSG1URmJXVGNjcU1wZUhUTXltTGh4eHlZRFZocEFDZU5PQlB4VUV5T0xlVk1FcU9XNDdnWlRLUWtMOS1uUDdmS1BCT012TURzTUQ?oc=5",
      "tone": ""
     },
     {
-     "title": "InCred Holdings IPO: Key Dates, Price Band, Subscription Status and Listing Expectations",
-     "source": "Deccan Herald",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmRoY0JpUk5JM0dxLWt3RnVaVzNmSjl1S045VjVlclpMU3FrSktnV0Q2eFNIQXpwSmEteDRYYlNLZE1zZVlXVXNWNmZDS2NyaWVYV1FUbWNiSGFuT0hzWVZrekc3T1B1d1Q2NHhFWng3VXVPYUtjeWQ3eVYwUG9SRUVReWlyZzczNXhFajZiWVVKeW5wSnVWaUhjc1dRWWtTNURpX2VWOGJoV2F5eThkQTVGRzN0TDJkeEliaExndXluRkc5ODVnUFUtOHVmQm8?oc=5",
-     "tone": ""
+     "title": "InCred Holdings’ H1 FY27 profit jumps 65% to ₹320.5 Cr as it readies for its IPO",
+     "source": "The Covai Mail",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnp5c0RoMzFjWmFNdGNjalZobmE0SFUzTGZYdEkzUTZtS2tDUmE0ZEtRbTBOS2pnZlpDb3pfcGFVNk5jRm9ySTBMRExQcHF6NXlVa25IcWdjT0VzZ3hGZVhfSm5WUS11N1NMVzNFY1AwTWxIaDlUZ1J3bnd4dkZvenZEb3UzSGtiN3M4X2VHck4tQnYxR3ZDT1AwRGlzZmhrTXBWYkZiZG1ZX1h5clE?oc=5",
+     "tone": "good"
     },
     {
-     "title": "InCred Holdings IPO: Everything Investors Need to Know About This Upcoming IPO",
-     "source": "Moneycontrol.com",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVDJ2QjhOd3NIaW1HWG1lNzAxd2ExN2t3WG1SMGhONG9odFdRMC0xSkh3QnVfYXo2ekxLTk9kY3JGYkJkTjVjSlJpbXhUd3pGMVB3WkJMSDRPSWF3STdvd3dDTkpoQk9pbW1zWGtURURjc20zQTB2T2RSYVJkUmN1WGJUZ011NVFzRGhjeEdKNl90VklrcElWYXhsTkR6OHBkb2dfNEJQY0lxNnZVS1poS25GM2twbmsxcW1PVmhJcXpzTXY4VTlSV056V21rUUs3UWfSAdcBQVVfeXFMT0Rhc09sMnVTVkVYTWFMWmtYWXNIMHZyUGgxY0ltMkg2WGltWmdPYnVNRG9XYlVIVWcwc2VPNG5fM1FSS0QzMkdLOTVLLWRtN1hUNkxaVkFzZVQxTmdlOGV2WnRfeVEtMUVyc2JlTHM2X1ZDaFlMeGhPTVhQODRDRWxXYUN1dkhZV0Z1Rk5Yd1V0TzRfMEhQYmp0Tko1emF4bUktRk84S1FiQ3FaekxnU0pWbDN0LUg1eDhXcHJ4cXZlS2dXRV83WEdqbE56NmFTdW56R3puWWc?oc=5",
-     "tone": ""
+     "title": "InCred Holdings sets December 9 launch for INR 1,494 crore IPO, values company at up to INR 9,475 crore",
+     "source": "PropNewsTime",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOE1FTjR0Z2dDMUF3SE9zUDR5VEtoT0ZxUkpaMHdtSS1rMjZZWnBUakM5d0M3ckdqdWl2SWNfTTlJQzJVdEtlN0xHNktSUnNXNkVVU1BfNlgtcl9QVms2YUdYMzNrZG14Zlk3TXMxcHFubTAwaW14NUFrN29fMm5DQXhDMFNwalFXOXBYcnlRaGROTUZDWWZmUEhnWjdhWXY0ZW1xTC1tRXlyZHNUczhiTmRNSDBoeUs2RUQwQXdncGVvMVVMR24zZnB6QW40aGtLQmxTbW4wdzdDb0hKbDBYV3Y5bE9POFotVXc?oc=5",
+     "tone": "good"
     }
    ],
    "key": "incred holdings"
@@ -3216,7 +2853,7 @@
     "Strong Industry Relationships and Market Reputation"
    ],
    "status": "upcoming",
-   "day_label": "Opens in 2 days",
+   "day_label": "Opens tomorrow",
    "insights": {
     "metrics": [
      "FY26 income ₹22.4 Cr",
@@ -3410,7 +3047,7 @@
     "Diversified Product Portfolio Across Multiple Jewellery Categories and Gold Purity Variants."
    ],
    "status": "upcoming",
-   "day_label": "Opens in 2 days",
+   "day_label": "Opens tomorrow",
    "insights": {
     "metrics": [
      "FY26 income ₹156.6 Cr",
@@ -3443,24 +3080,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Aditya Ultra Steel IPO Date, Price, GMP, Review, Detail",
-     "source": "IndiaIPO",
-     "date": "06 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGlRWjItSlpuMzBTRlZzREZHZGVmcHM4bHFoSlpwbXhjWGh1V2oyNm1mbFpFbU5tcDZsR1FrZkZ3OVpMamRuZTVzdFhKdDA2eUNBLUJFUTM5V0lIb2dzZmpHY2JhSUtGUWhiSmt0VzFmRzh1MU1UR1BNbWpFcTVRaFhnQkZhOWcz?oc=5",
+     "title": "Aditya Creative Ornaments Limited IPO Opens on December 9, 2026",
+     "source": "First India",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVkh2ZDYwbW5SdEw3ZTFoREowM1JOYzBhel9uTFpVdWhHeDVwYXNKc3JqMXZrZGVnbnNveU1PWkFvbnhGenEyeWdzWFNIb0lub200aXh0RzZ1M0JCVWpwVDVuUldnQkJSUVJibTVaRFVtNDhTSk9yWTY0Q01wMUxSQnBUVVF0M0ZfLTl5b3ZPM2NSNjdfRF9makMyZ1RrMHhsWGNxbVFZb3Zzbmp4a0lWbFNod0JhM2cyc3c?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Aditya Creative Ornaments IPO: 28,000 Designs, 23 Artisans, and ₹49 Crore Still Owed by Its Own Customers",
+     "source": "Howl.Link",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtb2h1YVM1TUpvX20wdHhqZ2hKNmdmb1VWMG1qemFsb0F3bmFNOURBdU5ZeXdUc1pxSjg4?oc=5",
      "tone": ""
     },
     {
      "title": "Aditya Creative Ornaments IPO GMP, Date, Price Band & Review",
      "source": "IndiaIPO",
-     "date": "05 Dec 2026",
+     "date": "07 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XQzNpM2NBSzZpWVVVNXVHRnAxZEtDbVhHS09HaFVPVGFNQXVEbDVqU1BXTUZGeXZFdUJtc0VoZlZidHdOalZLeHFRdkxrNVBGOTFDU0ZodkI0dzB2Q1RyVmROYm9maVd4UXFPQVZwUks?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Aditya Creative Ornaments IPO: ₹38.65 Cr fresh issue; revenue hits ₹156.51 Cr in FY2026",
-     "source": "scanx.trade",
-     "date": "03 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmsycGRrVzRzYUk2NHVFNFFhbVNBSUQ2QXBVMEF0VkhuTVF6VmNhc1BBbEZTdzhtSGF4UHpnbnI1Qzc3X0ZwbjN4XzU2S0JiTVFHOU5sZlk0eGFBYlQ1aF9DMmtrU09JZW9kTl9rc3pJQkpjMXhocVp1TGNEMms4UEFPMkxtajlPa1JwN2MxYk5iNjJZazhrZVp0MnZ4RUFLbTRPQU9NbHEyR0U0aldxVGFnaW1KOGZLN0JaZXlfWVBtRjdDYzg0ZVRJYTkxdS1VdVVQMnVvbVk?oc=5",
      "tone": ""
     }
    ],
@@ -3607,7 +3244,7 @@
     "Track record of consistently delivering strong financial growth with robust return metrics"
    ],
    "status": "upcoming",
-   "day_label": "Opens in 3 days",
+   "day_label": "Opens in 2 days",
    "insights": {
     "metrics": [
      "FY26 income ₹1,098.0 Cr",
@@ -3631,24 +3268,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Haldia facility expansion planned in Lalbaba IPO",
-     "source": "Urban Acres",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SeTBiUWJ2ZkViVXlKNU04SVBQX0tESnNTSHl3endOX1dqLTY1SE1iOTNqOXppMGRnYUczdmtNbFBMNXZpU0N3Mi05WmxHWjZTN0dSc2FSVjk4Yjd2RnZLTjNtR2NNTHVhQnZ5RkY2WTFLMV9KU0pxU3Nn?oc=5",
-     "tone": "good"
+     "title": "Lalbaba Engineering IPO Price Range, Listing Date, Subscription Data & More",
+     "source": "scanx.trade",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DcWFMWVhqNGNSQnNtRWRyQjdaWDNVNGhib0JZdGEwTTZab2RKZHhJRHlRZU1JZlA0VXJWV3ZHMC1DcklQRjIzMXA1anQzS3h4d0lSSTNuVGtjQ0VGQ1ZGZg?oc=5",
+     "tone": ""
     },
     {
-     "title": "Lalbaba Engineering launching IPO December 10-14 at ₹400-₹422 per share",
-     "source": "NewsBytes",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa25oUEJJaE1LWnpfcWMyQ0ZWbkdYclkwQU5XRkRkaU1GeHZXdFAxOE5uOXV4WWdEME9lZkpyaXE0U3JuVy1NY2Q4Z0tpSlUtZGJQVlRVeVVXSURsSHRfU0dYbzVJNFdDUlEzeUNtc0o4NDZ1Rnp1THhKcDczQk15bEw4a1RGOWlHRGUzV0JsQ0F2NmRjdDRhQ2tSV0QtNHN5M2hRdEhwdm56YjM4dS0wcUhES29EZ2tUa1NTZ1hR?oc=5",
-     "tone": "good"
+     "title": "Lalbaba Engineering Sets IPO Price Band at INR 400–422 per Share",
+     "source": "Tube & Pipe India",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NamZ3LWZZVC1hWWxOVHRiX0RQcjJUNXBTb0tWQWRSWmh1VDJMQkhpSnVfb0RJYTR3aHlDalJWZEFFT2FTeUppMnlqUE83M0NtbGFnZ2wwZ19xNks3eFlKQzl3bjFNQQ?oc=5",
+     "tone": ""
     },
     {
-     "title": "Lalbaba Engineering sets IPO price band at ₹400–422",
-     "source": "TradingView",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnlKT1Z6eElLS1JIX3oyN05SaC16VHBIaHRQdFBkVXQ5djZ6eW5yUmJSV2FPNzl5am9zWU1vcnJCcXNQLXpYZzc3bXZEOWRRelN2RHdOVTRQdHlYeVhhdXFGampUSGpnelVpQWU1bDE5Q3FvM1duRWxXRHZxRW4yNjRZSGtSOWxOTGRxR19WdTFsWU5qS24zUHY3YlZzWl85OFUySkVJcFAxSG8?oc=5",
+     "title": "Engineering Excellence Takes Flight In The Market: Lalbaba Engineering IPO To Open On December 10.",
+     "source": "TRIPURA STAR NEWS",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeU50OFMzWVBFbFRabXBQcnBKVHpDRFV3UDhONURkQmdLZ3VjQzBkSC1UOEk1c053MUxkaEJsODd1eV9wbzhlbzF5WkVYamhRTHNxZDNRam1sUnNwTnJKejBwQ2ExY2xUWmZraW13SEEyUVBmQ0RpQkE0QXo1YjI1XzFucjNpenViY2xRQUpXMFVNaE5jLVBrZ3BZVHlLMXhFd1MzdFlyNzhMU1NQWDVyNzBnZ3ZqcjNYVXlvT3prTm9XLXVUWHIzUA?oc=5",
      "tone": ""
     }
    ],
@@ -3795,7 +3432,7 @@
     "Experienced management team and consistent track record of profitable growth."
    ],
    "status": "upcoming",
-   "day_label": "Opens in 3 days",
+   "day_label": "Opens in 2 days",
    "insights": {
     "metrics": [
      "FY26 income ₹1,601.5 Cr",
@@ -3828,28 +3465,427 @@
    "business_news": [],
    "news": [
     {
-     "title": "Social Worth Technologies Ltd IPO",
-     "source": "Moneycontrol.com",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ3JzWk52RW12VW1lZ3FWOE5rQ3FGeDZKOHQ2Um1VN0xvS0JiU21MTlc3aV9pZWYtek5CdllEdlFjMWNQMHJlakYwcW1SakZMd000aEQ4OHBfWHEwUXlzeUFlSFRQWGtYTUdtbkVLREw2MUVYbDR0S3RVeEY0OWE0WEZaZw?oc=5",
+     "title": "Social Worth Technologies IPO: Investors Can Bid for 83 Shares at a Minimum; Issue Opens December 10",
+     "source": "Business Upturn",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUmJGMEtFMmh4YmpPRllfZFpnZVNtWURYdXVobFlFU2tnTFhsOXdxYXAzMXc3Z2lRYmJ3d2IySm5vem1wTkctcHVWcGRsd0ljOWprRUVjRXFEX2psVDBPZEh0VDNSUVBtWnZUbWFFVk9uTTJfTE9BbkpLQlh6ZGhzdVkwOVpicnJfZkNDbUJHSjAxQ3o4QXJTejlRZzFpWGNzR0Z3UjNiSDQ2UGhPS3duYmFjOXBaSXZOcnVMMmVseTlZMGZWdlBJLTdvREhDN29w?oc=5",
      "tone": ""
     },
     {
-     "title": "Social Worth Tech (Fibe) sets IPO price band for Rs 1,418 crore offering",
-     "source": "FlipItMoney",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmwyckc5N0ZwYVVoWW1GMGFKUWZ1bTRfRk5YRlhGdUs4WEF1b3ZwVENMZ2dHV2xNVVFjcDV1bEdVVDh1bTlFRkxtdFAzMWI3d0xpS0U4S2FlRVdVZ3dVVkRTV3R4SUZ2MUdOd0xwOGluWFR5cGltdjVIRDJPb1hsMEJGd3F4VVBSaTBFS2tXX05JQ2RjQURYQ0tCVzk?oc=5",
+     "title": "Opportunity to Bet on Social Worth Technologies IPO.",
+     "source": "TRIPURA STAR NEWS",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNekFtV1doYmt4b2NtSWZhSkR3bklCSmp6NVJGWGpfdmhTR2xHYmxKSHMxeGhCLU1DRjV6RE11bTVKcFQ2YWhUTzhaamVvckg0RkRjYmVKOE9wUHNLNkJyOU55MXdxTG1rMUxHZ21Hb3FBZVFhUF9hY01RdXBrcXpCR25ZM21kRjRTelhtag?oc=5",
      "tone": ""
     },
     {
-     "title": "Social Worth loan growth brings Rs 125.17 crore write-offs",
-     "source": "Multibagg AI",
+     "title": "Social Worth Technologies Sets IPO Price Band for December 10 Launch",
+     "source": "Alice Blue",
      "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1AzMC11ejZSMTN1cFh6YTZiU2JQbmRiTWJGQVRxbk5hVV95ZF9Gd3FQVGpGeGVxRHNyZm1PY1p2LVZqd2FUSnFGdUoyTHVuUFVHZHE4QjN6Ui1VdnZqTnRjbU5VMUtwVVh4T0lzbXB4c09EUW9UaWhlbjFwa0VqRXhxZzctTGFyQmhFdDRvVUFUUU9MbnBIT2tHem5PMURuLUUzR2psd1RJQXJIaDc2ZFNOT1pEQQ?oc=5",
-     "tone": ""
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblJiV2JRQkJFLUdoQ0laV0MyZDZXd1Z5VzVlYk5DdmIza1BQUWo1aFVxWU4yYVJzTUJGY2RXS0J0alFyRW9CS1VZS0k2eDB1TDliQmJYM3ZuRUZRSDFpa0dSSEhVdVQzSXVDUVdTbm1RS1U5dXJzMk0xS2tCaGRoNEVQTXlic2puYktMYjJqc2pEUmFUdUs1MkJwTTlSV2o1TW9B?oc=5",
+     "tone": "good"
     }
    ],
    "key": "social worth technologies"
+  },
+  {
+   "chittorgarh_url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
+   "name": "Oravel Stays (OYO)",
+   "open_date": "2026-12-11",
+   "close_date": "2026-12-15",
+   "ipo_date_text": "11 to 15 Dec, 2026",
+   "listing_date": "Fri, Dec 18, 2026",
+   "face_value": "₹ 1 per share",
+   "issue_type": "Bookbuilding IPO",
+   "sale_type": "Fresh capital only",
+   "listing_at": "BSE, NSE",
+   "type": "Mainboard",
+   "lot_size": 1153,
+   "price_band": "₹12 to ₹13",
+   "price_high": 13.0,
+   "issue_size_cr": 3350.0,
+   "min_application": {
+    "label": "Retail (Min)",
+    "lots": 1,
+    "shares": 1153,
+    "amount": 14989.0
+   },
+   "financials": {
+    "periods": [
+     "30 Jun 2026",
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "rows": {
+     "Assets": [
+      20744.02,
+      20019.9,
+      16695.32,
+      6443.47
+     ],
+     "Total Income": [
+      2884.34,
+      9697.93,
+      6325.89,
+      5541.59
+     ],
+     "Profit After Tax": [
+      353.02,
+      994.18,
+      244.82,
+      229.58
+     ],
+     "EBITDA": [
+      760.45,
+      2885.07,
+      953.43,
+      1279.98
+     ],
+     "NET Worth": [
+      6913.85,
+      6547.13,
+      4763.9,
+      1856.55
+     ],
+     "Reserves and Surplus": [
+      484.24,
+      -519.05,
+      -42.14,
+      -92.66
+     ],
+     "Total Borrowing": [
+      7800.73,
+      7809.56,
+      7144.05,
+      3602.97
+     ]
+    },
+    "unit": "Amount in ₹ Crore"
+   },
+   "objects": [
+    {
+     "object": "Investment in the Subsidiary, Oravel Stays Singapore Pte. Ltd. for repayment/prepayment, in part or full, of certain of its borrowings",
+     "amount_cr": 2512.5
+    },
+    {
+     "object": "General corporate purposes",
+     "amount_cr": null
+    }
+   ],
+   "kpis": {
+    "Debt/Equity": "1.62",
+    "RoNW": "5.07%",
+    "NAV": "4.65",
+    "P/B (x)": "2.80"
+   },
+   "valuation": {
+    "EPS (₹)": {
+     "pre": "0.66",
+     "post": "0.80"
+    },
+    "P/E (x)": {
+     "pre": "19.7",
+     "post": "16.25"
+    },
+    "Market Cap at Offer Price": {
+     "pre": "₹19,606.96 Cr.",
+     "post": "₹22,957.04 Cr."
+    }
+   },
+   "reviews": {
+    "Subscribe": 1,
+    "May Apply": 0,
+    "Neutral": 0,
+    "Avoid": 0
+   },
+   "legal_name": "Oravel Stays Ltd.",
+   "about": [
+    "Incorporated in 2012, Oravel Stays Limited , popularly known as OYO , is a multinational hospitality company that operates a technology-driven platform connecting property owners with travelers seeking affordable and quality accommodation.",
+    "The company partners with hotels, homes, resorts, and other hospitality establishments, enabling them to leverage OYO's technology, brand recognition, and operational expertise to improve occupancy, revenue, and customer experience.",
+    "OYO provides a comprehensive suite of technology and operational solutions to its partner properties, including dynamic pricing, revenue management, booking distribution, property management, customer support, and performance analytics. Through its digital platform, travelers can easily discover, compare, and book accommodations while benefiting from standardized services, competitive pricing, and a seamless end-to-end booking experience.",
+    "The company offers a diverse portfolio of accommodation formats under brands such as OYO Rooms, OYO Townhouse, OYO Homes, Capital O, Palette, Collection O, and Sunday Hotels, catering to leisure travelers, business guests, families, and long-stay customers across multiple countries."
+   ],
+   "about_lists": {
+    "Business Verticals": [
+     "Hotels vertical: Sunday, Townhouse, Townhouse Oak, Palette, OYO, Motel 6, Studio 6, among other brands, spanning India, the United States, the United Kingdom, Southeast Asia, and the Middle East.",
+     "Homes vertical: Professionally managed vacation homes and short-term rental properties operating under brands such as Belvilla and DanCenter, CheckMyGuest primarily in Europe and Australia.",
+     "Listings vertical: Storefronts in Europe listed on its platform for a fixed subscription fee."
+    ],
+    "Competitive Strengths": [
+     "Scaled platform providing full-stack, integrated technology, brand and operator solutions for hospitality",
+     "Asset-light, scalable business model with low-cost, centralized systems built in “India for the World",
+     "Scaled global footprint with leadership across focused markets",
+     "Trusted brands with a strong Customer distribution network, generating a significant share of direct demand"
+    ]
+   },
+   "strengths": [
+    "Scaled platform providing full-stack, integrated technology, brand and operator solutions for hospitality",
+    "Asset-light, scalable business model with low-cost, centralized systems built in “India for the World",
+    "Scaled global footprint with leadership across focused markets",
+    "Trusted brands with a strong Customer distribution network, generating a significant share of direct demand"
+   ],
+   "status": "upcoming",
+   "day_label": "Opens in 3 days",
+   "insights": {
+    "metrics": [
+     "FY26 income ₹9,697.9 Cr",
+     "PAT ₹994.2 Cr",
+     "PAT margin 10.3%",
+     "Income +53% YoY",
+     "PAT +306% YoY",
+     "Post-issue P/E 16.2x"
+    ],
+    "flags": [
+     {
+      "tone": "good",
+      "text": "Strong growth: income +53%, profit +306%"
+     },
+     {
+      "tone": "good",
+      "text": "Profit up 3 years in a row"
+     },
+     {
+      "tone": "warn",
+      "text": "High debt/equity 1.62"
+     }
+    ],
+    "partial": "Period to 30 Jun 2026: income ₹2,884.3 Cr, PAT ₹353.0 Cr (part-year, not compared)"
+   },
+   "business_news": [],
+   "news": [
+    {
+     "title": "OYO IPO 2026: Oravel Stays IPO Dates, Price Band, Listing Date and Astrology Prediction",
+     "source": "GaneshaSpeaks",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbnNiakM5ZUY5WElFTUJPX3lSbFZ1MGdaQVVvbEtSOHZRbkJBbGt3Sk1EbVBfRlZST1VYd1NKaEpWZkxKcFlFSzYxb2JWRVVNVEhVLVhHdmVjY3diaW1GTTRlaGFQQ2o1SG5ZcGFBSmNVbkNpbHNXdEFzREs1NGhFZWVxU1FsV2lJT0hZQnJOWXRoNTdvRXNZMjRCS0JTZVdSeDhQTDFpQTB3QW9uRmRkUzBNMA?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Oravel Stays (OYO) IPO: 5 Things to Know Before Investing in the IPO",
+     "source": "Equitymaster",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN2xCcUp4UXJqa0ZRWWk1RkZ6TVA0Nmgyc05WTlloenhMN3FwMzFwcGsxUmdZWnVMZ043QU1veGM4SFdEVXpFdTJWdjNwR1ZyanVCbnJ1Smhoa1k4M295MzN2a1RxMGFKR1B6Q0QzeW5DWUJDQnpLZEhEZTlINDY1LUh3cGUzTkV5Q0lYNVRwSDJjcTRMdXlxTkZyQVVxN1l2MkVOek9rSVRhaDRZWllIZzlmU2ZmSkJ5Q0RmYktGeFduN3JMSE1jUGpsV3lrOE5m?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Oravel: 84% of nine-month revenue came from outside India",
+     "source": "Multibagg AI",
+     "date": "07 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeUpacnNpVHR6bWZjM3lwaS1pZDRvaEZtSzlBd2dYanNtenJJcTlYd0kweDg2djZFVkdYX0dmZFNtdUF1X1FOUEtmZEdSS0YxRGUxZ2F6Mk9OLWpWNEEzZ3VzaHU0RlV1Y2w5Z3E3QkNYMF9LNlAxQ0pXNzdqZWJ6OUUwU1ltbV9VTmlzQmltT3phWHQtWk93X2VvbkZ5SVdGekR3RHllcEVWemxTNTNxOF9HdEQ?oc=5",
+     "tone": ""
+    }
+   ],
+   "key": "oravel stays"
+  },
+  {
+   "chittorgarh_url": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
+   "name": "Atomberg Technologies",
+   "open_date": "2026-12-11",
+   "close_date": "2026-12-15",
+   "ipo_date_text": "11 to 15 Dec, 2026",
+   "listing_date": "Fri, Dec 18, 2026",
+   "face_value": "₹ 10 per share",
+   "issue_type": "Bookbuilding IPO",
+   "sale_type": "Fresh capital cum OFS",
+   "listing_at": "BSE, NSE",
+   "type": "Mainboard",
+   "lot_size": 118,
+   "price_band": "₹120 to ₹127",
+   "price_high": 127.0,
+   "issue_size_cr": 1329.57,
+   "min_application": {
+    "label": "Retail (Min)",
+    "lots": 1,
+    "shares": 118,
+    "amount": 14986.0
+   },
+   "financials": {
+    "periods": [
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "rows": {
+     "Assets": [
+      1194.64,
+      951.13,
+      844.97
+     ],
+     "Total Income": [
+      1324.03,
+      1000.65,
+      825.93
+     ],
+     "Profit After Tax": [
+      -148.88,
+      -117.41,
+      -199.08
+     ],
+     "EBITDA": [
+      -33.0,
+      -20.79,
+      -132.33
+     ],
+     "NET Worth": [
+      222.04,
+      107.91,
+      201.44
+     ],
+     "Reserves and Surplus": [
+      204.47,
+      90.45,
+      183.97
+     ],
+     "Total Borrowing": [
+      257.53,
+      176.31,
+      159.6
+     ]
+    },
+    "unit": "Amount in ₹ Crore"
+   },
+   "objects": [
+    {
+     "object": "Repayment / prepayment, in full or in part, of certain borrowings availed by the Company",
+     "amount_cr": 90.0
+    },
+    {
+     "object": "Brand awareness and performance marketing activities",
+     "amount_cr": 130.0
+    },
+    {
+     "object": "Investment in research and development",
+     "amount_cr": 100.0
+    },
+    {
+     "object": "General corporate purposes",
+     "amount_cr": null
+    }
+   ],
+   "kpis": {
+    "RoNW": "5.86%",
+    "EBITDA Margin": "-0.68%",
+    "NAV": "6.36"
+   },
+   "valuation": {
+    "EPS (₹)": {
+     "pre": "-2.89",
+     "post": "-ve"
+    },
+    "P/E (x)": {
+     "pre": "-43.94",
+     "post": "-ve"
+    },
+    "Market Cap at Offer Price": {
+     "pre": "₹6,543.69 Cr.",
+     "post": "₹6,968.69 Cr."
+    }
+   },
+   "reviews": {
+    "Subscribe": 0,
+    "May Apply": 0,
+    "Neutral": 0,
+    "Avoid": 0
+   },
+   "legal_name": "Atomberg Technologies Ltd.",
+   "about": [
+    "Incorporated in April 2012, Atomberg Technologies Limited develops and manufactures consumer appliances for Indian households under its Atomberg brand. The company also designs, manufactures and supplies proprietary components, including motors and electronic controllers, to business customers across various industries through its subsidiary, Atomberg Innovation Private Limited.",
+    "The company has developed an in-house technology platform covering motor design, power electronics, control systems, firmware, software, connectivity and product design. This technology enables Atomberg to develop energy-efficient and technologically advanced products across multiple categories. Its consumer appliance portfolio includes home appliances such as ceiling fans, other types of fans and smart locks, as well as kitchen appliances such as mixer grinders, water purifiers and cold-pressed juicers. The company focuses on combining energy efficiency, smart features, modern designs and improved user experience to differentiate its products from conventional appliances.",
+    "Research and development is a key part of Atomberg's business strategy. As of September 30, 2026, the company had a dedicated R&D team of 415 employees, representing 32.86% of its permanent workforce. During Financial Year 2026, it spent ₹867.89 million on research and development, equivalent to 6.71% of its revenue from operations. Its product innovation and proprietary BLDC motor technology have helped it establish a strong position in India's premium fan market. According to the Redseer Report, Atomberg held approximately 46.08% market share by cumulative sales value in the premium fans segment during Financial Year 2026, making it the market leader among scaled consumer appliance companies in this category.",
+    "Atomberg operates an integrated manufacturing setup in Pune, Maharashtra. Its Chakan manufacturing facility, spread across more than 283,000 square feet, had an annual installed capacity of 6.24 million home appliance units as of September 30, 2026. The facility manufactures various products, including ceiling, table, pedestal, wall, and exhaust fans, as well as smart locks. The company also operates a dedicated components manufacturing facility at Chakan-Varale, covering approximately 159,000 square feet. These facilities allow Atomberg to manufacture key components in-house, improve quality control, and reduce its dependence on external suppliers.",
+    "The company follows a digital-first sales strategy supported by an extensive offline distribution and service network. It sells its products through online platforms, distributors, dealers, and retail outlets across India. As of September 30, 2026, its distribution network included 621 distributors and direct dealers, 51,378 retail touchpoints and a service network covering more than 18,000 pin codes.",
+    "Atomberg has also recorded strong revenue growth in recent years. Its revenue from operations increased from ₹7,969.76 million in Financial Year 2024 to ₹12,937.67 million in Financial Year 2026, registering a CAGR of 27.41%. For the six months ended September 30, 2026, revenue from operations stood at ₹9,636.10 million, compared to ₹6,518.55 million in the corresponding period of the previous year, representing growth of 47.83%."
+   ],
+   "about_lists": {
+    "Competitive Strengths": [
+     "Strong in-house R&D capabilities and a proprietary technology platform that support product innovation and expansion into new appliance categories.",
+     "Integrated business model combining consumer appliances and proprietary component manufacturing.",
+     "Established premium consumer brand with a leading position in India's premium fan segment.",
+     "In-house manufacturing capabilities for key components, supporting product quality and operational efficiency.",
+     "Extensive pan-India distribution network supported by a wide retail presence and service coverage.",
+     "Experienced management team, founder-led business model and strong institutional backing."
+    ]
+   },
+   "strengths": [
+    "Strong in-house R&D capabilities and a proprietary technology platform that support product innovation and expansion into new appliance categories.",
+    "Integrated business model combining consumer appliances and proprietary component manufacturing.",
+    "Established premium consumer brand with a leading position in India's premium fan segment.",
+    "In-house manufacturing capabilities for key components, supporting product quality and operational efficiency.",
+    "Extensive pan-India distribution network supported by a wide retail presence and service coverage.",
+    "Experienced management team, founder-led business model and strong institutional backing."
+   ],
+   "status": "upcoming",
+   "day_label": "Opens in 3 days",
+   "insights": {
+    "metrics": [
+     "FY26 income ₹1,324.0 Cr",
+     "PAT ₹-148.9 Cr",
+     "PAT margin -11.2%",
+     "Income +32% YoY"
+    ],
+    "flags": [
+     {
+      "tone": "bad",
+      "text": "Loss-making in FY26"
+     }
+    ],
+    "partial": null
+   },
+   "business_news": [
+    {
+     "title": "Atomberg Reports ₹15.9 Crore H1 FY27 Profit as Revenue Grows 47.8% to ₹964 Crore",
+     "source": "D2c Insider Pulse",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUFSRXhpNUtOdjNRRnNTQ2pQcEl1UkNLUnlTWllFMllQTTk3R1MtTnEtcmE3M05oM2dJZkEyZUxhOXVPVl8tY09rTXVOdmRKcGVXZ0R5V2hRVVhxWi03MDRPSnVfNVBnZGhpbnFVZzRIS3BETmszR0k0LTdvc052R3F1dmgyMWRLSUI1SGRudlhmcHF1YUNDa3ZwLUNnSXhoM1NZdXpLc2xRcEJpM0s4SXhxenJ1NzlIcVpsLWMxRHpDOVU?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Bombay High Court Restores Injunction To Protect Atomberg's Fan Design From Imitation By Stove Kraft",
+     "source": "LiveLawBiz",
+     "date": "23 Oct 2026",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbFhFZTdobjNhUU5OdExoRjZraXAzVTBoeEFTTFNrMEcwRjRkOUZReXlJTXRoSFBaMXlGM3o2dk53VkpPUW1CU2JLUFNVU0laQkxFYlZZaU5iLXcweGRrZlBpVWJ1Q2szLTF5S1h3RjVYYXRibjllaFVwZXl5bW9xRVBnLTA2cDE5U0RKcVZvS0FNTGRlanZCR3pLSG5QV1Z3MVFJSTZIRndNd09qQmdDZGJqeUNNeGRDalZlT1IwTk1HRVU3MksyNUNhbm9nRVRzMGpnNFloRdIB3AFBVV95cUxNVjREN0dkdjk5OGlZNTBGdzVlQkh0WndYWEVJXzhNTXJHQmh5bVUxbnhxQm14SUZ2V1Q5WjdWRlZIVUlUZ0hUWWVQQWxITGw3Q091blVPVHhLTTVNMndNZkxXRzM0d3FGWWZqb0VoU1cxMXp1RzRaX19OSGwwUGVxRll4SmJOaW9yRjNUYTRkRlFqTEpaZnNwcUhjWGZDZlBlMjA1Ri1xMHZKVFdRd0ltWkZQYlYzNGR6U056aFhudy1adVRGNTh4cFg0b2UxbGxoMEE2elpyVlF0UFRI?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "The Atomberg case study: How a startup made ceiling fans cool again",
+     "source": "afaqs!",
+     "date": "24 Sep 2026",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQREVheGVQMnZ3S1R2enRiYjAxME00dkRDVkFCWG9palgxNGhzU1R6NC1QVkdKRXZVeTlYeEFCTW1FcUg0eklKbTZCcWxfUW1WYTB4UUszOENoSEo4blpXYUpEeGhCTDd4b0JfV0UwdV9yczBadlhPbVpnS3B5N1JDZ0NmaVJRem5HMDZFSTQtdGdlOG1yUVI1bUh5UG9MeHhkS3BWdExSajlqTmRwemc?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "72-year-old Voltas turns to 14-year-old Atomberg for help",
+     "source": "The Ken",
+     "date": "28 Aug 2026",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY2lCbFM5WHdvSGxXM3l3ZDY1ZG80TVhfNUdjT3djVVc5YWpiTmYwT01xaGFEcDFNVk5ObFdwMFZWS2d2aFJRakc1eGFkQVBicFhObDJ5REZXSDFwRzE0ZVZsbTlzcnlHWlZEWUhxT2Y5Nnh6NW8xdjIxSlUwajA1bU5hT1h3TXpuNExnQg?oc=5",
+     "tone": ""
+    }
+   ],
+   "news": [
+    {
+     "title": "Atomberg IPO: ₹1,330 Crore Issue, ₹7,000 Crore Valuation & Management Explains Growth Plans",
+     "source": "ET Now",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc254cGFOcjEtTGUtX3FFU200MzY2MmNXQXY1Yll6LVI3Y21IS2hYQi1SdEw5dFpiejktaHFmd1RMVWlJUFp3RVFDN19aTWYyUVk3VHJ4WVhDem1xRjhiRjNUS0xXQjZIdXFycXFkOGF6SGdXdjNjQkdnYUkwYmc4Nk5hUUVPdEdkcnpqeWdLckNEOVZZRHZ5Tjd4V3ZaZ1RJT2R3X1FJckpXaE53RXdLdFh5Zw?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Atomberg Technologies Limited’s IPO To Open on Friday, December 11, 2026",
+     "source": "Indianweb2.com",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzg1Ui0xX0JHZGlaOTRHdmFYQWNnbXJmaGI2djhLVl96ZXI0eVNyTWNCU1gzT3loM0dadFI2al9rWVlfSm1oUEx1MGt2MkZYTk82VjJVSWxwVS1SQXhsNmM3cEJabGhoeGcza1lwOWVHZ1ZfdDRwQ19fYXVJaGNNSzRTTQ?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Atomberg Technologies Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+     "source": "Moneycontrol.com",
+     "date": "08 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mX0VvOEI4eUNSampabzdMckIxNHpvY3pzekZXZXNmd1hLYnFabENDTlFuVWlMRTFjSDB5RE9ZUEVqYW5wOG1sX0xBQklrcW1GcUxVd0JpRzNROWhTWFpEakg4WVpmLWlCZkJROFZ6R1czUlhka1lYZkY1SjRiTjA?oc=5",
+     "tone": ""
+    }
+   ],
+   "key": "atomberg technologies"
   }
  ],
  "market": {
@@ -5761,40 +5797,31 @@
   ],
   "gmp": [
    {
-    "key": "a j packaging",
-    "name": "A J Packaging",
-    "type": "Mainboard",
-    "gmp": 9.0,
-    "gmp_pct": null,
-    "status": "Closed",
-    "updated": "7 Dec 2026"
-   },
-   {
-    "key": "matangi rubber",
-    "name": "Matangi Rubber",
-    "type": "Mainboard",
-    "gmp": 13.0,
-    "gmp_pct": null,
-    "status": "Closed",
-    "updated": "7 Dec 2026"
-   },
-   {
     "key": "swara baby products",
     "name": "Swara Baby Products",
     "type": "Mainboard",
-    "gmp": 1.0,
+    "gmp": 0.0,
     "gmp_pct": null,
     "status": "Closed",
-    "updated": "7 Dec 2026"
+    "updated": "8 Dec 2026"
    },
    {
     "key": "monomark engineering",
     "name": "Monomark Engineering",
     "type": "Mainboard",
-    "gmp": 17.0,
+    "gmp": 10.0,
     "gmp_pct": null,
     "status": "Closed",
-    "updated": "7 Dec 2026"
+    "updated": "8 Dec 2026"
+   },
+   {
+    "key": "encube ethicals",
+    "name": "Encube Ethicals",
+    "type": "Mainboard",
+    "gmp": 237.0,
+    "gmp_pct": null,
+    "status": "Closed",
+    "updated": "8 Dec 2026"
    },
    {
     "key": "vishwas refoils consumer",
@@ -5802,17 +5829,8 @@
     "type": "Mainboard",
     "gmp": 1.0,
     "gmp_pct": null,
-    "status": "Open",
-    "updated": "7 Dec 2026"
-   },
-   {
-    "key": "encube ethicals",
-    "name": "Encube Ethicals",
-    "type": "Mainboard",
-    "gmp": 230.0,
-    "gmp_pct": null,
-    "status": "Open",
-    "updated": "7 Dec 2026"
+    "status": "Closed",
+    "updated": "8 Dec 2026"
    },
    {
     "key": "travelstack tech",
@@ -5821,25 +5839,16 @@
     "gmp": 0.0,
     "gmp_pct": null,
     "status": "Open",
-    "updated": "7 Dec 2026"
-   },
-   {
-    "key": "integris medtech",
-    "name": "Integris Medtech",
-    "type": "Mainboard",
-    "gmp": 10.0,
-    "gmp_pct": null,
-    "status": "Open",
-    "updated": "7 Dec 2026"
+    "updated": "8 Dec 2026"
    },
    {
     "key": "tmc transformers",
     "name": "Tmc Transformers",
     "type": "Mainboard",
-    "gmp": 29.0,
+    "gmp": 15.0,
     "gmp_pct": null,
     "status": "Open",
-    "updated": "7 Dec 2026"
+    "updated": "8 Dec 2026"
    },
    {
     "key": "shree balajee tapes packaging",
@@ -5848,7 +5857,34 @@
     "gmp": 0.0,
     "gmp_pct": null,
     "status": "Open",
-    "updated": "7 Dec 2026"
+    "updated": "8 Dec 2026"
+   },
+   {
+    "key": "integris medtech",
+    "name": "Integris Medtech",
+    "type": "Mainboard",
+    "gmp": 6.0,
+    "gmp_pct": null,
+    "status": "Open",
+    "updated": "8 Dec 2026"
+   },
+   {
+    "key": "gujarat victory forgings",
+    "name": "Gujarat Victory Forgings",
+    "type": "Mainboard",
+    "gmp": 7.0,
+    "gmp_pct": null,
+    "status": "Open",
+    "updated": "8 Dec 2026"
+   },
+   {
+    "key": "cloud interiors",
+    "name": "Cloud Interiors",
+    "type": "Mainboard",
+    "gmp": 0.0,
+    "gmp_pct": null,
+    "status": "Open",
+    "updated": "8 Dec 2026"
    }
   ]
  },
