@@ -1,479 +1,7 @@
 {
- "generated_at": "2026-12-18T14:10:17+05:30",
- "generated_display": "18 Dec 2026, 02:10 PM IST",
+ "generated_at": "2026-12-19T13:52:53+05:30",
+ "generated_display": "19 Dec 2026, 01:52 PM IST",
  "open": [
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
-   "name": "Sillverton Industries",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "Mainboard",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Retail (Min)",
-    "lots": 1,
-    "shares": 208,
-    "amount": 14976.0
-   },
-   "financials": {
-    "periods": [
-     "30 Sep 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      1270.9,
-      1227.0,
-      786.08,
-      642.42
-     ],
-     "Total Income": [
-      646.36,
-      1048.4,
-      1008.27,
-      890.09
-     ],
-     "Profit After Tax": [
-      75.54,
-      101.57,
-      103.81,
-      88.62
-     ],
-     "EBITDA": [
-      130.58,
-      167.15,
-      158.23,
-      120.05
-     ],
-     "NET Worth": [
-      612.6,
-      536.91,
-      435.05,
-      331.37
-     ],
-     "Reserves and Surplus": [
-      489.04,
-      413.5,
-      426.99,
-      323.18
-     ],
-     "Total Borrowing": [
-      437.55,
-      500.7,
-      204.82,
-      186.21
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - Captive Power Plant",
-     "amount_cr": 107.55
-    },
-    {
-     "object": "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - CBG Plant",
-     "amount_cr": 8.3
-    },
-    {
-     "object": "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - enhancement of rewinder and sheeter capacity",
-     "amount_cr": 10.53
-    },
-    {
-     "object": "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - construction of in-house warehouses",
-     "amount_cr": 6.54
-    },
-    {
-     "object": "Repayment and/or prepayment, in part or full, of certain borrowings availed by Company",
-     "amount_cr": 60.0
-    },
-    {
-     "object": "General corporate purposes",
-     "amount_cr": null
-    }
-   ],
-   "kpis": {
-    "ROE": "12.33%",
-    "ROCE": "11.44%",
-    "Debt/Equity": "0.71",
-    "RoNW": "12.33%",
-    "PAT Margin": "11.81%",
-    "EBITDA Margin": "20.42%",
-    "NAV": "24.96",
-    "P/B (x)": "2.88"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "4.14",
-     "post": "5.38"
-    },
-    "P/E (x)": {
-     "pre": "17.39",
-     "post": "13.38"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹1,767.27 Cr.",
-     "post": "₹2,023.07 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 6,
-    "May Apply": 0,
-    "Neutral": 3,
-    "Avoid": 0
-   },
-   "legal_name": "Sillverton Industries Ltd.",
-   "about": [
-    "Incorporated on May 15, 1995, as Silverton Pulp & Papers Limited is engaged in the manufacturing and marketing of eco-friendly specialty paper and paper-based packaging solutions. The Company offers a diversified portfolio of paper-based products, including writing and printing paper, kraft paper, cupstock paper and other specialty-grade paper, including flexible packaging solutions. These products cater to various end-use industries such as retail, corporate, education, government, packaging, FMCG, food and beverages, quick-service restaurants, pharmaceuticals, labels and stationery. Between April 1, 2023 and November 20, 2026, the Company manufactured and supplied more than 267 varieties of paper and related products. As part of its diversification strategy, it has also entered the packaged drinking water and bottle closures business.",
-    "The Company operates an integrated manufacturing facility spread across approximately 58.92 acres at Muzaffarnagar, Uttar Pradesh, with an installed paper manufacturing capacity of 360,000 metric tonnes per annum. Its manufacturing operations cover raw material sourcing, sorting, grading, pulping, deinking, refining, pressing, drying and conversion into finished paper products. The facility is equipped with specialised deinking and bleaching systems, twin-wire and triple-wire paper machines, slitters, rewinders, sheeters and cutters. The Company also operates an automated packaged drinking water bottling plant at the same premises, with a capacity of 570 kilolitres per day or 40,000 bottles per hour. The plant commenced production readiness in September 2024 and operates under a five-year contract manufacturing agreement with an Indian consumer products company.",
-    "The Company has invested in expanding and modernising its manufacturing infrastructure, including investments in captive power and waste-to-energy facilities. It has also entered into a long-term arrangement with Gulshan Polyols Limited for an onsite precipitated calcium carbonate plant to support its raw material requirements. Its manufacturing facility holds ISO 9001:2015, ISO 14001:2015 and ISO 45001:2018 certifications.",
-    "As of November 20, 2026, the Company had 1,151 permanent employees across production and procurement, technology and engineering, quality control and assurance, human resources and administration, finance, sales and marketing, and other functions. It also engaged 82 contract labourers in various manufacturing activities."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Diversified Specialty Paper Portfolio.",
-     "Continuous Product Development and Customisation.",
-     "Integrated Manufacturing Infrastructure.",
-     "Established Manufacturing Capacity.",
-     "Diversification into Packaged Drinking Water.",
-     "Focus on Operational Efficiency and Cost Optimisation.",
-     "Quality and Environmental Management Systems.",
-     "Long-Standing Industry Presence and Customer Understanding.",
-     "Consistent Financial Performance.",
-     "Experienced Workforce and Technical Capabilities."
-    ]
-   },
-   "strengths": [
-    "Diversified Specialty Paper Portfolio.",
-    "Continuous Product Development and Customisation.",
-    "Integrated Manufacturing Infrastructure.",
-    "Established Manufacturing Capacity.",
-    "Diversification into Packaged Drinking Water.",
-    "Focus on Operational Efficiency and Cost Optimisation.",
-    "Quality and Environmental Management Systems.",
-    "Long-Standing Industry Presence and Customer Understanding.",
-    "Consistent Financial Performance.",
-    "Experienced Workforce and Technical Capabilities."
-   ],
-   "status": "open",
-   "day_label": "",
-   "subscription": {
-    "as_of": "Dec 17, 2026 17:06",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 1.64
-     },
-     {
-      "category": "Non Institutional",
-      "times": 3.92
-     },
-     {
-      "category": "Retail Individual",
-      "times": 1.93
-     }
-    ],
-    "total": 2.27
-   },
-   "gmp": {
-    "gmp": 10.0,
-    "gmp_pct": null,
-    "est_listing": null,
-    "updated": "16 Dec 2026",
-    "trend": "↑",
-    "stale": true
-   },
-   "ipowatch_url": "https://www.ipowatch.in/sillverton-industries-ipo-details/",
-   "insights": {
-    "metrics": [
-     "FY26 income ₹1,048.4 Cr",
-     "PAT ₹101.6 Cr",
-     "PAT margin 11.8%",
-     "Income +4% YoY",
-     "PAT -2% YoY",
-     "Post-issue P/E 13.4x"
-    ],
-    "flags": [
-     {
-      "tone": "bad",
-      "text": "Profit fell 2% in FY26"
-     }
-    ],
-    "partial": "Period to 30 Sep 2026: income ₹646.4 Cr, PAT ₹75.5 Cr (part-year, not compared)"
-   },
-   "business_news": [
-    {
-     "title": "Since 1995: Sillverton Industries Marks Three Decades of Growth from Paper Mill to Diversified Packaging Solutions Company",
-     "source": "The Tribune",
-     "date": "30 Nov 2026",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWnAzd21UVUpfNTI4SkNiNXJhSy1XT3FGcUVZekhWSE1kczRtNzJqeFFjMGI1cFhicEZHN2RDZE9IYjBNOHh2MURxWVVpbjVaSXVrQlo4Y01lR3NqTVVuZ29VUXk0ZDI0QWRPdWFybzhpTXk0b1l3cjJOSTcwcGVQR2xnX0NvWUlyUHNsaUxuZFZvNlloTnNsdk9Udm80ZGtibTlxdWtpdF8xR3lZN2sxbGJsZnc5NnJnQzF5SUxrbDVhWmUwdldJNENMUVFXSUVjLTNkMjloSWNEdjNTUWZraVNqU3hLN3JMc1FsLThSM2lxN3VHcWhlQ9IB_AFBVV95cUxOLTZ5NjB2dlVyME92MFJEdmwwby1FaWpSRkd6UmhRZ05rUGkyTUFvM0R5Y1VQRU5EOVp4U2VvUENzdm1WZVR2cHVkZGIybjRja0hOOWVLejZhNmpBNTNxZWN0dU9kUXc2dW9NYk5rQ1BVNFFaSG8wUUxRRG5jUVdWODR2MWhCdmUxQ0xGU3A1NFVuWEduU2VSQWM1MDlQa1FsLVowZGthMVhvYi13eVZ3S0lYTkZsczNpSTdTdzBHQXJ1VzhWQjVqcTFFM05nMXllbDd4Z1Ayejk0WEVFRjJENGUzVkJuSF8yMjYyXzY4QVowVDN5dUJLeWRUeHY?oc=5",
-     "tone": ""
-    }
-   ],
-   "news": [
-    {
-     "title": "Sillverton and Svatantra close IPOs with mixed subscription levels",
-     "source": "NewsBytes",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzFDT2NiOEJOeG4yMjJxVVpFTTU4VGJTS0RRMmh0TWwycnhkTm1DYUhmbE5aUnJoWjUyLXFzdnJGWEVHM1A1ZU9QSkQ4U3lGdzlkSThQRHdPZ3BxS2N2aTktTFczempDTVFqc1piUGRqWDVoZUV5bW1CdGkxOTZHbFFDRjhYNXFEV09xLXNKN19fcHhpM0FmRXp1emVpc3JxM2FYMGRGX0EweUNKc1NjS3QtSVU?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Sillverton Industries, Svatantra Microfin IPOs close today; subscription status, price band and key details",
-     "source": "BusinessLine",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdGpSODM1OERqSTIxdXpGQnRiV0QyQ3JVZXNJNW9ROGFXaVJqcTlBZjhicWxxSmYyZ3ZGcjBWTWltcmVqaFBLVHktNDZmQzdKcC1OX3J5QW9Mb1BxbGl2cnVTSGxQaVhxb0JCemkxaUNkcmIzSlozaWhLeTM0SUR1YTNtb20teTVrenREdEZKSHhBQ0k4U2FSYk8yOWpwc0pqSHRfc0tEWEktQWk3ODFpa0ZneDZIXzFaOTdxaTFhUjVLZGtXc1A5ckhHbGtqOFBLaXNXN1JJRTNkNHRab2E3d0YzeVdUb2JJSVpFWDAyQdIB9gFBVV95cUxOSjNuRFJHbnpjdS1oSTdkM19WWnkwbjZCUmpyWUVJR0FzeWZSbl9hemdoZDlSSV93Zk56OXNSMHJmZjVsTGZKTFpLRXpKNFVpSmRkRExyM29QS1FXcm5INDZ5Z3RvMW9xc0JGbF84THA2TFZGOTJpdnV1MUJtTUZFQ1ZRRnVubmViN3F2S01YMXJVYWhUSnppZkZpbEh0eGRfaXpRQmZjSUxqWkctaVBLdWpLQTV5NjlSVWFkSGVteGYxWm1EMGNOMHJGUnY4cFpwRHp1VTQyd3Y5MXg2OXVVNXJ1OVBiZ0h6T2FTaEs3ZG9PMmVOVGc?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Sillverton Industries IPO Day 3: Subscribed 2.92x; QIB demand holds at 1.64x",
-     "source": "scanx.trade",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVzAyQnlPWUtlLVVzeU9Za2g5c1FUdFNsZE52R0hKdjd2cEh4QURmMHUtUGJiYjUtUHdvd2FlZVZvY2c5YVVXY085cGE2WVZrZVR5NFJYdGFPanV6NW5ub2JNRmJybXJER3RfZlVfVk5ibC1iSmgzNThMNzRBV21pUUpaSkJKc292Yy1ZUlhfME5GSDNhcDViUWhPUlRRSDhHMnBSUGlKMVhNaWxDZUpnTWk1Ui1NR1hLSURWbHUxaGlDNDhGUDFjRjgyYVhXU3BEa0lDbktxWEM?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "sillverton industries"
-  },
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
-   "name": "Svatantra Microfin",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "Mainboard",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Retail (Min)",
-    "lots": 1,
-    "shares": 136,
-    "amount": 14960.0
-   },
-   "financials": {
-    "periods": [
-     "30 Sep 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      25072.0,
-      23837.38,
-      15933.83,
-      15681.68
-     ],
-     "Total Income": [
-      2808.25,
-      4188.84,
-      3494.01,
-      2465.2
-     ],
-     "Profit After Tax": [
-      695.31,
-      649.4,
-      445.38,
-      345.14
-     ],
-     "EBITDA": [
-      1698.29,
-      2132.63,
-      1852.65,
-      1436.31
-     ],
-     "NET Worth": [
-      3021.72,
-      4738.01,
-      3569.72,
-      2369.81
-     ],
-     "Reserves and Surplus": [
-      3934.93,
-      3934.93,
-      2862.31,
-      846.83
-     ],
-     "Total Borrowing": [
-      19122.32,
-      18613.26,
-      11988.37,
-      12917.28
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "Tier I capital base to meet the future capital requirements including onward lending, arising out of growth of the business and assets",
-     "amount_cr": null
-    }
-   ],
-   "kpis": {
-    "ROE": "13.11%",
-    "Debt/Equity": "3.50",
-    "RoNW": "13.64%",
-    "NAV": "67.76",
-    "P/B (x)": "1.62"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "8.09",
-     "post": "15.00"
-    },
-    "P/E (x)": {
-     "pre": "13.6",
-     "post": "7.33"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹8,833.84 Cr.",
-     "post": "₹10,200.05 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 8,
-    "May Apply": 0,
-    "Neutral": 1,
-    "Avoid": 0
-   },
-   "legal_name": "Svatantra Microfin Ltd.",
-   "about": [
-    "Incorporated in February 2012, Svatantra Microfin Limited is an NBFC-MFI that provides financial services to low-income and underserved communities across India. The Company primarily offers microfinance loans to women in rural and semi-urban areas through the Joint Liability Group (JLG) model. It also provides individual loans to select borrowers and, through its subsidiary, SMHFCL, offers secured housing finance.",
-    "As of September 30, 2026, the Company had consolidated assets under management (AUM) of ₹259,326.68 million and served approximately 4.42 million borrowers through 2,410 branches across 23 states and union territories and 486 districts. Microfinance accounted for 88.13% of its AUM, while secured lending contributed the remaining 11.87%.",
-    "Svatantra Microfin is the second-largest NBFC-MFI in India and was the fastest-growing among its key peers between FY2024 and FY2026, with microfinance AUM growing at a CAGR of 20.87%. It also holds leading market positions in Bihar, Uttar Pradesh and West Bengal.",
-    "The Company operates through a combination of physical branches, a strong field workforce and digital processes covering loan sourcing, underwriting, disbursement and collections. All loan disbursements are made directly into borrowers' bank accounts, ensuring transparency and reducing cash-handling risks.",
-    "As of September 30, 2026, the Company had 26,241 employees."
-   ],
-   "about_lists": {
-    "Key Strengths": [
-     "Strong market position: India's second-largest NBFC-MFI with consistent growth and an expanding market presence.",
-     "Experienced management and investor support: Backed by an experienced leadership team and reputed institutional investors.",
-     "Wide geographical reach: A diversified branch network covering multiple states, union territories and districts across India.",
-     "Strong risk management: Focus on borrower affordability, disciplined lending practices and maintaining asset quality.",
-     "Competitive borrowing costs: Supported by strong credit ratings and established lender relationships.",
-     "Technology-driven operations: Combines physical branches and field teams with digital processes to improve efficiency and scalability.",
-     "Resilient business performance: Demonstrated the ability to sustain growth and manage operations across changing economic conditions."
-    ]
-   },
-   "strengths": [
-    "Strong market position: India's second-largest NBFC-MFI with consistent growth and an expanding market presence.",
-    "Experienced management and investor support: Backed by an experienced leadership team and reputed institutional investors.",
-    "Wide geographical reach: A diversified branch network covering multiple states, union territories and districts across India.",
-    "Strong risk management: Focus on borrower affordability, disciplined lending practices and maintaining asset quality.",
-    "Competitive borrowing costs: Supported by strong credit ratings and established lender relationships.",
-    "Technology-driven operations: Combines physical branches and field teams with digital processes to improve efficiency and scalability.",
-    "Resilient business performance: Demonstrated the ability to sustain growth and manage operations across changing economic conditions."
-   ],
-   "status": "open",
-   "day_label": "",
-   "subscription": {
-    "as_of": "Dec 17, 2026 17:06",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 1.14
-     },
-     {
-      "category": "Non Institutional",
-      "times": 0.16
-     },
-     {
-      "category": "Retail Individual",
-      "times": 0.27
-     },
-     {
-      "category": "Employee Reservations",
-      "times": 0.72
-     }
-    ],
-    "total": 0.5
-   },
-   "gmp": {
-    "gmp": 2.0,
-    "gmp_pct": null,
-    "est_listing": null,
-    "updated": "16 Dec 2026",
-    "trend": "↑",
-    "stale": true
-   },
-   "ipowatch_url": "https://www.ipowatch.in/svatantra-microfin-ipo-details/",
-   "insights": {
-    "metrics": [
-     "FY26 income ₹4,188.8 Cr",
-     "PAT ₹649.4 Cr",
-     "PAT margin 15.5%",
-     "Income +20% YoY",
-     "PAT +46% YoY",
-     "Post-issue P/E 7.3x"
-    ],
-    "flags": [
-     {
-      "tone": "good",
-      "text": "Profit up 3 years in a row"
-     },
-     {
-      "tone": "warn",
-      "text": "Borrowing up 55% (debt > net worth)"
-     },
-     {
-      "tone": "warn",
-      "text": "High debt/equity 3.50"
-     }
-    ],
-    "partial": "Period to 30 Sep 2026: income ₹2,808.2 Cr, PAT ₹695.3 Cr (part-year, not compared)"
-   },
-   "business_news": [
-    {
-     "title": "Zee Business. . Svatantra Microfin में क्या है खास? क्या है Ananya Birla का बिजनेस मंत्र? Svatantra Microfin की अलग Strategy! जानिए Svatantra Microfin की फाउंडर Ananya Birla से #SvatantraMicrofin #AnanyaBirla #SvatantraMicrofinIPO #Microfinance #BusinessModel #BusinessStrategy",
-     "source": "Facebook",
-     "date": "11 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxQV0x1ejB0RnBYUHVLNjhEUWdSdkY3V201MW1SUnMxR2VTOWVxYUhCbjZYLXlsbkVySEpudVVXbm4xV2ZzQUF3TDNVRTFXbXJQVmRSa19PNHJXQV9abmFUZ0hlMkU4SXJjamtTSC1tUElFMEREX1BnTVhIY2UtbGo4cFJZMldFdUZWdHAtQ0tqUzZERkZ3dXJjdTE2V3ZkSVhxOW1DZXh2VU4tQ3BpUnhEVDB1R0JjVG1wc2tWOVAybkQyZjIwZXZfSWpBZTlDbHdHYW44aVJHbnlhX0Z4REZMcFBTa0xiOFlRZERlaV9UQ2FSZTZpQjI3XzhGbXo5dHR5TXI5aFkwR1cwY3JTTTdQalgxSVR2M0QwVTROaWZQQUoya0hPVDRSNm42ajBsNlRydTJuYkpHVEtEMmJtMEJBdlNvenMwOG5VdURzdWl2YWh3S1FQNk9EcnUxaE1KT2g0RFd3MGRQdVNLbzM5TVhibmRrRXI0bkN6amxHN1lnSHhQV1VuLVR5Vk1yemZZVVBPNzhIb2p6MDcyMEdTUkYtY1hQV3ZXdmE3Sy1iZ1FSWXFHbGFhY081QnlBUUIzbjVqRlR1Q2V6ZW5SWWNGSEl3RXZwNmhWMXlUbDJSZ0xodTBBbGhWWnRYdy1sYUxfZEhVWGU3bGhvRV9IT0dDck5PWHVtVWxjcDlPX2FEU3BrQXhKVElDaW9VbXdwSV9GOTRsM083VkV4c0NBa2c0?oc=5",
-     "tone": ""
-    }
-   ],
-   "news": [
-    {
-     "title": "Sillverton Industries, Svatantra Microfin IPOs close today; subscription status, price band and key details",
-     "source": "BusinessLine",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdGpSODM1OERqSTIxdXpGQnRiV0QyQ3JVZXNJNW9ROGFXaVJqcTlBZjhicWxxSmYyZ3ZGcjBWTWltcmVqaFBLVHktNDZmQzdKcC1OX3J5QW9Mb1BxbGl2cnVTSGxQaVhxb0JCemkxaUNkcmIzSlozaWhLeTM0SUR1YTNtb20teTVrenREdEZKSHhBQ0k4U2FSYk8yOWpwc0pqSHRfc0tEWEktQWk3ODFpa0ZneDZIXzFaOTdxaTFhUjVLZGtXc1A5ckhHbGtqOFBLaXNXN1JJRTNkNHRab2E3d0YzeVdUb2JJSVpFWDAyQdIB9gFBVV95cUxOSjNuRFJHbnpjdS1oSTdkM19WWnkwbjZCUmpyWUVJR0FzeWZSbl9hemdoZDlSSV93Zk56OXNSMHJmZjVsTGZKTFpLRXpKNFVpSmRkRExyM29QS1FXcm5INDZ5Z3RvMW9xc0JGbF84THA2TFZGOTJpdnV1MUJtTUZFQ1ZRRnVubmViN3F2S01YMXJVYWhUSnppZkZpbEh0eGRfaXpRQmZjSUxqWkctaVBLdWpLQTV5NjlSVWFkSGVteGYxWm1EMGNOMHJGUnY4cFpwRHp1VTQyd3Y5MXg2OXVVNXJ1OVBiZ0h6T2FTaEs3ZG9PMmVOVGc?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Svatantra Microfin’s IPO Got Over The Line, Thanks To Big Investors",
-     "source": "Finimize",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1N5X2hnX0Y3aVhwbjhUZHp0OVNzblN0LXE3SVl2emZEczJKNHJ1YWF2SkFFTVdOSDM5TU82d005OEhWV0Y4RTNaSzNVOWZaUVczYWpsRm5Fb3o5S3pJSUIzVTZDM0FMWk5nOThIMWlzemZYdmU4WmpwbjV0akpvcURKZTVJUVNCQkpHMk1UVGFVeHlXM3BtSzZn?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Advent-backed Svatantra Microfin's India IPO fully booked on final day of bidding",
-     "source": "Reuters",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdUZjZ0xsQ2lweDR0bjlGaktJZHVscmNHdTM2VkVaZHhuYUJKT0FfRWsyYWNnOFEwX3VzOU9Sb0VmNXZVRnItUnNLdWF4QnBrQXNFUXVRSlpuNHBaR3djV05kMUJpeTdmRkZaS3ZrZFlKVUlzRGVXNFd1U2t6emRjWEloN0dhTUtZdmg5UFM4VDJKTGNFbjgyLXNyQ1FMRklFYTdIWlpyWmxUd2dQTlQ0VlhDWURsTEFXUUhqTUgzbw?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "svatantra microfin"
-  },
   {
    "chittorgarh_url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
    "name": "Appl Containers",
@@ -600,7 +128,7 @@
    "status": "open",
    "day_label": "",
    "subscription": {
-    "as_of": "Dec 18, 2026 11:05",
+    "as_of": "Dec 18, 2026 17:07",
     "rows": [
      {
       "category": "Qualified Institutional",
@@ -608,14 +136,14 @@
      },
      {
       "category": "Non Institutional",
-      "times": 0.36
+      "times": 0.71
      },
      {
       "category": "Retail Individual",
-      "times": 0.57
+      "times": 1.04
      }
     ],
-    "total": 3.42
+    "total": 3.73
    },
    "insights": {
     "metrics": [
@@ -637,24 +165,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "APPL Containers IPO sees 3.5x overall demand, QIBs oversubscribed 10x on Day 2",
-     "source": "FlipItMoney",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU0NlX1V0TUx4a1hRc3pnUXlPbElNQ1N4RFdMRUFTWEFtY1VUSWZ5MDVPV0dLWEFsUWstcEFYN2xDdF9BNWhtS0dPRk5haXNlLXZtdGhJUHd4VHZwZkdjYUd5MXZtSmxlbFdMbXhqc19CWHE1aU5fWU01RmI0RTFDY0tJYzM4X3I0TXczQVYzcWxiYWx4OEcwS0hGazQ4eHdLSXRPY2VB?oc=5",
+     "title": "APPL Containers Share Price Today, APPL Containers Stock Price Live NSE/BSE Updates",
+     "source": "The Economic Times",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONzJremFfZWl6ZnBKV0NLVlRRNWFjUDVvQzh1aTB2WktmZlN5U2VwTVNCOHV2dDRhOUVleWRBeU5fbnJUNHRTSUdaYXB2a1RSMlljRFl3MmdBVVBmMUN1SC1BS3JzNUZlVjFxR0NxelpqeFotdHFxdzRLYnhyb3pOOGtR?oc=5",
      "tone": ""
     },
     {
-     "title": "APPL Containers IPO subscribed 3.5x so far on Day 2; QIB portion booked over 10 times",
-     "source": "Moneycontrol.com",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVWhjWmNCNE00NjJRNG9QZFV2Z0I1dDdTUm05V1A5VDVlOFhRd3E5VU8zaXhWU3RQZndISXVTeXA3akpVM25rd253ME1lYm9MVHYtSVdLMnhwVnN2bVJaN2hYZXZEejRVcnMyYVVEbnhfN0tXMUFTZk0wMzJrMnF3NFprVmM1WUZJUXVVNEd1M0VKa3N2NGl5WHBTckVsYmExM0h2WlZoSndfc3FfSDI3VUk0WmdWa2dSVVJXNUtsd2lDTFZMZmpqRzkxeXBEMVNNcmhXU2dzWmFaQ1dia1HSAeMBQVVfeXFMTnVHUUsyaTVLUWFWdDdPZkN6U0Z2NExuSThoU3ZsbVNzWVJicGhyekJjOFYxQkE2VUV5dnB3Y3h1OUJHdm4wU2JZMzNFemR2RFpta0VpN0JRY2hEYVE5WHJncFdmZzlWLVJ3aFJGXy11NWxBQVNLbkdnNjVuY3RuSjJtMG40MmVyM25STF9yU3ZvTTlqUUczQjJoNjJ5YkRoVlhkdUdWOUlZcnhqd3lyM3ZUVmNQelRWdFRYWi1tRkJHUWE1bWl5LXFuUTVvWWg1dGhjVmt5a2x0cXloT3FyMTI2X1k?oc=5",
+     "title": "APPL Containers IPO gets 3.73 times subscription on Day 2",
+     "source": "ET Manufacturing",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1FGalA1bk90WjBmZm5qak9vUWl0SVVSNGh4OXdXOGxWY09OSUtCS0dOVWdUY0ltOFI2eUFVWE1KQ1RWMFFCZmlSX0FrdUZZUEp3TlVDSExHMEhQWUxJSzdMRURmT1ljNmRyd00tYm1nTjR3OS1XcnRhbHZLQTZveVRDR0lUMlJ6bVlTNUZpcC13dzNPdS1IdERFb0tZMk1CWUw4bnROUXQ3cmtod1dtZmVMRjFOS000Rk83bnRienhsQ2N2QW1IY2xNTUPSAdIBQVVfeXFMUHYxU19MX0NLVWpOUTNnRUtSdlZ6S1dja3laMlVfb3JUekZvNzVLMlNoOWFWWWd4TGZoSVhhdHR4Nk9Cc1RRanVjUXZzSmJKWXpKUXFGYWkxaklnOE85cHRLR2ctcFk1T1V2NXhrWWwzNzByNTNFZmFKRHFUTlVRLUVjalZUNTJYT2Jjdkh6aVNaeFBhY2FwR1hwQVJ1X2FMX3YzRUNDOWhtZmd2RXo4LUM0amxUc0l4SHZhdDBHczZDdFlJVzV6Y2hDbXM5ampGTHpB?oc=5",
      "tone": ""
     },
     {
-     "title": "APPL Containers IPO Day 2: Subscription Status, Timeline & Key Issue Details",
-     "source": "Groww",
+     "title": "Appl Containers IPO Day 2: Subscribed 3.73x; Retail demand surges to 1.03x",
+     "source": "scanx.trade",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmlRcU1td1lVRmJ6UXctME1VUWp0LVZxSzdTZllyRTRZM09YOWFuQnZwOXZwd2FNTGxTX3ExNjVZa0R0cUp5a0lPaHdKNmpzTjdHaXJDUnlQR2luaWNRX1RqZmNya0RCWnA5ZldhZC1KTFdHOGY1T0ttdWphbXNmYVBJeXBRSlJaMnRCTmNfS0lhREdKb3cyc0JrNFNsLVU?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2xFbmdhc0drUUhKNGV0TVdZSXRLeXQzdHV4M2J4bTNVbFN0aHIyRHNlTHlrRmdLV201ZmlQZGRUOGNlN1hyU1NnRHFYVVJOWXJkNDF3b1V4UjI5Y3hpRDR5UjN5N0dsV1NVd0RHR21qT1RnVmdoYjc1a2t1YmdiMXRuRUtoNng2UFl1TERYSEV4dk1ocHRwcF9qLXRhOVNjLXZrRXRJTVNQUHZlMW9BelE2ZGFqNzBYZnplWHhabHFUUjJjd2k5WS1zRklLS1c3ci10RnZpMA?oc=5",
      "tone": ""
     }
    ],
@@ -803,18 +331,18 @@
    "status": "open",
    "day_label": "",
    "subscription": {
-    "as_of": "Dec 17, 2026 17:06",
+    "as_of": "Dec 18, 2026 17:07",
     "rows": [
      {
       "category": "Non Institutional",
-      "times": 0.16
+      "times": 0.25
      },
      {
       "category": "Retail Individual",
-      "times": 0.04
+      "times": 0.07
      }
     ],
-    "total": 0.05
+    "total": 0.09
    },
    "insights": {
     "metrics": [
@@ -865,24 +393,24 @@
    ],
    "news": [
     {
-     "title": "Hotel Polo Towers IPO Day 2: Subscription Status, Timeline & Key Issue Details",
-     "source": "Groww",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTTQ3RmpZel82aE9PVTFIeFF3ZnZlcm9fX3ZjTDUwaDVPOEJYT3R6WXZtNmJ2VmNBbkNnb2daNjJzOTU3UzZhRmtsRXhWX012SWwtd09JdXBrTmhxQ0EtWDkyZERlMjBTNDZMbWhVSGtWcUlwNTVKM1RVdEVGa0tfMU44ZVhEY2QtdWsxZjA0VUQ3OVVmeFNKZkUtdUF0enBWdFE?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Hotel Polo Towers To Launch Rs 250 Cr IPO On December 17; Fresh Issue, OFS Scaled Down",
-     "source": "TradingView",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnNXRDAxQVNrNUxsakhHcTV1enhvY1lNalpWRU9pTVhpZGtna09JT2RsSTN3YnV6NlJ5bVJ0T3VrWnFWTEduaDNqX050eGxUbHVPT09BNDR2cnBIU0lnZ2o0X3dvUmxYWDNhSGV6R0p1NWY5ekJBUHpQWUZtRndjTjRKdnFhLUE1UG1PdzdDeUtHc0VhMk9fcHhpUXBwTmF4TmhCNnA1SjN6ekotY29KR3BEaGk2VWNxb1FQYjR5X3pES180TmtSTFpReFJ3VThCdnBrc291bHQ?oc=5",
-     "tone": "good"
-    },
-    {
-     "title": "Hotel Polo Towers IPO Day 2: Subscribed 0.06x; Retail leads demand, QIB interest nil",
+     "title": "Hotel Polo Towers IPO Day 2: Subscribed 0.09x; QIB demand nil; NII and Retail see marginal uptick",
      "source": "scanx.trade",
      "date": "18 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOG95eXJENjRIcExjRE9sUDFtb21MeTlBSG5uVXFoMVkzTUtCNEVGUGZvYTNqSFI4M0dmLWFSOGVfWmFIX0pZRllaUDVkSHk5anZva0lyd0NENDROVUpibTBsMV9rWkRGUUJOa2l2b1E1TWZ3RlB4ZXdBMjZLSmdkRDFFTTlGV21fSUVyT2RBTnA1R0k1eDJKOUZObnhEN29nel8xQzNsOUF4VElKTFhiaEZNeE9PM3JYeHdhOFhWX3lYVlNjMDFOOWpZLV9pb0UxV1dDazBPVzhBQQ?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Ujin Pharma and Hotel Polo Towers IPOs Day 2: Check subscription status, allotment date and other details",
+     "source": "The Economic Times",
+     "date": "18 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQakdpMnlUc3M1eU1pM3JhYy0tc3UwVDJsTThhbXlhVDRyUHZkd01uWDNWQmFtOFlXOXJ4NFI4ZVcxaXUtTEpfRXFsVW8zeUY4bFFmX2pBMHgzcWxDMVJLQkNTT0pQc21QdFh4TUVHQmJBOVBIeHZRSHZ3ZnE2ekJ1NzNaOU84WVU3eEM1UjhWa2JfdDdJU2IzY3BGOGMxUDhsTWVZS1c4UWNTX3ZoWjU4M3o2dkZiMmhkMElsNmJEQ3piNDhRQ01RVGpoUzVYeXBPWFBRRHF1Q0hPZzRuUHRlUGZKTGhpa05DcEcybG5kdmt2UDR4Rnh6WVFSSGhhTmY4dG56QzNn0gGLAkFVX3lxTE00bW9oNEpLMHVqUHFQNWhQSWdwYTBMSzV1dHZIcDJoZ29ueGVJX0hPd1B3b1ZiMU84aDZjUThVTDJ2d3BTOFNHWHlfVFppZ1cyVGFhbWc4dG9rd09NNWhiSDk2WEVvcmoyT0dnNVROOW55VFM4VzhlNUxpNk92TW1zWkRfcTk1X2pwLTRrNndhNFRRZFhIcWthY0xnTjNpSVpjWkRuTUl0cnRZcmhBd1NMalRiVC1sbWVVSXIwc0p5bmJfRWV5aDV2cU1LQUoySmt4UWg4RXV2emFzM0F2UlBFMTBkZ3N0YzBtYVdnX05kWFgwSGtkZVBqZVp3a3N2YmcwQ3VRU2pQWDBiNA?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Hotel Polo Towers IPO subscribed 9 pc on Day 2",
+     "source": "The Week",
+     "date": "18 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnlLTHBiZ2NYU2M0OUpkcDJxWU9QeUZOTmhmQWVxOFp3V3d3b3dHMlFmTEE0ZEY0a1B0cEloaHJxbVVaZXczUUdHN0hUSE9rRl95U0plMWU5MmdNUzIweTRDZjJSTzlVdmRXTzhEclVuSnJneEtsUkpONmphMlk2QlpraGd5NHVNaW5vSmNoLUhKOG5ZRFlnMjdYdFRpZ1VtYV94Q3BmazNRZ01fNFVQZdIBsAFBVV95cUxQQnlLTHBiZ2NYU2M0OUpkcDJxWU9QeUZOTmhmQWVxOFp3V3d3b3dHMlFmTEE0ZEY0a1B0cEloaHJxbVVaZXczUUdHN0hUSE9rRl95U0plMWU5MmdNUzIweTRDZjJSTzlVdmRXTzhEclVuSnJneEtsUkpONmphMlk2QlpraGd5NHVNaW5vSmNoLUhKOG5ZRFlnMjdYdFRpZ1VtYV94Q3BmazNRZ01fNFVQZQ?oc=5",
      "tone": ""
     }
    ],
@@ -1043,22 +571,22 @@
    "status": "open",
    "day_label": "",
    "subscription": {
-    "as_of": "Dec 17, 2026 17:06",
+    "as_of": "Dec 18, 2026 17:07",
     "rows": [
      {
       "category": "Qualified Institutional",
-      "times": 0.17
+      "times": 2.76
      },
      {
       "category": "Non Institutional",
-      "times": 1.31
+      "times": 1.86
      },
      {
       "category": "Retail Individual",
-      "times": 0.2
+      "times": 0.46
      }
     ],
-    "total": 0.43
+    "total": 1.42
    },
    "insights": {
     "metrics": [
@@ -1080,24 +608,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Ujin Pharma IPO Day 2: Subscription Status, Timeline & Key Issue Details",
-     "source": "Dailyhunt",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGwyaXJKb3VMcXhpVFlkbDFQTHJzNW8yN2h2cWVCWXo4UHRoenhyakVEMWNxNzZEVE94X2ozdUdtUXAtVGNZa3dLUWRYaDU5V281b0tQUDFhSW4wVW5sNGtKRUtVR3JsbnE3di1DbzdtT19mY0xoWW0wdGhQNEd5LUZqckJUVmdwXzVFa0NrZmpVNTNDWDN2QjlrQ1hrbHRRcThvWFc3TDhCVll0aFAtbmF5YlV0LXJmUnczOHVlTXpyVWJGQUxza1Bnc1RjOWNta0NVckNuOWtWNmN6Y1VCLQ?oc=5",
+     "title": "Ujin Pharma Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+     "source": "Moneycontrol.com",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZWliQXpURGdaMDZKOXc2RXhyWm85dXFfSGJBYnNIOTZPRHV0TjMxOHpVa0ZwQV9DQXRvcllNQWRNczJycFJNb2lpVG13NFpxRldRRXV6ek9uLXlDTnVkSW5xelZhMGpUbW1nRmcxZjJNOWZGMEVRRHpKTjd3SDUzWlpmQ1k2d2kzc19rUWNuVXRaU0Fv?oc=5",
      "tone": ""
     },
     {
-     "title": "UJIN Pharma IPO Day 2: Subscribed 0.51x; bHNI leads at 2.07x",
+     "title": "UJIN Pharma IPO Day 2: Subscribed 1.41x; QIB demand surges to 2.76x; Retail improves to 0.46x",
      "source": "scanx.trade",
      "date": "18 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd1JRdlBxakhFWUdGbjMyeEVFbE9iaXJYSi1UcE1SSDJvdVBBckhmZzN2ZzFsWjVtd254YnpSempkUHdIUVNvdFQ3NjhucEFhRnJzSmd5RGp3MVZsSC1Wd3hQb21adFI2dlYyOTU1cFkxYmwydklmRnhaUFFyUUJLNDhNS01ZVlpiNFRpOUlmbzRyS21wcWJid2FZenc3T0x3dE5qd2ZYMnR6SWtWM0lzTGZ2X0xGSzlKYUlXa1VJbE5NSEEzeUFpTg?oc=5",
      "tone": ""
     },
     {
-     "title": "Ujin Pharma IPO subscribed 50% on Day 2; retail bids at 27%",
-     "source": "FlipItMoney",
+     "title": "Ujin Pharma and Hotel Polo Towers IPOs Day 2: Check subscription status, allotment date and other details",
+     "source": "The Economic Times",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLTNQRlhndGpEb0ZDYUZaN3djYWw2aVFBRWpXNHBfSlNwZU1Ec3Q2VVB6N2N0WTkyX1JHOGlCNXFueFlXOUZmdGtkQlNFbjhvTEFoWmZubWlRZ0ttRlJ6RWtqVHVKN0hEU3prRUlVcWpKZWlJNjRfanlCQkNEU0pKLTZVU2VUckpnX0NJ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQakdpMnlUc3M1eU1pM3JhYy0tc3UwVDJsTThhbXlhVDRyUHZkd01uWDNWQmFtOFlXOXJ4NFI4ZVcxaXUtTEpfRXFsVW8zeUY4bFFmX2pBMHgzcWxDMVJLQkNTT0pQc21QdFh4TUVHQmJBOVBIeHZRSHZ3ZnE2ekJ1NzNaOU84WVU3eEM1UjhWa2JfdDdJU2IzY3BGOGMxUDhsTWVZS1c4UWNTX3ZoWjU4M3o2dkZiMmhkMElsNmJEQ3piNDhRQ01RVGpoUzVYeXBPWFBRRHF1Q0hPZzRuUHRlUGZKTGhpa05DcEcybG5kdmt2UDR4Rnh6WVFSSGhhTmY4dG56QzNn0gGLAkFVX3lxTE00bW9oNEpLMHVqUHFQNWhQSWdwYTBMSzV1dHZIcDJoZ29ueGVJX0hPd1B3b1ZiMU84aDZjUThVTDJ2d3BTOFNHWHlfVFppZ1cyVGFhbWc4dG9rd09NNWhiSDk2WEVvcmoyT0dnNVROOW55VFM4VzhlNUxpNk92TW1zWkRfcTk1X2pwLTRrNndhNFRRZFhIcWthY0xnTjNpSVpjWkRuTUl0cnRZcmhBd1NMalRiVC1sbWVVSXIwc0p5bmJfRWV5aDV2cU1LQUoySmt4UWg4RXV2emFzM0F2UlBFMTBkZ3N0YzBtYVdnX05kWFgwSGtkZVBqZVp3a3N2YmcwQ3VRU2pQWDBiNA?oc=5",
      "tone": ""
     }
    ],
@@ -1237,22 +765,22 @@
    "status": "open",
    "day_label": "",
    "subscription": {
-    "as_of": "Dec 17, 2026 17:06",
+    "as_of": "Dec 18, 2026 17:07",
     "rows": [
      {
       "category": "Qualified Institutional",
-      "times": 0.22
+      "times": 0.28
      },
      {
       "category": "Non Institutional",
-      "times": 1.46
+      "times": 5.44
      },
      {
       "category": "Retail Individual",
-      "times": 0.86
+      "times": 2.15
      }
     ],
-    "total": 0.8
+    "total": 2.32
    },
    "insights": {
     "metrics": [
@@ -1307,25 +835,25 @@
    ],
    "news": [
     {
-     "title": "Carlsberg India IPO: Good Listing & Long-Term Bet? Sneha Poddar Decodes Valuation",
-     "source": "Business Today",
+     "title": "Carlsberg India IPO subscribed 2.32 times on Day 2",
+     "source": "Mathrubhumi English",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLXl1Rnk5WjdMajVqTEFhdUlUSnFocFkzcGpFNERxaGZIbXZVYzRybnRUdm5iakZnaUlSS2lETUdtcGdKM1VTREdXN0g1NEh1WEhmRzViZnBWM213SFVGei1CN2VHWjdtdFc2QVFsa1FFRGU4TDZLUlg5dlZ6QlFKenl6TlNJSlRJdUhmMWhUbnY3MHVHb2VEdmNWSFYwYmlDQ1JUa1JJQzJvcXMtVFFUbk1oMGJoYXBqQm1xRlhPbWRQRjFwS0k0MjZoR0NlbU5Hd0VxbExqeWVDcTdZdU1F0gHkAUFVX3lxTE5CbDYzX0pzQThiOWV0QVdxcG1HTzQxQ3BxRGJzNzdZZ1hCajg5aUV0dzBIMDk4Sk96YW1TWFBpZWpkZzJPbW43MmI2OTBkNXVOU0k0RWZ2YmxLNm5rNGVONktpbjFWMnhFdkpESHFxeXFrSlQxUTNSX1pHUVJhSGp1NzB3WlhnSEtVNzh2dXFFVmowS2NlVTdLclJrTDAtdTdyRkxlWWwzSkVNUFNZUTNHaGdzVUc1eTBwMFZPTEMxOGMzM3FtVjBIb19UbFVHOHcyWHFEVDdZSUY0RjV2MHQxZkg5Rg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVd1VkV6M1YyWHhWYllVNGpSYTg3Y0lWVHRQZkdSZ2VRQkotUU9uZFhEVjU5Nk9zcjNsTFE1aEJ5RDgtVTdxODA2WG1vdHFmOXpfaFVLdHlGZ2dlTWlZWjhTbTExZWxYV040NnkxalphdW1WYU9zNFJ2VlJYVlEyVnBaUTllZlkwc0M5VlJIMWdPczhRX2fSAZsBQVVfeXFMTjhfVnBuU0Z1M2VILUFqTGFVcjFGTUVvWUxBb1JIMzdURjh4WkpoQ1VMcVE2bmFWMk5jc19YRzdkUThiVjVHdDVsOGxmT2FsU1RPMHpKbkVoQWlqaTd4dVVkN0ZSUXNBUDEzX2hVdjhoRXNqS2ZFOVAxcEgtbzRFbEU3RFRKVWNGRUl3RlRReE00NFZXc3pYSVJYR00?oc=5",
      "tone": ""
     },
     {
-     "title": "Carlsberg India IPO subscribed 1.58 times on Day 2; NIIs lead demand",
-     "source": "CNBC TV18",
+     "title": "Carlsberg India IPO To Value Brewer At $2.65 Bn; Price Band Fixed At Rs 404-Rs 425",
+     "source": "TradingView",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZkYwUERYcnB4T2VsWlY0TlpzMnlqTV9mbU9OaENlQ2w0SENtajljMU12bmZLWHJINGFfd2M2cGJ4V216NDdXRmVJclYwdEhGSFg3ZFU4UmtmblhqLWotY3pCVVNKajBEQ004bTdMWEtCdUFDREh6SnUxWGF0MURkdEJvdnlKel9YcUpVOGxkbS0teU01MV9Fc1MwVmlyMmhJV1BPS0s4YlhTd2luWWQwZDg1ZmxHNHF1c183Z2pCZlNQSkdvTU40WExhMEk2RHhraFl3bzlLSkpRcHFYdFJXZGQ3eVfSAeoBQVVfeXFMUDhrS2lKY2tkOFlsbTlkdEFHVmJLVktoTWdZVHBxVnM0MDkwcUlfLUFwbS1jWTI0am5NMzJzeERPcEw3SzJtR0QxTDJPYUtNcHFCNHYzMzZPWFA4TjVQUU03bWVUU0dJclhfb0pmX3I2blcxNzFobWJIdWtLbk5qNGpYYVFOVU10S21FeXVHcFRPWHltSFh4QlhZdjE3M05UcklnNnd5X2k1dFhJUVQ1Tlh0cENsZHViajY4WVRvcVFfX2xoYVhtT05xcURyNGR6dEkweUlRTkl0YkNwSlVjbnAwbi12WFNUMFJB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRlg3dXMwb3paSzYtZjc1cWxCTUY5azZhT1J3cDBRZnAtbmxZTFpiOHZLUzhQSVdZU0w0OXhUS0JZVjkxdFhJMEhCdFh1N3FWa1hkWDNVOHdYbUwxdnpDR0NzYVVudzZELURnY2RzZDluVFo1S2NaTmlXWlUxT0s4Y0VkVXFSR09qN2lFVERvQVYyaUw5T2VraXBMYWRxelRTbHlONzQxeGFodUZYMkMxaXpGSHBWNDNXV28tdmxJOThXOFFlU3RqVjRsS2k0ck5jakJv?oc=5",
      "tone": ""
     },
     {
-     "title": "Carlsberg India IPO fully subscribed as investors back premium beer push",
-     "source": "www.marketscreener.com",
+     "title": "Carlsberg India To Launch IPO On 17 December; Listing On 24 December",
+     "source": "TradingView",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNazV2YXJGVWc3azNGc1lyb0hFaGpyaUNjNEhlVjdCR1dIaV96bVJ3dXNMZjV5MG5OcGJnd2MtUHd1dWJSaHhPaFRRUTNHZFdrVklNWmJjck9XTjIxb2VabWJ2Uk5xQzhvU2FvSF9rZkRFYlNwaWF5WHFOTkFodnhSVVphUldtY1luaUV4UTNpRTBZakRuN0VqUC15ZjZXVUlKSV9wZTdqYUF4aWdRdzh0eVpmMko3X2ZCZjR2OXhCQUZDUGc?oc=5",
-     "tone": ""
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdG9FQXlNRExlWHBiclMwMEZBTmhtMlhXWThVR1dJcnlPczZBOUJHWVhrZDZfMENUMXdxSlU0T0FueUg2cl9ISHV2eDhJOXRoLWkxVFVUR0FHcmRmTU5vaHc1bmMzV1VjUkN0Y2hxQnpqV3hwZ1Y3VmNybXc0aldpSzI0ZU9UYTZhUmZmZi1VMWJUU3REV1BxZDVuVEQ5OGFJbXlxTFlmemhyU3FmaWxvTF9uRHoxZEJ3aS04NVpsa0ZhQQ?oc=5",
+     "tone": "good"
     }
    ],
    "key": "carlsberg india"
@@ -1448,7 +976,7 @@
     }
    },
    "reviews": {
-    "Subscribe": 2,
+    "Subscribe": 3,
     "May Apply": 0,
     "Neutral": 0,
     "Avoid": 0
@@ -1486,7 +1014,24 @@
    ],
    "status": "open",
    "day_label": "",
-   "subscription": null,
+   "subscription": {
+    "as_of": "Dec 18, 2026 17:08",
+    "rows": [
+     {
+      "category": "Qualified Institutional",
+      "times": 0.01
+     },
+     {
+      "category": "Non Institutional",
+      "times": 7.12
+     },
+     {
+      "category": "Retail Individual",
+      "times": 3.12
+     }
+    ],
+    "total": 3.09
+   },
    "gmp": {
     "gmp": 300.0,
     "gmp_pct": null,
@@ -1520,24 +1065,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Anjali Labtech IPO fully subscribed on Day 1; check price band and lot size",
-     "source": "Upstox",
+     "title": "Anjali LabTech Limited IPO: Offer Structure, Disclosures, and Tax Positions for Assessees",
+     "source": "TaxCorp AI",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS0ExRGx4X1dCaW8zUF9aZWFKb01lX29lbUh6NlhSaGFBLWdOMGs3dW1vWFhfbzI4SEZoYTluYXlLY3I0ZEdlRGZ2LVZhMGVPVXlnYWFHa2ZRV3k5aWZXQTc2SGN0NmhpZ3pLaUxfMjNwVU4zaEVFaGVicWhRM0haY2tkU3RsMGtxRGw0bjJ2dW5ONVFBQS1JTzk0Um1UYlhWSF9maU1OZkhVckFKdWZTMm5PQTFwcnVCdjlITTNSdGtKNUJhek9sd29B?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0ZsVnd0WS1lWjVxWTRjUWdETng2S1BmQ19nMTA4TUNoMl9XV19mZW00U0JwdzZGUHlXUTJZLVEyV1o3RGRsT3kwLUdTZWxWbVd0NHloVHgzQ2RWaTlQeDZ0SVlLdnpWM1IwN3k5MFJENVV6Y3ppamtXeTZIN2ZFalJuSDRhTklHeUxORXYzSFZXM3dwSjljQnl3Q1ZsQ29iMWE5YWhTRmJQZw?oc=5",
      "tone": ""
     },
     {
-     "title": "Anjali Labtech IPO Day 1: Subscription Status, Timeline & Key Issue Details",
+     "title": "Anjali Labtech IPO fully subscribed on Day 1; check price band and lot size",
      "source": "Dailyhunt",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa1ZTZlZmcVFWQkJYcnJjcjAwSW1YNGhxOU0wazBtRk53ZjFUOUpZT2oyTHRsZnE0algzaEY3TXhraVVrcGdGZnpkenJ2Y2VLVE1XdXFrVEVkTE1XMWR0UVdaeUpyUk5vejJyNXRFYkhyV2xfQWdoYWxhWjFOdGpmbFE2VHdRLTlUb09rNS1ISEV6UkwydVVUMHFBRUJRSjZoblcyOUNLS3FCVjFzbjRsRGV0SGZBVk92S2FlYW43TktzZm10UWI0cHYzQ0ZCXzFtamoxUWU2d1pVZ1VIc0RBU1Z3bnA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYTFxaHUyZzNSbnMxOERrdE9LS1VlNWJRcXhyQTlUemlBN0hLTURJQV9sZmhHdnFpS0VqOFB1Q01CZ0hRd0UwdE1iT2J6azE0SW5MUzh6bGJsanZoWWtyWXRacng2TGlsXzVDc1NxM01VbHlqQ0ZUTlhJSjBJblJOMmtjc0ZXbTBLa2Z0ZDM1a2o3blplSV9NbGJEQ1p1ZXdEWk5lc2dhaTNpRVg0Wm9sZDhfZl83MzctQ2NSUG9nczdDbjl6ZHNTbG5ILUh3T2xQMHk5dURPRVJtcVExM0ZTX3FYNENOZFBwdG5z?oc=5",
      "tone": ""
     },
     {
-     "title": "Anjali LabTech IPO: What investors should know about its technology and growth plans",
-     "source": "CNBC TV18",
+     "title": "Anjali Labtech IPO garners 2.91 times subscription on Day 1",
+     "source": "The Week",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTWx4cnNLclZMb3MxM1BNVXpiVV9XT192NUNWWUEzbnB4b094MUJ3TlQzbjhTVW84V3JieWVoU1FLUDY2eWlPNFRfMkxabDFYMm9kOFVpTThveTZHVmtkNFRLTDNWNS0tcHZ5bENUblRvVHR6V0JmbUh5ZUlfZkhHMVJaSFVIekZwbHd2TjZVM3dQSWhrZjlzX1hRNHAtSUZLUFplRTRmTjB3ZlY1cU5LY3JlZUVUb2lpYUhhWkF3akFlc1g5V19jdHQ0UmRQeFJt0gHWAUFVX3lxTE1VeGs1ay1hU2tweGt2aHRaS0p0dDBiMnBpM0RWTFE4bW41TnNKd2xXUTNWd09SZmJNSjQ4aEJFbzhMd3pIOWs5VGVjcjBiNFRnU1VYOTNRY0llRzF3dW5mNTUyZVVLWkNTcjBPR2NBenctQWVHVzVZdFJXMUt6OERNSk45eFppa0hGQzQ0aFFaNEpHRXlwYzdvaDRZdWhtYXFaWEhUVU9hSEdHeWJoUUZ4ZHA2bVRPbVZZYVN5dlY2bjhobDNMT0lHbHRlQjBGRzBvVUo2dlE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTZnUUh0enZySlg2MFoxemhOR0VtRDFuTXJQYWhsYkdyaVpZSUJYWGhtRnRPX1V0QXBzSHlZZnRqNmN5RWZOUmNoQ0Z6eUZJTzhWamNpaVdoa0J1Sl9Gd3R2ZEJuLW5FSDk3azZPaUZzQkpabEEwOGpkck1oUkkwMTVmNG90TWNqckhSekxOM3NxMThiNkFGc3hDNG1hYTVYTjNXQ05aUlVya2RHTm00N2hrZkMxZ0FmMHMtUjhGSGNZQdIBwgFBVV95cUxQUTZnUUh0enZySlg2MFoxemhOR0VtRDFuTXJQYWhsYkdyaVpZSUJYWGhtRnRPX1V0QXBzSHlZZnRqNmN5RWZOUmNoQ0Z6eUZJTzhWamNpaVdoa0J1Sl9Gd3R2ZEJuLW5FSDk3azZPaUZzQkpabEEwOGpkck1oUkkwMTVmNG90TWNqckhSekxOM3NxMThiNkFGc3hDNG1hYTVYTjNXQ05aUlVya2RHTm00N2hrZkMxZ0FmMHMtUjhGSGNZQQ?oc=5",
      "tone": ""
     }
    ],
@@ -1545,7 +1090,7 @@
   },
   {
    "chittorgarh_url": "https://www.chittorgarh.com/ipo/ndr-invit-trust-invit/3236/",
-   "name": "NDR InvIT Trust Date, Price, Review, Details",
+   "name": "NDR InvIT Trust InvIT Date, Price, Review, Details",
    "open_date": null,
    "close_date": null,
    "ipo_date_text": null,
@@ -1649,7 +1194,7 @@
    "status": "open",
    "day_label": "",
    "subscription": {
-    "as_of": "Dec 18, 2026 10:30",
+    "as_of": "Dec 18, 2026 17:00",
     "rows": [
      {
       "category": "Qualified Institutional",
@@ -1657,10 +1202,10 @@
      },
      {
       "category": "Non Institutional",
-      "times": 0.01
+      "times": 0.1
      }
     ],
-    "total": 0.01
+    "total": 0.05
    },
    "gmp": {
     "gmp": 0.0,
@@ -1712,28 +1257,28 @@
    ],
    "news": [
     {
-     "title": "NDR InvIT Trust announces price band for IPO",
-     "source": "Construction Week India",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFh6WlNWNUlqN1pwRzQxakJ5ckUtVjB1amE2TWNXUVFwWnFTSWVPREdvRVhCbkQ0RDVrWkxDOWQ5Q1JOd1NJeXNQbW9jdmJhQ2UxSUZhWTI3NE94TlNRUVcwSE56N3pnNmRKeDN5MTdQeFZrUHpiMFdVUEYwNWd2VF9GcFIwVi01bUpCV0xsdkVoUUtFV1E?oc=5",
+     "title": "NDR InvIT Trust IPO: Check IPO date, lot size and Price",
+     "source": "HDFC Sky",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOVF5T2dQQThBMFJEaVgwV3NZeUY2SGY2S1lNcUxRZHBtMEpEQTdQQW9TSmNaQmpBUk9jbndybVdlMlpsS1dzdzV0aU1VMUc2REJqZHF3?oc=5",
      "tone": ""
     },
     {
-     "title": "NDR InvIT Trust IPO Day 1: Subscribed 0.02x; QIB and Retail show no demand",
-     "source": "scanx.trade",
+     "title": "NDR InvIT Trust IPO Subscription Status Day 1: Issue Subscribed 0.05 Times",
+     "source": "HDFC Sky",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMDBXNngxREdEQWppUGRlU3Fic3JtT21UNTl0bUhpcUsweUtDVENNSmpoNzJvcDdtenRxb1pwLS00dE1NSE1oSzFYVXIzcS1qSlRmTTdOUFNGdm5UTUFuX3o1WmY2bXhpY1RJcFdMaDlJMjdrWnhHdzhpLXZ3WGRMaHBxR0E5ejR6eGhmbXRzeE1ackgweHJiODZrYURCSHlwQ1IxUUJJYWpGczBPMWtlbm9xY0xtdzBaQXBBdDhFUGQ0cUdPOGttTk56X2J0Uk1MVHlwcFp1d2pKZw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpMFgzTXVUUmVxSndyWldpZERRLWN0X3FyUWJ4TGRUVFpnR2FFdUMxbnN3ZHowV1VtRk5FbTZLT1MxdjhFX1l3ZkJ5eFFBd2VqUEpsWXZZQm8yX1hDcjBGUXBQbmpOZk5HRGpNbG04R0xvTm1DUTFpc2tB?oc=5",
      "tone": ""
     },
     {
-     "title": "NDR InvIT Trust IPO: Warehousing assets offer steady income and growth potential",
-     "source": "Moneycontrol.com",
+     "title": "Anjali Labtech to NDR InvIT Trust: Two mainboard IPOs raising Rs 1,850 cr",
+     "source": "The Financial Express",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS0dnVXdTb0R3N2hRSGxOci1vdmxJN0ZMQXRWLWc3cDF1M1k1eHloQktnMWl2dVpnbThWTnl2ZVZkUm9jckl0WGpGQ2ZjNmt0VmZ5UzhjNGJxVGZKY0NDem9hNzNVZTFrZ0xyWG94amFyaUwxV3VRUVFmNXlUeUNON3pZUmdxdmR3eEpTendsUWxhdFJOY1NmNmFoRjk3blhVR2VzZEUzR0RBZTJ5aVJqMkxpbFZOUkpzNWJGS2hFS2JPdE5xcWRqVTBrOElObFVCam1xYW1Td0gyV0g1eG1Ba0hoeWxwUzhLSGUxc0pFMNIB9AFBVV95cUxNeUVGTjg2M21oOWJjREw2dGxUcGtpMXRlWlY4WDF0ckw2VjRuemZXLV9acEhBaTdWZVVqMG11NTNCLVBudW9vWjNsYXkwRWNrTmJOX2lhVXVaOHJhSzNSMnA1UHZGV2RsWXdXV01CdE84Y0ozX09ycXJ6SF9IVVl5V2tYVk1YRk41YnctUVFER2twdTV0WWdad3ZmZkhUSDZRSXJ0MDBaVEs0d0pzTHRzbHU3WDlpY3ZZbElBR2d3ZGxnNXFVazNTVlJ3VTg5bjVLcHMwQW55S05Eb1ZwT3A0Qzd6VUdTUlB2dkM1UUsyTWFVYzg0?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYmdWdXB6QTR6V0d2TWk3SHhoRmg2bTRaamxMTE1peUZVUlk4VFdxQlJ6S1BuVEtnTzRrdmJqME1ncVVYVF90S3hRVTFDcXFCU2JISG1rWlVWZ19JXy1DN0ZwdkVtY04xal82QnZfRkVpZ1U3eUoxcFd4S3ctT2lqWi15UXlpUEJqV1lFTkU2NnRjM3o5cTNxUHZLSnVDaW9INmNidk01NGV3T2ZQZG5Sc05MaE83ZnB0akRNU3gtZFRaQjRodkc1eNIBzwFBVV95cUxQRFpFanZCT2YzckI3V0YyVHN0YWxTYW9PbHVlS1BBVGNWdExjV05IMEpCMi1rNWR2WjU5eldtYndHV09oeHdRLWpCR1FJSW9qQnVWekJ1MFk2MTNzWDdGQ2NnUndoX21qT2xhc0dFMmhVUDJ0MFFkeGI0WUM5ODlCcWJ3OGlPWTBFTk1CVFRpWVZqMWlOY0xXZFBpY25zZk5OZC1qN05iNTEyQ0pfSVJfZVdmZ200WDlaTW4yNDRsT2NkQ21zbjh1aHRZVEt0QTA?oc=5",
      "tone": ""
     }
    ],
-   "key": "ndr invit trust date price review details"
+   "key": "ndr invit trust invit date price review details"
   },
   {
    "chittorgarh_url": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
@@ -1882,22 +1427,22 @@
    "status": "open",
    "day_label": "",
    "subscription": {
-    "as_of": "Dec 18, 2026 12:55",
+    "as_of": "Dec 18, 2026 17:55",
     "rows": [
      {
       "category": "Qualified Institutional",
-      "times": 12.93
+      "times": 19.0
      },
      {
       "category": "Non Institutional",
-      "times": 4.58
+      "times": 5.3
      },
      {
       "category": "Retail Individual",
-      "times": 0.13
+      "times": 0.15
      }
     ],
-    "total": 1.37
+    "total": 1.63
    },
    "gmp": {
     "gmp": 0.0,
@@ -1928,10 +1473,17 @@
    "business_news": [],
    "news": [
     {
-     "title": "Harit Industries IPO Day 2: Subscribed 1.31x; QIB demand holds at 12.38x",
+     "title": "Harit Industries IPO Day 2: Subscribed 1.59x; QIB surges to 18.19x",
      "source": "scanx.trade",
      "date": "18 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcWFmcHFLa0E1WlNYejhqOHE2WmdWUTdtX1VMS1NqTXRBRGNzNW1xancyaG5ncUMwV0w3eElFQTZFRkEwOWtBTlVEYm5KMzlmaGp0d2lVVEZBTGFCaml4U1d5TUFSblZGU0NoY0pVdGp2aTZ5Qi1mLUR0aEN1a0lpQnFHRVk0elJESlk2NFduU2V1SHRQVFM0Tlc4SmFPQ0dxRXMxeHVKUVk5bkFOMXlram8wMjNPOEhvNmdwTlZGRENVc3VnMTlDZUFVWU1SWFdFZHBQSHcxb1k?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Harit Industries IPO Subscription Status Day 2: Issue Subscribed 1.63 Times",
+     "source": "HDFC Sky",
+     "date": "18 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HWG5TYzhkS0ZoZzE4VkMyYzZIT0VXRUd6QzBIYXVaV2lIbDY3dlY1UmtNMW5od2ZoM0tWX0pOZHd4YTdUTnBIY0kzMXZreW14M1pWVTBsMHFzUWY0djQwTFEwbzFGQ0VQdkp3S0xUeU5EM3ltV2RCaVl4OA?oc=5",
      "tone": ""
     },
     {
@@ -1939,13 +1491,6 @@
      "source": "Univest",
      "date": "18 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTTY0bElaaFA0RUgxZFNyZmY0T19RUkZ1ckxTOXJHZVJXQXY1QjJfTUdhVFpZQ1FydnZfZUZCSDNmNkpTTnZEZGpteGxnclJzR3JfbmVOd3YtWnFxYVlRcFlRZ3AzR2s4eDNnUVVkUjJENjZ3UGd0bU5STmpDeEtnWmhFNFI5eGt6NVpla21YMnREVzVhdXF1Nmg2QlNfc19QZ0dF?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Harit Industries Ltd. IPO Review - Harit Industries Ltd. IPO Dates, Issue Price, Subscription and Allotment Status",
-     "source": "The Economic Times",
-     "date": "17 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkVSLVgySl9IUGFvTmxwRldLRGZ6UENacTByWGtIRTlCckJtYl9paUxpeGhrbVEzUlRJR2pLSHB5TkNSMEtXOUotQU9zYmZFRHlQRUh5THZfWFkzY0FwVWo3TGVsbHNsN1h3QWx4eHlHNEQ5WHlFbjYzSVdycDhCZlBFaS1uU3cta3hBMg?oc=5",
      "tone": ""
     }
    ],
@@ -2096,18 +1641,22 @@
    "status": "open",
    "day_label": "",
    "subscription": {
-    "as_of": "Dec 18, 2026 11:09",
+    "as_of": "Dec 18, 2026 17:05",
     "rows": [
      {
+      "category": "Qualified Institutional",
+      "times": 1.68
+     },
+     {
       "category": "Non Institutional",
-      "times": 0.14
+      "times": 1.67
      },
      {
       "category": "Retail Individual",
-      "times": 0.23
+      "times": 1.67
      }
     ],
-    "total": 0.15
+    "total": 1.67
    },
    "gmp": {
     "gmp": 0.0,
@@ -2146,7 +1695,14 @@
    ],
    "news": [
     {
-     "title": "Apar Advertisers IPO Day 1: Subscribed 0.15x; Retail leads demand",
+     "title": "Apar Advertisers IPO GMP, Date, Price Band & Review",
+     "source": "IndiaIPO",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfMEJkcUQwTkpPWC1mYjZSY1YxaXgxVlUzOHZjenBaekhuY3ZrYUVQUHhoVnlRQndkSWNleWh0Z0VYdDh0YURhQnp3Z1RmQzdmUGZJVWhydThJWHN5bWRDYmk3cVk?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Apar Advertisers IPO Day 1: Subscribed 1.67x; QIBs lead with 1.68x demand",
      "source": "scanx.trade",
      "date": "18 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcm1iVVNNQ285cm9UWGRHTkRuOW03LS0ydnd5cENLMGVEVExsOFAyQTJEbTNadUZEZzhTeVVRcWtQalVKbTNBd1prM1BVOXlEeDJiWXN2WDF3M19MV3lQNS1xbUNCX1lpWl9HSmtLdWd5dzJRZk9NUGNPWkZZaHRwckJmM045bjVlTGJwQ2ZnU3Q0WVpiV0xVWkhiUkNtRWh3V3JHYnZnVFZaRUdCTndDU05QV2hwMXBDTjE2Q0NCR2hjek1RYWhkdjNWQlFlek5xR0xv?oc=5",
@@ -2157,13 +1713,6 @@
      "source": "The Economic Times",
      "date": "18 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUNDMEFDOU9qRUVtdFNUQ2d4VDNEMGtIVW1wbFpIZ2pNMDhNeUJQT3lqdTdWai1ha0d1OGlsTGdRWDNsbjhJd2tYaVBnYm9acGVfWWFQNzRSMDR4YUI0ZlVWWkFYNXRXZlhCMUk2LUtGd3JGQ3IzN1MycVJYUW5vdzNoenVwby1URDFqSkxJZXlkang2d3VxbTg4TjhWVXlCeGVJUldtRVlfcWhsR1BacV9ScXg5ZEhFQ1FnWTM4aXljTk9uSjR0S1RqRGFoZkZEcmU0eUkycHFwVVpSX291UFZmSkRBUlFrc1VQLWlaWk9ycmw3MF9VSnNHQWRtMG1vaHZlX9IBigJBVV95cUxPaWxxSkJEVU9nT194R1FILTVyVF9KS1U2NEc4OUFabHBiQlBxUzY5cGtlSzMyRUtmRXc0aHF4UlNHVHlNenNNUFBHTmRiZFRmaFhrWHZhWW5fZ084TFRiY1FHUG9GOWpoRkhVaGtnNGRvY1FaYlR4REdOS0V3RkRIZWtDdzZjRWtNNEhNaHh3ZjFZT0dDT1dYM3lqSF81dXZwSlFXVldPYWNtczFxZUhaWFRSRlRnR2dnYk5RWkpuYjYzRkd4VmZ1ZUpzdFMtUndKY2F5QTFFX05FMWdwbjYyeXhSc1pLSXg4eE1oZ1hBZDhaeXhkVjY4Rm9HTW9MTDFtVC15Ql92SlJlZw?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Apar Advertisers IPO Day 1 Subscription 18 Dec 2026",
-     "source": "Univest",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORTNORHZWMTRMQUUtS0RPUFNJRnVINzFlTk1janJzQkhXdTh4ZmpoY2ltbGkxeVBKb3ppSzFPVW9FN0dvak9yLTl2SjU0NHl3amhBM0JnMl80Z2ZoNUcxYWpUREE3Qm4wV1c3Z0l0SjJKeU5UQ1YtSWQzNkw1NFRabzVUTU5hRWFvdlc2aFFMVEZDNXJsVHVJSGx2cDYzYXdaNENv?oc=5",
      "tone": ""
     }
    ],
@@ -2190,50 +1739,42 @@
    "min_application": null,
    "financials": {
     "periods": [
-     "30 Jun 2026",
      "31 Mar 2026",
      "31 Mar 2025",
      "31 Mar 2024"
     ],
     "rows": {
      "Assets": [
-      435.45,
       548.11,
       397.47,
       219.5
      ],
      "Total Income": [
-      47.3,
       489.8,
       371.91,
       226.34
      ],
      "Profit After Tax": [
-      -2.27,
       70.28,
       48.33,
       35.47
      ],
      "EBITDA": [
-      2.34,
       109.23,
       79.37,
       52.27
      ],
      "NET Worth": [
-      246.84,
       249.09,
       178.56,
       83.7
      ],
      "Reserves and Surplus": [
-      228.67,
       230.94,
       160.67,
       67.49
      ],
      "Total Borrowing": [
-      113.72,
       110.71,
       86.08,
       41.43
@@ -2243,18 +1784,18 @@
    },
    "objects": [],
    "kpis": {
-    "ROE": "-0.92%",
-    "ROCE": "0.48%",
-    "Debt/Equity": "0.46",
-    "RoNW": "-0.92%",
-    "PAT Margin": "-4.80%",
-    "EBITDA Margin": "4.98%",
-    "NAV": "27.53"
+    "ROE": "36.86%",
+    "ROCE": "53.37%",
+    "Debt/Equity": "0.48",
+    "RoNW": "36.86%",
+    "PAT Margin": "13.00%",
+    "EBITDA Margin": "21.39%",
+    "NAV": "19.91"
    },
    "valuation": {
     "EPS (₹)": {
      "pre": "7.84",
-     "post": "-ve"
+     "post": "7.84"
     }
    },
    "reviews": {
@@ -2301,7 +1842,7 @@
     "metrics": [
      "FY26 income ₹489.8 Cr",
      "PAT ₹70.3 Cr",
-     "PAT margin -4.8%",
+     "PAT margin 13.0%",
      "Income +32% YoY",
      "PAT +45% YoY"
     ],
@@ -2313,9 +1854,13 @@
      {
       "tone": "good",
       "text": "Profit up 3 years in a row"
+     },
+     {
+      "tone": "good",
+      "text": "High ROE 37%"
      }
     ],
-    "partial": "Period to 30 Jun 2026: income ₹47.3 Cr, PAT ₹-2.3 Cr (part-year, not compared)"
+    "partial": null
    },
    "business_news": [
     {
@@ -2326,33 +1871,33 @@
      "tone": ""
     },
     {
-     "title": "Transline Technologies Engages Industry Professionals with Live Product Demonstrations at IFSEC India 2026",
-     "source": "Dainik Jagran MP CG",
-     "date": "04 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc2tYdkNWWG1maWpqWVoyWWlabi10WHU4TkNKTDVhcXdPZ00tSTFOSlFORGpTM0JJY0tEZGVOZWVNZGlMSzVHVTRQNnV5R29Mai1BWi1lamNNaUhGWmU3d1FFVXFhOXNCb3NVQ3lGRjc4V01RWTVFNUszU2FFczJORnBuYVozS2pSdmhxU05Ra3F0bjU1WlJHWVJReDNFSWdPdk93Tnlkakhkay1pSjlmZE1vNnJqalBiYk0wNEszdGhqT2h4WDVtT1QybE5nOGJiRWNJX2Rzcw?oc=5",
+     "title": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
+     "source": "Republic World",
+     "date": "05 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeE5JOXBYQklPM0FJZWkxUWxnQmN3UUdMVXQwZHBtZGszUlh5NFpmc19VZ2w1eGRXM3BaYmtZSjZMUnl6UFp2dHFRM21MdDladUZVVks3bkRhVGNnX0RlYW9zZW9oMDhRX0YzT25ib0FhYnd0bHZWYlJ1cFBBeDlDQm1SMVQtbUpVbDViQWhjMHllWjFveWRhMEEtWUp0djdSRk5LNGlIRjdMTFhwNk9FRy0wY0Zzc3BVbjBWWDRubms4Z1FXbHFKVnVMQlVpcHNkZ2VXZVQzMDUyQdIB3wFBVV95cUxNclhjTFVvRFhtdTc0UGVTQmRUVmNmN1B2WWdaNDBVUjZxLXBIVHlONU9XN2xTeTd5a1RaN09mUER3UVdscUpCQVBOWXpXVkpLdXJHQWRORlNwT0dLeVh6N2xtSHVEQUVqRmUzRkhYRXlua1d0VE4wc3VSZFF1b2FsOXFNMmhDYlJwWm5qMzAwbHRDMk0xZHNpTkxqNjF0OWtLUzRvenVGZXZxaVZSV1lrQk5UQlhFQlBqNTdHa0JIczkxajYtTjVwQ0MzWldONERzYU83dEtNT2hocmdEZ3Nz?oc=5",
      "tone": ""
     }
    ],
    "news": [
     {
-     "title": "Transline Technologies IPO: OFS of Up to 1.62 Crore Shares",
+     "title": "Transline Technologies Ltd – Share Price, Fundamentals & Ratios",
      "source": "Multibagg AI",
-     "date": "16 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNWFYOFNwUkk2STJLcmQ1TEpETkhtVWtmbG8tWG5LV0syenBWZnRHMGhKN3BCMW9XdHo4dXBxeVZhQnB6Sm1yelVKeFpqUVdkc29vZ2VyVVE0T0h6S21FLXpONGRfN1prcktOaGlzZlZSODlpTmd3RmFyMTJtY3JkWVVNcU4xbDVl?oc=5",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0c2ZWM2p3SmhYNXVUMVhPbGIxV0w0Y0RJaTdxQkF5VFlGcmFCZDJzRGR1OGlEc0MxWXFXVDJ4VHl6UjBkNExlRXNhN1FvUU1iUFVya295dmh2bEFWUkF2bV9qQ2FScDB5S0c5bzhBbUs4clFxaE93?oc=5",
      "tone": ""
     },
     {
-     "title": "Transline order book fell 22% as FY25 revenue rose 64%",
-     "source": "Multibagg AI",
-     "date": "16 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHVQQ3g3MHJhOExiSzVyX3Q1QTBia2NPS2pkdG93RlBfVVZROC1wdHo1a29kU09yNngtc0Y5N2hDckFsdkVFNGNOWFVhOGZTU2NlUTg5WmFOeGZBMHhGMWF4bjllRW5jeVJLLUlhbUdRZmFsd1FxTVJCRjlPUklmYUpzOFJBZGdrSDJuN2VKWmd0UGRnUVE?oc=5",
+     "title": "Transline Technologies IPO to launch Dec 28 with 1.61 crore OFS shares",
+     "source": "FlipItMoney",
+     "date": "18 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTU1Ha1k2T2pWY0ZKSUlyYVJuOF8yM0k1T25YU2JkODZ6TWQxazBKNmlHcjlqV19sazRlcG1ncllDM0VpczRPYlRsOG1vMUlVenpUa18wSndHQ0xGWnNSR21IMXZFeVh5TUlRekpYRzJXejYtRV96YkQ3Y3RxOXpIc25VREcydjkyWlJtbEpyekVJaTFybnYxQjVGZmo?oc=5",
      "tone": "good"
     },
     {
-     "title": "Transline’s Rs 67.87 crore borrowings use property security",
-     "source": "Multibagg AI",
-     "date": "16 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRURoeHotQ3h2Sk01dWJKLVRjckZjZk5oLXVfbEdMcFVtTmd6a2Vucm82TWNzZlZ2Y2hzd2VoQ09LZS1DVWNDYS03Wi03UzNxSFY4aVdyQi1wcGRESWFNLVMxZnFaMHFmeWNSdXM1SDVsTHRwY2o3RHpyaElIOF9nSmVQV19JeEpidU5qWW1xQ3NoNDY1czBwVDFBTkc?oc=5",
+     "title": "Transline Technologies Set For Dalal Street Debut, IPO To Open On December 28 With 1.62 Crore Shares On Offer",
+     "source": "Free Press Journal",
+     "date": "18 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVFKemRlTG4xdXlYcV9TRWxDX3pxVjM3aWJHQW5KckxzbnJDOUNFT01MSzZmRXJDU29tV2dHbjIta01GZjFNM1VLZGVBWkdSVk1NYVpwaEZINmFhbThNZ29iQUhHNm5TMjQtV0MzcnJtSlpiVXJ2LWkxTTFwTXJUS01NVU8zUmc2b1BvakVNbzVxOHJnVUZVS0F1ZWNzeXl5VEViMWdUU1h4Ry1fRVI3U2tJcHBSOEZJSEhVRXEzT2VrSmhBcUpxay1kU1o4Y1p5ZUtpb291OHZLSXdmNlE1eUpn0gHnAUFVX3lxTE1nQ0hhM0VpTUd1Y25hSkxOV1JvVXpBUFc3ZWhrWjFZRmwtaVp3azFMUUVtMFJJbnpQY2VQc3g5bmZ5OEdGNTYwbzkzanowS3ZaamJvaEhJRTUyVWNsYWhoMzJmcmRuajZpS3FXRkc0LXhfOVBmal8teUh2U3MtTDFGU0ZlUWJFNmpab3V5XzBmZW5RclIxZ1FsRVdPME5rRTlwaTFzcFFxQldBaGE1Y2JuVnZPTy1iNnBjeXpPenZqblpuZ2xPZUhraDQ1MGhYMUJVallQdFNZNVFCczBWc244OWZyVHpiaw?oc=5",
      "tone": ""
     }
    ],
@@ -2471,7 +2016,7 @@
     }
    },
    "reviews": {
-    "Subscribe": 0,
+    "Subscribe": 2,
     "May Apply": 0,
     "Neutral": 0,
     "Avoid": 0
@@ -2533,24 +2078,24 @@
    ],
    "news": [
     {
-     "title": "Supreet Chemicals Eyes Major Expansion In Vapi, Set To Accelerate Chemical Business Growth Through IPO.",
-     "source": "TRIPURA STAR NEWS",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPckdyTjhmZmFaZ1FqM21HUG5MSko5WDU4ZDV5bHNpcVkwckRTLUlZN2FqSlV2ZWhOY1dTOXpCYUttQ2ZteGl3cmUtREhNT09WS2lhcHBrWllCRGREQ3A0SkZQSmFXZEhqNmpTd2plMklZVXBRLXpEMWlZOExvcG1BV3g1NFAtYkF3N2lKencxN0JQZUFvbzNsM2wzVG1YcXNGaEgxdlo1OU41OGNqOGJ6TjhFc3FTSUJqRVVVWktvSlg3OWRDYWJDcDBqSFJ2M2c?oc=5",
-     "tone": "good"
-    },
-    {
-     "title": "Supreet Chemicals sets Rs 134-142 price band for Rs 400 crore IPO",
-     "source": "The Economic Times",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHZOdkdudHhhNUM1eThnZXY0V1Q4Z1NPZ3pDMFZFNVU3aHNQZUcyZmxxMVBZV3E2RktqZjMtN2JPRGtTUDR5NFhtUmFtanV1N2NqUUZmZWlvaUJicDdrWFpWVUQ1c2JVai1zdC13Zk8wYllnNG43QU5qaVp3dlBXTWNTdUY1QS03S0FtOWIyZWo5TFZ3eUE1X2JHb2NTZVcybXU5RHpsWnJtelFVUnJoVUF6NDNIc2l3WnRHb1NNeHJhUDNYWkdNQ1JKUncyNEdLdW5z0gHYAUFVX3lxTE5xZWgtTlMtRTlGWDVtVnJqZmxLY2FKUW9TeWVOZU5Wdl9UTlpUc1RhMzRxekdPS2RNTU9GWDM0ZjE0eVlkMVdkbWFSUTk2RExtVUl6VmNiLVlIazVlZFphdy11clp5d1NhNVBIeUdyWmJsVDRoSU5DeHFaTmlMeExFaENWM0lYOVVPdEUxNGtZczJWTHN2aWJlSjZSQXl4WkFfanNwR2xseEdOUVk0YkM3TFBQNFllYV8xcFJoR1EyNnAtNkFtSFpDdUZxYnRDYlEyMUJzTXlBWQ?oc=5",
+     "title": "Supreet Chemicals Limited IPO to Open on December 22",
+     "source": "DeshGujarat",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2xSa2tWSWcxajFHLTdiQk1aUXpPOS1rQXA0UjZMemdSQnVXczU0TXZDSlItWnY3VzludlpnNGR3X0tybTZnWXVNblQtNmR5eUZzSjNkM0VEcGMzempKQ09RZjcwdXZ2Vk11b253ZDZDUVNidG5wX3kzZkc5ZFZpWnRULW1uUzRJbTljRGR5NkFaZw?oc=5",
      "tone": ""
     },
     {
-     "title": "Supreet Chemicals Ltd. IPO Review - Supreet Chemicals Ltd. IPO Dates, Issue Price, Subscription and Allotment Status",
+     "title": "Supreet Chemicals Share Price Today, Supreet Chemicals Stock Price Live NSE/BSE Updates",
      "source": "The Economic Times",
-     "date": "17 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzZhaXBXNEsxcS1TWVpGczByY0dHUi1nVDhqUFlMVGl0ckdWeERhWDZnN1RHVnp0ZnU4QURoR0dYR29rUTdwWjJOeUxXU2Y5V1ZYNWlUWUR0TE1yZWRjUDFKOThWU3RTcnI5THh0SDlhNEZYdTlHQVdrRlBIQUtBZzBXc1g0T2pndmp5Mldn?oc=5",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWFaZzlHRXk4akg2azExRWZrSmxkRDdfTDZjTzVDaEJxLUZYRml6MlR1Y2tycy1tVTZUd056UVQ4ckxGelY4N3E5NjdSVGVjMGRwalJLZzlZa0Jfa2FYVnFNUzFyeWhoOUNUV25WNF84YzJxR29FSktPSnBLWk4ySFdXRS0?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Upcoming IPOs Next Week – Sagar Defence Engineering, Krishna Buildspace and Supreet Chemicals Among 6 Issues to Open",
+     "source": "Kotak Neo",
+     "date": "18 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdDdnWnRoQTJ1WldCVExVcG0xcWVTdWg1S2JYZG94U2VFMXRFbFJYdlJEVHJPblNFUXVCbE1KeWtyY1NIWjZzNzVRck5yRW5YMHdybjljRC1nQmFmczVGVXdqNmVDaEJWVXpnbmVtejlnSzlySlNUZ0hya2VBMGt1WUp6ekVXeTZlOE95VEdDdmlvU3RuMkxnV01iMnQyVGlPNG9yejc5eGxIek1NdXcwclhkZDlsRFVCekU1WjVwYktpMldmak9IYXlPYlZWY21FLVZ3YVh4UnRNc1d2UFdGWmRKSQ?oc=5",
      "tone": ""
     }
    ],
@@ -2729,6 +2274,13 @@
    "business_news": [],
    "news": [
     {
+     "title": "Upcoming IPOs: Sagar Defence, Krishna Buildspace, Supreeet Chemicals, 3 other issues to open next week; 11 listings scheduled",
+     "source": "Dailyhunt",
+     "date": "18 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQZmVkQnF3X0FpV0Q3RmUtWklITVFURHRKVl9hQW1WM1psNm5DbU9wM25iNzZhc3V5WnhGWmI5dGoxTzBEUGt1b0FEUHNwV25MQU9nMC1jUE5kZUt3dFMzZ2VSZlpQZndSV2V3ckRULXRNN0lUNUI0Z2J3MFZNczJnNVdoaU5zV1psNXZ0Mnc1eTVaaTJ0elNyRk5sTUp4enJyT2JnZTRQZDJqQWxmcG9PZTRrNlJmS2xtaEtfbXhFRTY1bW80S3V6ZVJBYVlkWGxjMHI5MW9zQzl0U0RSVm1rNWp5R01nVGtEQlB3OG9BOXpST1V6WUktOWNtZDA0UlUtNlExd0oyR3ByaUlJbnVVM1pITEhUWGdwN0xqNnVyNWNyUEFfbGIyNA?oc=5",
+     "tone": ""
+    },
+    {
      "title": "Krishna Buildspace Ltd. IPO Review - Krishna Buildspace Ltd. IPO Dates, Issue Price, Subscription and Allotment Status",
      "source": "The Economic Times",
      "date": "17 Dec 2026",
@@ -2736,17 +2288,10 @@
      "tone": ""
     },
     {
-     "title": "Krishna Buildspace IPO: Price Band Rs 129-136, Dates",
-     "source": "Univest",
+     "title": "Krishna Buildspace Ltd IPO Review: Price Band, Dates, Lot Size, Financials and Risks",
+     "source": "Alice Blue",
      "date": "17 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFFtMjNzd0txNG5zbEVCRUZMdHFNbG80eVNKbG5DVWhxcDRjNERRcFdjYm5HMXJxWEhZSFE5OTlFRnpqeUdablJKeXNiUi04b3Flbjl0YkFTWVRfNG1nYkhvM3RHSmluMUJ0MzB4OVFqeVZWYTRFWDlRWWM5Y2FqZUttS1o5ZEdUSUtQR3hhdXBvOUNBLTFGcW9WeTRKSlpfVXNwUWxtNkxWZTdNNEw4RWp3aFdfMDc5Y1cxdjN0SQ?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Krishna Buildspace IPO opens December 22 at ₹129-136 band",
-     "source": "NewsBytes",
-     "date": "17 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMW1FZ2dYMXFDZlVmdkFGdVM4WUNLb2YtUlN1WEFqZHdzYU5vcjFmQVhTOTBEbm8tOHlKRzh0bTdrTXdSd0p2Rzl0YkpmbVR0aG9ZS2Z3VXFxZ0xLRDQ2b0pFcThyVmdRMkQxWXdZMHhGZTRrVGxRa2hmSm9aUVQzZ1BVdVltWnBrb0RjNkJyc1QzZVlpaHJDVW9naml5Zm1ZMTUwS1AybTN6QQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNalVQNFcwckgycUFtanNyekRFSUktOF9nS3hjUndCZEJqRWJLRFl4Uzd1eklyWEdQdW4wRHVab2ZodDEyWjFIUTJLUUlmdzJWX3J6RDMwcTJGYW4ydExJY1UzQnZsUDJNdk5ubWw3ejJXTXVNM0NlVkhCanJyb1F2d1N1MVlpdzloRERQZnNJZENXdTUtMHNXMVBVNlRtQklvZmlENlZKUXJWa19oT0V2UzlubEdSb3M?oc=5",
      "tone": ""
     }
    ],
@@ -2869,7 +2414,7 @@
     }
    },
    "reviews": {
-    "Subscribe": 0,
+    "Subscribe": 2,
     "May Apply": 0,
     "Neutral": 0,
     "Avoid": 0
@@ -2923,10 +2468,24 @@
    },
    "business_news": [
     {
+     "title": "Sagar Defence Engineering and Another Firm Reportedly Secure ₹290 Crore Order for Unmanned Survey Vessels",
+     "source": "Lokmat Times",
+     "date": "18 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONVl3cGg3SjVmN1RBNDFMcXliNERtOXV2QTM0ODl0VWlLNFVTTThya20xWEU2SlVmS1pmTGJiWDBCeUdjWm5ucjA1YXBQZlQ3Nlp2N1BJMWpTVzRnUTlUYS1EMXV2U3JMZHowRnFOYU5VNzJ2V3RrMWRabTUySms5Yzd4Mkw2NFQ0NkxEcG00NU1SWkVHWGpnUjBQeWFCYWhkQzFJbEpaYVBrVUpxMWY5Mk9nRXlBbEo0R1NSckE1aHRkWnJJNFZXdFpWZ3NGSGZsdGpJV25IU08tQnRrdkE4WW4yUlhGQdIB6wFBVV95cUxNU1FkOTE1NU0wTEJWcWNDOFdnbHBuRlFIWEFZOWVVYklpRUtqV0cyalN1S1QzVDM3WTFYZWlBSDcxNlczd0pXaFFHY1Q5aE1fbTBJUHBqRmx3ejRjRFJ0WHppUE1ZWkozSkREQWRNWnVLVEJ0elk0UnhzTjlzdzFHWDN4c05kRkZjYWp3ZDJpQTJiNVhxVEZSUjgxVm1qdjRZMVg2bVhlQVlHX1o0cG53V2hObHBxT3VjalpVTXAtSmF6WXViZDFXV29VQnVSdnM2d0tYalAya0g0TUh3eTVwaTdjdktMeGVreGQw?oc=5",
+     "tone": "good"
+    },
+    {
      "title": "Indian Navy to Induct 12 Armed Unmanned Surface Vessels with 12.7 mm Guns and 'Genesis' AI from Sagar Defence Under iDEX SPRINT",
      "source": "Defence.in",
      "date": "24 Nov 2026",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMnNDWE1qcU9vbTNIejdxVklGNFdVTHZwRHE1ZmpUQU9iZ3lmYnRyb09YMzdTdzlPdFQ4N0RsWFJNUUVYclhjRlpidV9zaVQ2S19MeUlJeVQ3WXp5cEtodEdLMlFJbUdBdzMyTmNhVE02VUVsZXJtcG5CN0VrWXgwdV94bFhWTVNPQzZiRGlyNXc4S19VQXVnRFlrSkRaRmcxWXNFUllodkpiNGJNZEhCa2hqZWJnNEd2dU5YVzVpdjZibnU0clpPMVdsOUI1Vi15Yk9Qdy1XWnBsYmF0UEJnN1NjNmxod2paWHZaU2dyRkM?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "ValueQuest to invest in Rs.475-Cr in Sagar Defence Engg, Rational Engineers",
+     "source": "Venture Intelligence News",
+     "date": "12 Nov 2026",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjVDb1NORXhleVdDLUhZVV9iMkljWHlxWHI0MjRzQVBpTE5mRlF6czVfaWJCbE55Y21vSVY4SzhRWVlnNTRkdlp5UE1RTUcyZkhfUEFCRFViNlhoR3JqSnNlYkZ2NUdlazdYdVFHOEs0TXIxSEt0ZUZzNEVEYUNudFk3VWtybTRHd0lTT04zQlNDX1RvWExfT1F2ZVcxTDdyRVpYNkx6WFA0OTB1bkpfY1RwSDRXblE2UTV1cDZ2cXdqSEJvV1E?oc=5",
      "tone": ""
     },
     {
@@ -2935,43 +2494,29 @@
      "date": "27 Oct 2026",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDE5Vi13VmJha1U1blhmd2tPS2tQaXl4SXowYUNkU0FsRndvY2VOTW9SME5WbWt0WUhpb2hhUnlUOHl1RDh2M2hocWFERXhQMzJJYmcxa3dwZUk2VUJ0ZlpFMkI2WnhfclBCWHloMW1YVFo4bDgwLVFqR0M0SHFXLTNURUdLblhqNFpPR3lBREthMTd3TmotNElIS2ZLWnI4cUlkVVRiOUR0V0tnenl3TExUa05BaFVKODlIbVVoUTU1RnpDWUpqUEVFaw?oc=5",
      "tone": ""
-    },
-    {
-     "title": "Swavlamban 2026: Sagar Defence Engineering Unveils Indigenous Autonomous Unmanned Marine Surface Vehicle",
-     "source": "Raksha Anirveda",
-     "date": "26 Oct 2026",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYmtzQjByeElocWdoOHpPc3RuT0E2Z3lOeG9xOEZYZEIxd040dFE3bmVBX1FuSXZCeHp2d21nWFZiSElnUWZQTEtFcUFoZ2JjQUYweWluRW4zdGdzOW0wSFlINGpOcGVQXzhKNklxNGU4RGV0MzBEYXl0YmtLUzQxaGN4RGZZcHZNdDNzRE5rUUhUalNDdGNQXzhweThwbW1RVk9fOUxFZHlhTXRPS1dhbEVUOVlUNWV2OXNCY283a19wbDJOOS1PN1JWVFU?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Sagar Defence, LR Sign Autonomous Systems MoU",
-     "source": "Maritime Gateway",
-     "date": "13 Oct 2026",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84TzVFOVYzOTliaFYxNTBjY1lQVjFGQVRyaWQzVUlORWNNSjNsVnp3QkNnTjJkMG02c29yTEFGMFpQblJDcFZGbTdqNkxEdTBXeE9tVzlFaW0xY0ljXzR4VEQ2bjRoLWhFRUhFVEZWcHg5eGUwUkc1VVBVSFc?oc=5",
-     "tone": "good"
     }
    ],
    "news": [
     {
-     "title": "Aequitas: Sagar Defence Engineering Pre-IPO -Riding India's Shift Towards Autonomous Defence Systems",
-     "source": "Smartkarma",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQck90cjRrMUJ6ZkI2bmZUTGhYdzRidFlfSUg2NHZaRm9OYTh5WlZ1allQZHNoT3JfSlRHSFJKTklTVnpKeXdvSE9TOTltQkU3aEhhRkxvZjFIUGp6b0dfVVNac3NPTGpITEgxVW1PRDFsUk1RZ09QNGJ0VnNja1lYd2pYRFQ5Rk04VWlaNTRWREJBVDFhcHhlOF9zYU5mcDhrTVlGTXdvekM5Uk5seTN2VUNzUVJqWDVtWWxjQnBveXExZ0hVU3U4SW1ieURyeGs?oc=5",
+     "title": "Sagar Defence IPO To Open On December 22, Aiming To Raise ₹3,409.50 Crore.",
+     "source": "TRIPURA STAR NEWS",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM0hZWC1SVGp2WkNfTW5XQnZSU09mUVpXTElwT3Z1VloxUDltQlRnVFRRbW1JOHlCU24yQXkyVElGT3JMdm8wUVVFR2pMQVRVYTRNaWVWYmktVGY5SEhNaklSbjVIaEVUQm9WZ0lFNE5QRkRsbTJOYk1sMWMwakZGQWRrdW5MM2h0b3RjQWNkYzZkVjFmWC02bS1ENDRQeWw3VWpJcXFJREJJY0M5TXlHN2hB?oc=5",
      "tone": ""
     },
     {
-     "title": "Sagar Defence Engineering IPO: ₹2,209.50 crore reserved for OFS, ₹1,200 crore fresh issue",
-     "source": "Business Upturn",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZG5HbmJheldwTzMxZklGeVMyRHhOOTkzNWdCRG5PLXQ1UzFTVmU2YkVhQWdBX0YtTFlMUEZ1bnFpV0RMczBWcTFoaHNyS0VqdkNfbHRaVTdVN0FaTEpfb05pVkZINy1yYi1iR3dHSm9vWVpTYTFSbUtaNXhWdVZXZ3ZscnhCT2gyMk1GeTdiaUxqcmZPb3BsMExIb21qakF2QU94LUtmNGVHdXZoRFVka3JvYzdfZ1FEc2daUWxGMFhUODV0?oc=5",
+     "title": "IPOs Next Week: Sagar Defence, 2 more mainboard issues worth over Rs 3,900 Cr to open—Price bands & key details",
+     "source": "Zee Business",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPd3JydWFfVzJldXZsTm4wdEktUkVxc2s0SkpGdURoNXNab2tPVXIzeDc4aWwzRTJITE9JNjNGZjdkSjIwN2huYTBKdXI0SVZTcDdMdnJjcThpQU5UZU14d1JxbHN4c0thUDZUb1JQYlNvclNEbzJ5ZVBheUZOMEJRSm9ScWtJTmNtbDFSSU9XZjJDWUNrQlVjcEh1TXF0eE5wRHN6UEdBcGIyeTB2YzR6TFJwM3R2cjQyR0JjekpuZmhKa3BzQ1JSTnJnSS1VeUFZd0dodXF6cHpDNVEyRzUwVlQzb1dyQ1dhdVFRVGJ1NVo3cFhVM1NBaThQak1NVXpXNmc?oc=5",
      "tone": ""
     },
     {
-     "title": "Sagar Defence Engineering to Launch ₹3,410 Crore IPO on December 22",
-     "source": "Machine Maker",
+     "title": "Upcoming IPOs: Sagar Defence, Krishna Buildspace, Supreeet Chemicals, 3 other issues to open next week; 11 listings scheduled",
+     "source": "Dailyhunt",
      "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT3c4RHF3OGFzVkVMeC1uTkJQZkNWbnpCTkVoVG45bDJBUGYwWlpKSU5QMWNEMlA4UUk4UXY5djlVTF9tNmFrS0ZDRkZqMEZVYnh1Zlp1VGU0VWVsZjVDSlFFZzhoUDN3aXVjU2FEMUU5cEdPR1AxbjByYk5hdm11VXZ3dk4zNGlzdWJOd1ZHVDhhLTkwTlpBSENnY3E0NnEwYlMwSVN3QW51MkFM?oc=5",
-     "tone": "good"
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQZmVkQnF3X0FpV0Q3RmUtWklITVFURHRKVl9hQW1WM1psNm5DbU9wM25iNzZhc3V5WnhGWmI5dGoxTzBEUGt1b0FEUHNwV25MQU9nMC1jUE5kZUt3dFMzZ2VSZlpQZndSV2V3ckRULXRNN0lUNUI0Z2J3MFZNczJnNVdoaU5zV1psNXZ0Mnc1eTVaaTJ0elNyRk5sTUp4enJyT2JnZTRQZDJqQWxmcG9PZTRrNlJmS2xtaEtfbXhFRTY1bW80S3V6ZVJBYVlkWGxjMHI5MW9zQzl0U0RSVm1rNWp5R01nVGtEQlB3OG9BOXpST1V6WUktOWNtZDA0UlUtNlExd0oyR3ByaUlJbnVVM1pITEhUWGdwN0xqNnVyNWNyUEFfbGIyNA?oc=5",
+     "tone": ""
     }
    ],
    "key": "sagar defence engineering"
@@ -3142,24 +2687,24 @@
    "business_news": [],
    "news": [
     {
+     "title": "Neptune Holidays Share Price Today, Neptune Holidays Stock Price Live NSE/BSE Updates",
+     "source": "The Economic Times",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWE0wU2staExjUnZFX0NFYlQ0MmR6bm4tQ1hRWDFmUVhGQXNqWTduajdkal9oNVNLc1RyWE9oMThzaEcwRVQ3VFRuT2VfeTQwX1F4blVxYnFlRWlzUzFpdWprNWNnTE0ySHVwZFhqMDIyYjI4Wmo1YnB2Yl9ERmdwS0gzNA?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Neptune Holidays Ltd IPO Review: Price Band, Dates, Lot Size, Financials and Risks",
+     "source": "Alice Blue",
+     "date": "17 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYjVrUHhfRDhMenI4ZWoyWkRXMlhHdE5KQzExakVLUk85NVBBMldVLVpndmtCV3RYS0tXaVpYdU1ib3ZCWlg1dk10bEljTGlpY21zdVJlQUZtcXcyMWJvTkZpRVdHR19JcXY3V0trWjlwMGlrMXB0bTlYSVY5SFhrMlFHWkhpQkQ5SGxFNTc5Ri1BNWdqY0VtSXVDU0daUmtjdTlKZ2FHb1Rsek5IY0g2SDdJeGU?oc=5",
+     "tone": ""
+    },
+    {
      "title": "Neptune Holidays installed six board roles before IPO filing",
      "source": "Multibagg AI",
      "date": "16 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUU5GQXBnSXRFbHJjSDVEeHZyMlVXbDNrcjN3dVFJLTRCdW4wRkFJTF9fMUlWaENoUEFsQTFZMVdVMzEzdzIwZW5IblZfT2NLYnJEek5mVFA0WkxvZ1VvUVQ2YWRLQjdueGxXeW1PSmJvbkYwZVlVWkp2eUJCblh0Y0FEUzdrVlhra2REVFRVSlkydw?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Neptune Holidays reports ₹5.45 crore in eight tax cases",
-     "source": "Multibagg AI",
-     "date": "16 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN2dKbzBSTm9DazRuMVBEbGo4dnRja0UyZTNNTWUtUUo4LUpqQkcxWS1rRFAxTlVLdmMzdDJIaThhQXBITG5wR2dTb1BGWnh0TllHRVFyZXMwcXdWT1N4VHVPdVZESHV2RXEyTVg1cWdaQ1NkWkVFMkZoMlkycHFaLWlsZHh6eHcwUGxtQVdXUGZ5S2FZZWc?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Neptune Holidays had 92.73% of loans with related parties",
-     "source": "Multibagg AI",
-     "date": "16 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTBVcTFDTkhMeVpXNGp4bDNON2wxdTg1c2ZGaFYwM29aRWlqWm9IYUdHNWlWcC1FNGFyYlZSckxoUnM3MGhaWFhxSlFpMzRRcU0tTmNVMHdVc2x6MFUzeHJaZ0NoYU9FbDUwRUU3NktiN3lkTnpoWXc1SmU5dkhTTW1BVVRXZzRyemhwM1NvTmItQzFsUk1n?oc=5",
      "tone": ""
     }
    ],
@@ -3337,17 +2882,17 @@
    "business_news": [],
    "news": [
     {
+     "title": "Ecofuel Systems (India) Limited IPO to open on December 21, 2026",
+     "source": "ANI News",
+     "date": "19 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT3E4ZHlyaV9Rczd4azRMVDdpR3hUWGJkTlREUUxpREhXWDRZYVJaYnFiZDNWdm1nNmFLM193WThPTGp5OFdqZ2NZMnI3Nk0ybHVkYVdnWk5EMWJPelZDejhHdnFEZ0hQV1FiQUJlZUYxeGNEakkwUGE3aWoySTlPclFQc3RfczEyN2V6T0lMRkctTF8xc3d3UTc3WWxmVGZCT1dpdW9GOTE1X2dUOUxEWkdROA?oc=5",
+     "tone": ""
+    },
+    {
      "title": "Ecofuel Systems Fuels Growth With ₹64.83 Crore IPO, Sets Price Band At ₹102-108 Ahead Of December 21",
      "source": "Free Press Journal",
      "date": "18 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTlM5U1JWYnNHWV85dGJVZG1Rc29xQjJnZF9nUXdZbmxZdXYySUVVcTRoSzBZTmhOZUdLV1VZM0MtVm9yNGxMLU0tS2xBaHQyWERyUkVkdmhYMzJjZ1VjV0NnblZFWm1nZ3doZld3OUJEdDhpODZ2VnMxWEl0em5sLUpNbzRuWWpWZ0t2QWx1SGl1MGJ6M05Mc2VZNFhid2FsbnVkcGRFUFBuX1JGeER4WmkyNDB5WS05T1dad1lLeHhGbFg4djF2NDRyOEVvWG5UR2NqbXJmeU9nWmRC0gHiAUFVX3lxTE0takozV3FNNTlGeVMyM2U3c2hNN1hnWHp1a2ZtT19adHJNMEVnSkZXeU5QZzVxYlRpbUJIQ0Y1UlIyQnVnc2hfNHdHT1ZBblRIX0FUd2dmSDg3Nld5VTlOa0Z4RHFDakNrNnhTSm5Ea09jU0FXampaTS1lRHRWR2RGS1pCSXcwOVN1RnV2amtuSWVEWEtUeHJRYlhsQ1VDMkRzWUhyWDB2MFZoT0NWc2RUVXM1QTB1X2gycExhNFBYMXlHazQ1bjV1dXBWRzhmMHNYSmFvRkVCTU5zdnN4XzZsQWc?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Ecofuel Systems (India) Limited IPO to open on December 21, 2026",
-     "source": "The Tribune",
-     "date": "18 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQajFyS1kyb2dRS0FJclBlY3N4ZzdDZDNFdFRoamFlTFliMTF2WXpyTzNfdndTVTgzbnczTjNCZlNlcDhOb1o3TVpkb19jdUVNanM4cWwtV0dCMDJiVjZjUEpFV2ZuMTRwTXptSVJwVU5wQ25LUF9SRWFxa2JpcGIyN3BPUXdXQkhabVdiLXl4Mjc3SjZJVDVFUXR0bzJUTkstemh4cmFLdHlyREl5ZFV2RnBoTVlWRmhnWTRha2Z1NG5neFZBRF9fUdIByAFBVV95cUxQajFyS1kyb2dRS0FJclBlY3N4ZzdDZDNFdFRoamFlTFliMTF2WXpyTzNfdndTVTgzbnczTjNCZlNlcDhOb1o3TVpkb19jdUVNanM4cWwtV0dCMDJiVjZjUEpFV2ZuMTRwTXptSVJwVU5wQ25LUF9SRWFxa2JpcGIyN3BPUXdXQkhabVdiLXl4Mjc3SjZJVDVFUXR0bzJUTkstemh4cmFLdHlyREl5ZFV2RnBoTVlWRmhnWTRha2Z1NG5neFZBRF9fUQ?oc=5",
      "tone": ""
     },
     {
@@ -3544,6 +3089,13 @@
    "business_news": [],
    "news": [
     {
+     "title": "Maharaja Polyfab Ltd. IPO Review - Maharaja Polyfab Ltd. IPO Dates, Issue Price, Subscription and Allotment Status",
+     "source": "The Economic Times",
+     "date": "18 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaUJxLWVwRlZIOFRJVjBSTXlJeUwwMy1TTFQwN2Rzb0FObG00ZUMxMUk5RmJnWWpOdmRqeFhkUDdvX1E2RGVYUVExTjlub0JRaUctZXJpRG5BS2ZTZDNDMVdRUUd5V1ZQN1RSY042NWxjT0N2MVBSWFBzUEo0TWllSg?oc=5",
+     "tone": ""
+    },
+    {
      "title": "Maharaja Polyfab reports ₹28.99 lakh company tax claims",
      "source": "Multibagg AI",
      "date": "17 Dec 2026",
@@ -3556,13 +3108,6 @@
      "date": "17 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXkydFJKSWZoRFNJNlIwcFN1SVFrRjRxWXVzb2JTS2FtM3AxcXZtVDFCODg2dkxpc2RrZzRURUxPb1RrZkstd3lMdUpCYi0yQW9DVEVwQ1hZWS1XWGhNNnZ3elhlVEI5a1YzQ0NtVTJvaHBRNFhtMnk5TjBpZVV6V1pnQi04R1RTdVdHMDk1bmViVklKYmJmWUJ2cw?oc=5",
      "tone": "good"
-    },
-    {
-     "title": "Maharaja Polyfab sets Rs 2.69 lakh IPO application minimum",
-     "source": "Multibagg AI",
-     "date": "17 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUJfMWU4TzJuZGVodWhNRzVPRl8xTnQyYnZDMFFEM2ExWk9JN3djVlFiUGxQN1l4MnpSV0JrVlAzUTVRUXFORno3LXdzWV83WGdYNm9WMmFhU08wX0dGdkxzREo0cGNiLTRLVHRsRWRJWk9QM1ZFMFpKVWt0VlJFSGlXZ0twb2FsdHVuR2hwdl9zRlk2bmc1MmNuVFBtU0F6OThoUQ?oc=5",
-     "tone": ""
     }
    ],
    "key": "maharaja polyfab"
