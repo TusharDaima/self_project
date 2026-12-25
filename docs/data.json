@@ -1,910 +1,7 @@
 {
- "generated_at": "2026-12-24T14:41:12+05:30",
- "generated_display": "24 Dec 2026, 02:41 PM IST",
- "open": [
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
-   "name": "Supreet Chemicals",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "Mainboard",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Retail (Min)",
-    "lots": 1,
-    "shares": 105,
-    "amount": 14910.0
-   },
-   "financials": {
-    "periods": [
-     "30 Jun 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      556.68,
-      573.34,
-      519.15,
-      338.76
-     ],
-     "Total Income": [
-      106.76,
-      416.3,
-      369.15,
-      243.27
-     ],
-     "Profit After Tax": [
-      25.25,
-      58.22,
-      51.92,
-      25.59
-     ],
-     "EBITDA": [
-      25.97,
-      92.08,
-      78.42,
-      40.33
-     ],
-     "NET Worth": [
-      319.35,
-      294.19,
-      237.21,
-      186.48
-     ],
-     "Reserves and Surplus": [
-      306.65,
-      281.48,
-      224.51,
-      173.78
-     ],
-     "Total Borrowing": [
-      144.84,
-      193.35,
-      200.7,
-      80.89
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "Financing the capital expenditure requirements of Company towards Manufacturing Facility 4 (Proposed Greenfield Project)",
-     "amount_cr": 272.5
-    },
-    {
-     "object": "Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by Company",
-     "amount_cr": 65.0
-    },
-    {
-     "object": "General Corporate Purposes",
-     "amount_cr": null
-    }
-   ],
-   "kpis": {
-    "ROE": "8.23%",
-    "ROCE": "5.44%",
-    "Debt/Equity": "0.45",
-    "RoNW": "8.23%",
-    "PAT Margin": "23.65%",
-    "EBITDA Margin": "24.44%",
-    "NAV": "50.28",
-    "P/B (x)": "2.82"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "8.26",
-     "post": "10.24"
-    },
-    "P/E (x)": {
-     "pre": "17.19",
-     "post": "13.87"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹1,000.97 Cr.",
-     "post": "₹1,400.97 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 9,
-    "May Apply": 0,
-    "Neutral": 0,
-    "Avoid": 0
-   },
-   "legal_name": "Supreet Chemicals Ltd.",
-   "about": [
-    "Incorporated on July 7, 1992, Supreet Chemicals Limited is engaged in the manufacturing of specialty chemical intermediates. It specialises in handling complex chemistries and multi-step unit operations and processes, supplying chemical intermediates used across a range of industrial applications. The Company’s product portfolio is organised into three principal families: Aromatic Amines and Sulphonamides, Amino Phenols and Other Specialties. Its products cater to end-use industries including textiles, pharmaceuticals, performance chemicals, personal care, agro-chemicals, paints and pigments, food colours and electronic chemicals. The portfolio comprised 168 products as of June 30, 2026, compared with 114 products in Fiscal 2024. The Company’s product selection process focuses on specialised products involving complex chemistries and multiple processing stages, which are developed through in-house research and development, pilot-scale trials, validation and commercialisation. Its product portfolio includes specialty intermediates such as MCA, Sulphonamides, NAPSA and SAMBA.",
-    "The Company operates three functionally integrated manufacturing facilities in Vapi, Gujarat, with an aggregate installed capacity of 6,962 metric tonnes per annum as of June 30, 2026. The facilities are supported by in-house research and development departments and are equipped to manufacture products involving complex chemical reactions and multi-step processes. The Company is undertaking a capacity expansion at an adjacent site, which is expected to increase its aggregate installed capacity to 12,985 metric tonnes per annum. Its manufacturing facilities are certified under ISO 9001:2015 and ISO 14001:2015 for quality and environmental management systems, respectively.",
-    "The Company serves domestic and international customers across diversified end-use industries, with a customer base of 276 customers as of June 30, 2026, including 244 domestic customers and 32 customers across 14 countries. Its business also includes contract manufacturing, through which it manufactures products for customers while leveraging its production capabilities and supporting capacity utilisation. The Company is led by its Promoter and Chairman, Harjindersingh Jaswantsingh Sarna, and Promoter and Managing Director, Manjeetsingh Gurbirsingh Sarna, supported by an experienced management team and an in-house R&D team.",
-    "As of September 30, 2026, the Company had 267 full-time employees and 132 contract labourers across production, research and development, quality assurance, maintenance, finance, administration and other functions."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Expertise in Complex Chemistries and Multi-Step Processes.",
-     "Diversified Portfolio of Specialised Products.",
-     "Presence Across Multiple End-Use Industries.",
-     "Diversified Customer Base and Long-Standing Relationships.",
-     "Domestic and International Market Presence.",
-     "Integrated Manufacturing Infrastructure.",
-     "Focus on Quality and Environmental Management."
-    ]
-   },
-   "strengths": [
-    "Expertise in Complex Chemistries and Multi-Step Processes.",
-    "Diversified Portfolio of Specialised Products.",
-    "Presence Across Multiple End-Use Industries.",
-    "Diversified Customer Base and Long-Standing Relationships.",
-    "Domestic and International Market Presence.",
-    "Integrated Manufacturing Infrastructure.",
-    "Focus on Quality and Environmental Management."
-   ],
-   "status": "open",
-   "day_label": "",
-   "subscription": {
-    "as_of": "Dec 24, 2026 13:09",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 2.27
-     },
-     {
-      "category": "Non Institutional",
-      "times": 30.71
-     },
-     {
-      "category": "Retail Individual",
-      "times": 7.15
-     }
-    ],
-    "total": 10.8
-   },
-   "insights": {
-    "metrics": [
-     "FY26 income ₹416.3 Cr",
-     "PAT ₹58.2 Cr",
-     "PAT margin 23.6%",
-     "Income +13% YoY",
-     "PAT +12% YoY",
-     "Post-issue P/E 13.9x"
-    ],
-    "flags": [
-     {
-      "tone": "good",
-      "text": "Profit up 3 years in a row"
-     }
-    ],
-    "partial": "Period to 30 Jun 2026: income ₹106.8 Cr, PAT ₹25.2 Cr (part-year, not compared)"
-   },
-   "business_news": [
-    {
-     "title": "Supreet Chemicals wins 11th SEEM Global Energy Excellence Awards 2026",
-     "source": "ANI News",
-     "date": "07 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONFFETG9LRGZEUEVIUThuTkZ0Tl9IaEtoSzJlN3k4Mzl1T1BMQWtjY1pIbW5ZR2VJWnQ2OEhxMW05V3F1T1p1OGRTOUJ4ekFLMG1LbDJnb2otREpQb0lYZEh6dk4yNFZPeGhJZVMtOGljQ2VaY0EwbDE4aUcwU1pRZEQ1RzdSSkpPbXZyTk5ndHF0Rk1ZRVRibl81MHZaSFpCbmhKaG5ORlowUk1tVjJULXBDYlU5NDVNNE9jMEZ3?oc=5",
-     "tone": "good"
-    }
-   ],
-   "news": [
-    {
-     "title": "Supreet Chemicals IPO Day 3: 9.79x Booked, GMP Rs 15",
-     "source": "Flickonclick",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4a1RmY2g2YzF5Y1htMjhfYkt1c1NrRmxhMnNlZmxOZEdlMjBFV0Y0QWFiMzVTQVU3dWdKblVFdHFnT0pMY0dxdjNGOW5nVmtPdmN4TlRSVWNsaXZSZjhBM2c1a3lxbDI3VWxTNUxsMXN1cndzTS13?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Supreet Chemicals IPO subscribed 4.5x on Day 3, QIBs bid over 10 times",
-     "source": "FlipItMoney",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaF9kQmItenYwLVFKRElZYXFjcXM0NUVhWHZaaDBBQ3pxdERnY3FPM0FXVXdITXpyRE51TGFYQW52N0JnTTBlcjhMdmNPcWFHTjNUb3dzMHJadmk5SXVSWncwdFhSVzNwMm43cnFrY2RRbHU3clhpNlBldExobFNvaU9UNlJjOUZtcnMxcVBhWDlEa1hRM1FTRWtoRQ?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Supreet Chemicals IPO Day 3: Check subscription status, allotment date and steps",
-     "source": "Dailyhunt",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQb250cE9oV1dFSDIzNEN4dUYwY0hrSTBJZDBndG10YzlhOFplS0hsTTlsQU5EbHZRTkJiT0JJd1VvYUVTa2VpenROMUJ5cmJaYXRYLU1fa3NqeEJKdk5MVWRpeTBZd3A5WENJREZpb0VmWDBIakV3V0JMdUtadVp1QWowZUI2TXVnWVJta0o4RkJYREpjNENnOHA4ZzQ4a0U2czczVlhQTnBnQWpjczBBTllTN1V0bkN0dGdRMWFkWTRqNEJMc0cyTm82WDNGUTRCdWU1d2N5X0dMdGpIdUxka3JkU1dtd0ZWYmczODRSbkh2WXhBQkItY2dIb0Rpc0t2dVVBOXFZMnZCbllkLThfSXRpTFhGZGplb0ExaDhYaXVwY2k0VGlqTXA1S1ctdUNNNk5IS0hGSUdyLWYzQVRXWi1wV3hrMjh2SkZPOVp1MExjVlhRSVpRNHJidlNNUTA?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "supreet chemicals"
-  },
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
-   "name": "Krishna Buildspace",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "Mainboard",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Retail (Min)",
-    "lots": 1,
-    "shares": 110,
-    "amount": 14960.0
-   },
-   "financials": {
-    "periods": [
-     "30 Sep 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      247.55,
-      227.49,
-      149.04,
-      125.59
-     ],
-     "Total Income": [
-      159.07,
-      256.9,
-      184.53,
-      172.76
-     ],
-     "Profit After Tax": [
-      14.0,
-      25.08,
-      15.1,
-      11.3
-     ],
-     "EBITDA": [
-      25.27,
-      42.51,
-      28.41,
-      22.52
-     ],
-     "NET Worth": [
-      95.4,
-      81.62,
-      46.07,
-      29.8
-     ],
-     "Reserves and Surplus": [
-      60.85,
-      47.34,
-      41.59,
-      26.7
-     ],
-     "Total Borrowing": [
-      89.33,
-      77.4,
-      59.46,
-      52.17
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "Funding working capital requirements of the Company",
-     "amount_cr": 80.0
-    },
-    {
-     "object": "Funding capital expenditure requirements towards purchase of equipment/machineries, and",
-     "amount_cr": 5.17
-    },
-    {
-     "object": "General Corporate Purposes",
-     "amount_cr": null
-    }
-   ],
-   "kpis": {
-    "ROE": "15.81%",
-    "ROCE": "13.85%",
-    "Debt/Equity": "0.94",
-    "RoNW": "14.67%",
-    "PAT Margin": "8.80%",
-    "EBITDA Margin": "15.88%",
-    "NAV": "31.33"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "8.24",
-     "post": "7.10"
-    },
-    "P/E (x)": {
-     "pre": "16.5",
-     "post": "19.15"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹414.13 Cr.",
-     "post": "₹536.53 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 0,
-    "May Apply": 0,
-    "Neutral": 0,
-    "Avoid": 0
-   },
-   "legal_name": "Krishna Buildspace Ltd.",
-   "about": [
-    "Incorporated on August 26, 2013, Krishna Buildspace Limited is engaged in construction and infrastructure development through an integrated Engineering, Procurement and Construction (“EPC”) business model, with in-house capabilities across design and architecture, pre-construction planning, engineering, project management and execution. The Company undertakes projects across residential, commercial, industrial, institutional, infrastructure, waste management and healthcare segments. Its services include turnkey project execution, civil and structural works, mechanical, electrical and plumbing (“MEP”) integration, infrastructure development and environmental engineering solutions. Through its Subsidiaries, the Company also undertakes specialised wastewater management projects, including the design and execution of sewage treatment plants (“STPs”).",
-    "The Company follows an integrated in-house execution model supported by its Subsidiaries, covering the project lifecycle from design and engineering to execution and delivery. Over the last decade, it has executed 85 projects across 11 States and 2 Union Territories, covering an aggregate constructed area of approximately 2.68 million sq. ft. As of October 31, 2026, the Company had 29 ongoing projects across 9 States and 1 Union Territory, with an unexecuted contract value of ₹7,038.32 million.",
-    "The Company serves central and state government bodies, public sector undertakings and private enterprises. Its project portfolio includes residential buildings, institutional facilities, industrial plants, roads, drainage systems, research facilities and waste management infrastructure. The Company reported revenue from operations of ₹2,558.14 million and profit after tax of ₹250.78 million in Fiscal 2026.",
-    "As of October 31, 2026, it had 229 permanent employees and 209 contract labourers engaged in project execution and site operations."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Established Track Record in EPC and Infrastructure Projects.",
-     "Strong In-House Execution Capabilities.",
-     "End-to-End Project Delivery Model.",
-     "Diversified Project Portfolio.",
-     "Diversified Order Book and Ongoing Projects.",
-     "Specialised MEP and Wastewater Management Capabilities.",
-     "Established Relationships with Government and Institutional Clients.",
-     "Consistent Financial Performance."
-    ]
-   },
-   "strengths": [
-    "Established Track Record in EPC and Infrastructure Projects.",
-    "Strong In-House Execution Capabilities.",
-    "End-to-End Project Delivery Model.",
-    "Diversified Project Portfolio.",
-    "Diversified Order Book and Ongoing Projects.",
-    "Specialised MEP and Wastewater Management Capabilities.",
-    "Established Relationships with Government and Institutional Clients.",
-    "Consistent Financial Performance."
-   ],
-   "status": "open",
-   "day_label": "",
-   "subscription": {
-    "as_of": "Dec 24, 2026 11:24",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 1.0
-     },
-     {
-      "category": "Non Institutional",
-      "times": 1.33
-     },
-     {
-      "category": "Retail Individual",
-      "times": 2.23
-     }
-    ],
-    "total": 1.69
-   },
-   "insights": {
-    "metrics": [
-     "FY26 income ₹256.9 Cr",
-     "PAT ₹25.1 Cr",
-     "PAT margin 8.8%",
-     "Income +39% YoY",
-     "PAT +66% YoY",
-     "Post-issue P/E 19.1x"
-    ],
-    "flags": [
-     {
-      "tone": "good",
-      "text": "Strong growth: income +39%, profit +66%"
-     },
-     {
-      "tone": "good",
-      "text": "Profit up 3 years in a row"
-     }
-    ],
-    "partial": "Period to 30 Sep 2026: income ₹159.1 Cr, PAT ₹14.0 Cr (part-year, not compared)"
-   },
-   "business_news": [],
-   "news": [
-    {
-     "title": "Krishna Buildspace IPO subscribed 2x so far on Day 3; retail investors lead demand",
-     "source": "Moneycontrol.com",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM3M5TG1hMV9uSjB0Y0JfeXozVGlFX0VtVDh4dkdwZndnQTdFN1JpeldKWm84WnBSSDUyXzBDQi0wU21IUk0zR0U3VHJtYk82TkpTSEpTd24xYkpOSkpaQ0s4dzN1ZDJILXhxTWo4NXhidXUwb3dkRGhrWUdzMGtQd1dWLV9uZFN2SGpROUdWRjhfVktKRnJxYXN1WVZ4NHpicjRFOXd2a3hvME9ibk94dU1GaFFDZGZzVzZ5SHA1UFRfOGMwaFVPYmo2UWtOcm9vTmV0WmU5NVR6QdIB3wFBVV95cUxPdVEwMnA4d2Z6VGdOSUNGWDMtVXEzWnRudE00WmgycjVya0hBNFZUOGFzRUdSbXl4aUJmRnl4Z1NjVDBpejZkUUpuYzBJQ2lXTzRmQ1YyZFk4MUViUjg4NUdlMnI3Q3dhbXZjTGJhTmhFYnJueHBzdHR0V1ZfTG9aNlk0QUJYU2EzQnFpY3B2MU9DMXJBOTB4Q2E1LXVoaVpwa0dXa0wwMExPaXpVeVNzZ0lsVlo3RzctS2lDdWpoNFJBUzdJZTM2NzNrVHNiTWN6d0hyZFJwckx0U0NDSG93?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Krishna Buildspace IPO Day 3: Subscribed 1.72x; Retail leads at 2.28x",
-     "source": "scanx.trade",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLWNpX0x0ejMwbnludmdrRUtDdHBpTVVkOEV6djctWHJxdm92eGFUUUtzVDZfWE9jVUlib2V2eGRxTjB1X3RXNmFQUXhRenRUaVVPd3lsWmp2RWROakdQN1ZiUjlyeUo2eUZVTmdSSXZuN0U3eGlxMVBxRk4zNHZTZEgzS256dGF1RW90eHJQZlZ3a2NmRU85M0k0S0hkTzF0bzc4R2VJTXNkUmhzUzZFQWw4M0laUDQ5RzJZVVJpOFl1N1dkVUpFcjZaV2RZemxlNEt0eA?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Krishna Buildspace IPO Day 3: 1.23x Subscribed on Final Day, GMP Holds at Rs 10",
-     "source": "Flickonclick",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pMURQbDVWcElubUxqN2FtWXdoSXR3NXhubk9RancxOTNjZ0hoY2xnV3U1MjJOb1JaZFVyLUJkM2hYbm5DUFViczlfdUVZZHdoWVRPT3hzSEhGODN4MFJIZ1NZbmV0NnBCaXNhZjlwNnY4Vl9aYzREcEE0aWM?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "krishna buildspace"
-  },
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
-   "name": "Sagar Defence Engineering",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "Mainboard",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Retail (Min)",
-    "lots": 1,
-    "shares": 153,
-    "amount": 14994.0
-   },
-   "financials": {
-    "periods": [
-     "30 Sep 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      1000.89,
-      619.56,
-      351.6,
-      76.23
-     ],
-     "Total Income": [
-      231.26,
-      264.95,
-      119.01,
-      40.09
-     ],
-     "Profit After Tax": [
-      101.61,
-      87.9,
-      30.86,
-      -6.26
-     ],
-     "EBITDA": [
-      133.99,
-      120.93,
-      49.55,
-      5.29
-     ],
-     "NET Worth": [
-      651.8,
-      451.44,
-      267.98,
-      -1.44
-     ],
-     "Reserves and Surplus": [
-      241.03,
-      451.32,
-      267.86,
-      -1.54
-     ],
-     "Total Borrowing": [
-      170.46,
-      54.62,
-      28.43,
-      72.21
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "Funding of capital expenditure to be incurred for setting up of the Manufacturing and Technology Campus at Juvvaladinne Fishing Harbor, in Bogole Mandal, SPSR, Nellore District, in Andhra Pradesh",
-     "amount_cr": 724.78
-    },
-    {
-     "object": "Funding purchase of new machinery for the facilities in Chakan, Pune, Maharashtra",
-     "amount_cr": 82.72
-    },
-    {
-     "object": "Investment in research and development",
-     "amount_cr": 170.0
-    },
-    {
-     "object": "Inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes",
-     "amount_cr": null
-    }
-   ],
-   "kpis": {
-    "ROE": "18.42%",
-    "ROCE": "18.28%",
-    "Debt/Equity": "0.30",
-    "RoNW": "15.59%",
-    "PAT Margin": "45.72%",
-    "EBITDA Margin": "60.29%",
-    "NAV": "3.17"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "0.42",
-     "post": "0.92"
-    },
-    "P/E (x)": {
-     "pre": "233.33",
-     "post": "106.52"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹20,430.37 Cr.",
-     "post": "₹21,630.37 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 9,
-    "May Apply": 0,
-    "Neutral": 3,
-    "Avoid": 0
-   },
-   "legal_name": "Sagar Defence Engineering Ltd.",
-   "about": [
-    "Incorporated on May 16, 2015, Sagar Defence Engineering Limited is an Indian deep-technology company engaged in the design, development, manufacturing, integration and lifecycle support of unmanned and autonomous systems across maritime surface, underwater, aerial and land domains. Its platforms are powered by proprietary AI-enabled autonomy software and cater to defence, scientific, commercial and industrial applications. The Company offers a portfolio of unmanned platforms, including Unmanned Surface Vehicles (USVs), Autonomous Underwater Vehicles (AUVs), Unmanned Underwater Vehicles (UUVs), tactical and heavy-lift Unmanned Aerial Vehicles (UAVs), and unmanned ground and ordnance-handling robotic systems. These platforms support applications such as maritime surveillance, intelligence and reconnaissance, mine countermeasures, anti-submarine operations, logistics, payload delivery and coordinated swarm operations. Its proprietary GENISYS autonomy and command-and-control software enables navigation, mission execution and integration of platforms across multiple domains.",
-    "The Company follows an R&D-led, vertically integrated business model, with in-house capabilities spanning software development, embedded electronics, mechanical engineering, manufacturing, systems integration, testing and field support. It operates two manufacturing and integration facilities at Chakan, Pune, Maharashtra, with an aggregate built-up area of approximately 217,968 sq. ft., and is developing a third facility at the same location. It is also developing an Autonomous Maritime Shipyard and Systems Development Centre at Nellore, Andhra Pradesh, intended to support research and development, production, ocean testing and maintenance, repair and overhaul activities.",
-    "The Company serves sovereign and commercial customers, including defence and government agencies, and has participated in development programmes and qualification trials for autonomous systems. It was selected under the Indian Navy’s iDEX DISC 7 / SPRINT programme for the Autonomous Boat Swarms challenge and subsequently received a contract for its development. The Company has also collaborated with international technology companies, including Liquid Robotics, a Boeing company, for the co-development and co-production of autonomous surface vessels in India. Its systems have demonstrated operational capabilities through initiatives such as the approximately 1,500-kilometre autonomous passage undertaken during Sagarmala Parikrama 2024.",
-    "Its growth has been supported by institutional investors, including Maharashtra Defence and Aerospace Venture Fund, ONGC Start-up Fund, SVADHA India Emerging Opportunities Scheme 1 and Skegen Asset Management LLP.",
-    "As of September 30, 2026, the Company had 442 permanent employees, including 382 employees across operations, research and development and manufacturing, and personnel across human resources, marketing, accounts and management."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Pioneer in India’s Autonomous Marine Systems Segment.",
-     "Strategic Collaborations with International Technology Companies.",
-     "Successful Qualification, Deployment and Validation of Mission-Critical Platforms.",
-     "Proprietary GENISYS Multi-Domain Autonomy and Command-and-Control Technology.",
-     "Indigenous Technology Development and Strong Alignment with Defence Indigenisation Priorities.",
-     "End-to-End In-House Capabilities Across Design, Engineering, Manufacturing and Lifecycle Support.",
-     "Multi-Domain Unmanned Systems Portfolio Across Maritime, Underwater, Aerial and Land Applications."
-    ]
-   },
-   "strengths": [
-    "Pioneer in India’s Autonomous Marine Systems Segment.",
-    "Strategic Collaborations with International Technology Companies.",
-    "Successful Qualification, Deployment and Validation of Mission-Critical Platforms.",
-    "Proprietary GENISYS Multi-Domain Autonomy and Command-and-Control Technology.",
-    "Indigenous Technology Development and Strong Alignment with Defence Indigenisation Priorities.",
-    "End-to-End In-House Capabilities Across Design, Engineering, Manufacturing and Lifecycle Support.",
-    "Multi-Domain Unmanned Systems Portfolio Across Maritime, Underwater, Aerial and Land Applications."
-   ],
-   "status": "open",
-   "day_label": "",
-   "subscription": {
-    "as_of": "Dec 23, 2026 17:07",
-    "rows": [
-     {
-      "category": "Non Institutional",
-      "times": 0.31
-     },
-     {
-      "category": "Retail Individual",
-      "times": 1.01
-     },
-     {
-      "category": "Employee Reservations",
-      "times": 2.52
-     }
-    ],
-    "total": 0.27
-   },
-   "insights": {
-    "metrics": [
-     "FY26 income ₹264.9 Cr",
-     "PAT ₹87.9 Cr",
-     "PAT margin 45.7%",
-     "Income +123% YoY",
-     "PAT +185% YoY",
-     "Post-issue P/E 106.5x"
-    ],
-    "flags": [
-     {
-      "tone": "good",
-      "text": "Strong growth: income +123%, profit +185%"
-     }
-    ],
-    "partial": "Period to 30 Sep 2026: income ₹231.3 Cr, PAT ₹101.6 Cr (part-year, not compared)"
-   },
-   "business_news": [
-    {
-     "title": "Sagar Defence Share Offering Fills On Final Day",
-     "source": "Finimize",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFZBakVvUF8zeHJEQ2hUajRGbnhvbkZ4WE1paHFlTWJxQ2cwUzhfMTM0ZEZUd21GTXBKSkhaakM2OFRIZkpDVGRFRzVmbzM4VFhjX1VEU0szeFZ3TVl2bUdKZ0lpVWdRRTkzaDVHNl9Ucnk3Y0FOWVV3UWVDWlFVWVp3?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Sebi lens on fund managers' personal investments in Sagar Defence Engineering",
-     "source": "Telegraph India",
-     "date": "23 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONTlJZy14NFNFQW1qRFh2NXhnSmNmdS02YzNROG9uTWQ4VDJBOVZ0Y3pxZF9tMG1kLXJsdDRhTmRqWklpZ0ZMWFB1bTl4cFFibDV3NGVYSjdLV0FVbWJLM1pxY2hsSVIxd29xZnZMejNHUEtXZGJmd1ZDeFlSRzRuY3VFai1pa1k0OGpuMUNRX2xzUno4WTBSUEtjTUs0MlNMdXJtVEdJNFpLaHQ2MjNkSHoyVnVSejJoMURtOFdpcEdxU2NHUS1VcVd3LTRpbE8yTUV1cG9ncEo0NTd0R3VR0gHkAUFVX3lxTFB0c0lOUmZ0YjJUa3B6WHRUSzBTOUtsd2VuV0NvRGhhUGI0b252TzBJWUhoQXE2djhTNzdEYkdKQWRBbGxUNlJwclJ2SFdhZjBfeFptUVpPXzJ2ZFd3bWpieDhUS3FuclNSdEFNc3FkQXpWY053ai1feEdkbEg3dmx0M1hhbDBoWFcxeTlHaVVjZk1UZkJVT1ZINmp4QkF1S0t1YUxMQThmOVVVRWNMbHdGc3Blak13b2xXcjNYZDZPNi1NaVdYOVkzVVN6a3ZDMHVqZm0zMGRhRkVfT3YwNFNkdFlicA?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "187 venture funds turned down Sagar Defence, says founder; fund professionals came in through friends and family",
-     "source": "TradingView",
-     "date": "22 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPc3RUenF0cUlqTEdSaEs5M0NvVnBXTVNsVlU4WUVPSk5kS3VQTGpPVEVrLVF0T2VDQldFWU41SXE4ZnNsR1N3QXVFeFoxc2VPQmJhNU1OUlBQcWpDS0ctT1phTUQ4aHdYR0pjSFF1cmVHOUNoSDdKTnFWUEt5MlNNTUxNUFFNWlNmWE5peG94eHJrU3dLQ1hyblhZLVNxTElMN0h1dHNMRnlxQW93dURnME0wR256TWYzcVJId3otd0ZPZV9oSUNaUHRuNHpqejU5NzFXbW5qQkdraGtMTWdmeGJhRFU2VVZrdjRVSWtfMFp0N3ExYkRobkFYbkhPX1hCc004?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Indian Navy Set to Procure ₹290 Crore Unmanned Survey Vessels; Maharashtra-Based Sagar Defence Among Reported",
-     "source": "Times Now",
-     "date": "20 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdG4tVkN4aGlNcXNhY2tMRWRGblRfS1M4UUJVSUJQWWtGWFBoTUtfdjRwUGFsR3N3VFhtWlIwT0Itd1hKS24xOWhtZTJfZzJybl9zMm43V3lSQnJxSERZU2U0V0UtRldIbnc0UWRYcmlMbjFHcmJkY2ZQQnR3N0RsMTRSZXRDZTQ0SGoyRHRZcElUU0FJVkwtWlkwOW5ramp5Y3FGS08xSkNqLWVGZ3BMSWZ0cS1fN3NvV29VaGhWNC1DRDAzNHY3RlkxZ3RUZmxyYWFQUVdjMUY4SkczRVcyYkJKRVYyaTFvZ2drbTJtSFBGQkFWdmM5eTZRVjNHck9SanM4TtIBigJBVV95cUxOb3B5LV84T2FTSVdJTlZDWkFzMFljTkhyTE9kamJZUHB1dG1wYmVOdF9aSlotT1o2bHNmZUdRTzlCQV9rOVVvM1ZWX0JidXg5WU9wM0dDTlVUVno3Si1GOGxSanMyelJxWmZ1eVRGb1AyNTE0dm15WW9leVlPOTl6QjJXTVdoa3hzdlkwYjJ6bEdOdkExaUo2RjFvMm5xbmo5Z2o0dUFWcEpxbFdlR3pWTkh2N3FrOWJIaGVkZ3VVVUozUms5Z0hlWjdVVGtmRkVWdF9UclJyNW9rRFplUkt2MHl6a3NDcmFzRDlQVGg1ZTF6aENaUVB0MzNDbjl6SkxxYkdQTVZBOXVpQQ?oc=5",
-     "tone": ""
-    }
-   ],
-   "news": [
-    {
-     "title": "Sagar Defence Engineering IPO subscribed 1.31 times so far on Day 3; check allotment date and steps",
-     "source": "Upstox",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaEdpWnJoeVRJbHoyaENrX0xGV283UUFScnN6dkR3eU40SklNWWh4LUoxMFloY0s0d2xoc000bUtxOWNQWlRLWGJQbTV3cXcySzhzMFBKcXd6RWhXcURxRFVHQlNDS0hhM2owbUxSelFiRjZVMnRtUEt6a0FuckNoMU1BMktERWVzNU9vM2hGeHpST0ptVHBFcEl2TnRRa3lNc2YtT2RqUWppcFZqTWZudkdORWlFc01WSWxDLUdKTFFnM1d3U19PdnAyaDRqMF9URFQ2YjBqTUgxWGMwWk43R0d4V01oeTVkdWc?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Sagar Defence IPO sails through on final day amid Sebi scrutiny of fund managers",
-     "source": "Fortune India",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWtGVTNrUTByNGVVYjlBOEJ3aDhSd0JSdmZ5T0V1RXVMdUNoVzQ4WFhiTUJVU3hydWxJWTRjdE9jQ2pJTHN5MURweHJOTTdST0hpMEhMZXdrVDJjVks4azBJdmJHc1ZGNEJKcUdzXzBnSkVISXhMTEJmX3EzSkptT2wzQ1l2Zkc1ck1YZU41T1FKRFUzejhFdG0zSHN6RjFyc2dBOVU2ZGhWMVBDZ3JjN2U3d0hNVHZKV1RIUkJSU1VEZVVzMk9N0gHUAUFVX3lxTFBSdWJGcm9yeWthMnR3Zjg3S1o5cHZ3ODVWSWkzRnhTaWlwTE9oWHBKS2NiVFNlNjdfVFNEZTd6Y1dDaEVfdEtHZ0xzS3A5Z2RTT2RJRnhGcWE5c3R1R2J1ak5sOWFuMHBCSnBRZVZZZUN4bVdCT094VFk0RHZ5SVBmenhuYXRCVGR3dXdCcXlBMXpPV2lPRVRZX1ZCdTZRWnVDX2FyWkliOHVkX0dtNnBDc1NGd0NCS2RUXzFMR0lFWWlEMHd0ZG8zUHFTUGVxeEdnU2Zo?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Sagar Defence Engineering Ltd IPO: Check Issue Date, Price Band, Lot Size, Subscription",
-     "source": "Upstox",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRmtqM2lQam9lV0ppYWZXMVRfN3lrZVo2RUVYS2pSd0trSWRKN09uM2QzcHVPSElqc0x6TUpBYk55MlRYMkh3eXljWE1UcHNrZFZTUWpNSUdNRnRLYzlDamVOVE5sOUdFcUt4Sjdn?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "sagar defence engineering"
-  },
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
-   "name": "Maharaja Polyfab",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "SME",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Individual investors (IND) (Min)",
-    "lots": 2,
-    "shares": 3200,
-    "amount": 268800.0
-   },
-   "financials": {
-    "periods": [
-     "30 Sep 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      77.15,
-      62.37,
-      42.66,
-      22.78
-     ],
-     "Total Income": [
-      33.02,
-      56.36,
-      23.56,
-      18.6
-     ],
-     "Profit After Tax": [
-      6.64,
-      10.66,
-      2.87,
-      0.82
-     ],
-     "EBITDA": [
-      11.85,
-      20.09,
-      9.07,
-      4.71
-     ],
-     "NET Worth": [
-      27.7,
-      21.06,
-      8.9,
-      3.53
-     ],
-     "Reserves and Surplus": [
-      13.4,
-      13.91,
-      2.4,
-      -0.47
-     ],
-     "Total Borrowing": [
-      37.28,
-      33.22,
-      27.29,
-      15.27
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "Funding of capital expenditure requirements of the company towards purchase of Plant and Machinery",
-     "amount_cr": 22.04
-    },
-    {
-     "object": "Full or part repayment and/or prepayment of certain outstanding secured borrowings availed by the Company",
-     "amount_cr": 6.5
-    },
-    {
-     "object": "General Corporate Purpose",
-     "amount_cr": 4.86
-    },
-    {
-     "object": "Issue Expenses",
-     "amount_cr": 5.77
-    }
-   ],
-   "kpis": {
-    "ROE": "27.25%",
-    "ROCE": "16.21%",
-    "Debt/Equity": "1.35",
-    "RoNW": "23.98%",
-    "PAT Margin": "20.14%",
-    "EBITDA Margin": "35.92%",
-    "NAV": "19.37",
-    "P/B (x)": "4.34"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "7.45",
-     "post": "7.06"
-    },
-    "P/E (x)": {
-     "pre": "11.28",
-     "post": "11.9"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹120.12 Cr.",
-     "post": "₹158.18 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 0,
-    "May Apply": 0,
-    "Neutral": 1,
-    "Avoid": 0
-   },
-   "legal_name": "Maharaja Polyfab Ltd.",
-   "about": [
-    "Incorporated on January 20, 2021, Maharaja Polyfab Limited is engaged in the manufacture of polypropylene (“PP”) woven packaging products used for packaging, storage and transportation across various industries. The Company’s product portfolio includes PP woven bags, PP printed woven bags, PP colour woven bags, PP laminated bags, BOPP laminated bags and PP woven rolls. These products are available in different sizes, colours and fabric weights ranging from 40 GSM to 90 GSM, with load-bearing capacities ranging from 5 kg to 100 kg. Its products serve customers across animal feed and nutrition, FMCG, agriculture, food grains, seeds, mining, minerals, chemicals and other industrial sectors. The Company also supplies PP woven rolls as a base material for customers undertaking further packaging and processing activities.",
-    "The Company operates two manufacturing units within an integrated manufacturing facility at Bargarh, Odisha, with an aggregate installed production capacity of 6,800 metric tonnes per annum. Manufacturing Unit 1 commenced commercial operations in Fiscal 2023, followed by Manufacturing Unit 2 in 2024. Its manufacturing processes include tape extrusion, weaving, lamination, printing, bag conversion and stitching, enabling the conversion of polypropylene granules into finished packaging products. The Company follows a customer-specific, order-based production model, with products manufactured according to requirements relating to dimensions, load-bearing capacity, printing, lamination and other technical specifications.",
-    "Initially focused on the Odisha market, the Company expanded its geographical presence following the commissioning of its second manufacturing unit. It currently caters to customers across Odisha, Chhattisgarh, Andhra Pradesh, Maharashtra, West Bengal, Bihar and Karnataka. Its manufacturing operations are supported by quality control procedures across procurement, production and dispatch, and its facility is certified under ISO 9001:2015 for quality management systems.",
-    "As of September 30, 2026, the Company had a workforce of 171 employees, including skilled, semi-skilled and unskilled manufacturing personnel, along with employees across management, administration, marketing, accounts, procurement and support functions."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Diversified Portfolio of PP Woven Packaging Products.",
-     "Integrated Manufacturing Infrastructure.",
-     "End-to-End Manufacturing Capabilities.",
-     "Customised Packaging Solutions.",
-     "Presence Across Multiple End-Use Industries.",
-     "Expanding Geographical Presence.",
-     "Quality Management and Assurance.",
-     "Established Customer Relationships.",
-     "Experienced and Skilled Workforce."
-    ]
-   },
-   "strengths": [
-    "Diversified Portfolio of PP Woven Packaging Products.",
-    "Integrated Manufacturing Infrastructure.",
-    "End-to-End Manufacturing Capabilities.",
-    "Customised Packaging Solutions.",
-    "Presence Across Multiple End-Use Industries.",
-    "Expanding Geographical Presence.",
-    "Quality Management and Assurance.",
-    "Established Customer Relationships.",
-    "Experienced and Skilled Workforce."
-   ],
-   "status": "open",
-   "day_label": "",
-   "subscription": {
-    "as_of": "Dec 24, 2026 13:04",
-    "rows": [
-     {
-      "category": "Non Institutional",
-      "times": 0.71
-     },
-     {
-      "category": "Retail Individual",
-      "times": 1.54
-     }
-    ],
-    "total": 1.13
-   },
-   "insights": {
-    "metrics": [
-     "FY26 income ₹56.4 Cr",
-     "PAT ₹10.7 Cr",
-     "PAT margin 20.1%",
-     "Income +139% YoY",
-     "PAT +271% YoY",
-     "Post-issue P/E 11.9x"
-    ],
-    "flags": [
-     {
-      "tone": "good",
-      "text": "Strong growth: income +139%, profit +271%"
-     },
-     {
-      "tone": "good",
-      "text": "Profit up 3 years in a row"
-     },
-     {
-      "tone": "good",
-      "text": "High ROE 27%"
-     }
-    ],
-    "partial": "Period to 30 Sep 2026: income ₹33.0 Cr, PAT ₹6.6 Cr (part-year, not compared)"
-   },
-   "business_news": [
-    {
-     "title": "MGT-7 Filing Error: ROC Imposes Penalty on Maharaja Polyfab Ltd. U/S 450",
-     "source": "SAG Infotech Official Tax Blog",
-     "date": "16 Jul 2026",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMU9pSDlGSkx3c0FWQU5DckxtbVB5WEVybnVtanU1djVsLW8tSHB5UUVUdU0ydWFjS1hsUG01cVkzNW1VSW5lM0JVbXgyM3duUnh2VWZqUHFpeTFsQTRoNmVsLTJpOTZWSWZ2NnEwZkItY0w1VGhpLXhab1ZwNDBVT2pXUFItRkI2UEpKS0lnR0ZKUldXV0x1M01Pdw?oc=5",
-     "tone": "bad"
-    }
-   ],
-   "news": [
-    {
-     "title": "Maharaja Polyfab IPO Day 3: Fully Booked, GMP Stays At Nil",
-     "source": "Flickonclick",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TM2VrUFB1OGhqZm9SaFhQNmRqOUN1NUdtY1dUN3IyS0dMYnlTSXpJMXJaenY1cmdMbzZseFNsVW9pOVk4YnI2SHNKcjJZVk5Na19adjJfajNBSnlLZ2lycWhLdlgtMHdzUHZYOVg5WXlJdVk?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Maharaja Polyfab IPO Day 3: Subscribed 1.18x; Retail leads with 1.44x",
-     "source": "scanx.trade",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOFlXektWenRJeFRNajdza05HTzU2QUVxRHU3NVZmaFQyYl9DMm0zc1pIQlhQS3BPNmVPa29XRlpfUkZ0OThTUUZUbW0zSDVGMUY5VVdweU1DUDQxbVREdVhDWlFOdi00ZDZPdEpSc0lHRTZMbDQyQ09xWl94UVlaQ2t0dXk2d1ZpS2FvQnFLTEdINGlYVE50RWwxbkxHWHE4U2g4dVUzS0dPWGlPWXRyYVhyQWxaeE9XbXZHSU4tb1hGMHpXbmU0ZXk5MzJQc2QwU3c?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Maharaja Polyfab IPO Subscription Status Day 2: Issue Subscribed 0.99 Times",
-     "source": "HDFC Sky",
-     "date": "23 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zQW40b3VwS2xITy1uNVVpOHBVSFJSLU1LYUNBQjlVSGlBdzVUalByZ3o0MmFqNE95TGZZZ3NGcTVYbmU5Zk1rNjdNS3gzUUkxWDQ1WlJDSzBCY0k2dS0xUEN5Y3IyQk9KRTk4ODlHSEdKSXpNZXZOeG02UQ?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "maharaja polyfab"
-  }
- ],
+ "generated_at": "2026-12-25T14:51:50+05:30",
+ "generated_display": "25 Dec 2026, 02:51 PM IST",
+ "open": [],
  "upcoming": [
   {
    "chittorgarh_url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
@@ -1071,40 +168,40 @@
      "tone": ""
     },
     {
+     "title": "Transline Technologies Showcases Security Solutions at GITEX GLOBAL 2026, One of the World's Largest Tech and AI Shows",
+     "source": "Republic World",
+     "date": "11 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaXZ1dUNCMks1eFBmbHowRWtESHRqMGdFcVkxeVVrVTMyLVJjRkttTkNqdl95eHZzQ1A2dVlCb2x5R0FjNnhlR3FSd0lXa1NPYUdoajdCVmVGbkx1MWZiQkxBLUY3VXJ3U1ZVWVczNmRSZkktVGdrYXRxQWJhWERSVUpQUnZWWlFLSHYweHlZNkRSMHUxUnFOWlVZT1B1Mmo4WlVKSmtGNGcxeU5ZcXhTYXFzUG5yaXRZM2xnMmltLWdmRHMycGYxYTNYT0lBbmpHMTJjd20xcjRpMlh5MzV4V2dZQThha00ybWR1VlhDWUlPamU5cGZ4aVZxVVJ4REx3ZF9vUkNIMGTSAY4CQVVfeXFMT3N5aGhfTmV3cHNsZVBLVmRXUVFZZ2EtZE82bnVUcTVadGQtdlRwZFZaVVlvSmY1Rk1ibnhlTDMyUzRYeGk4YW5XQmRpTmxQSVk1VURtaGFaanNDdU83MGVwaFhmaVBONFBFbHdBT0ZTNV92MG9UY3F5UVlmb2JWR2Fzc1dmUjlwbndxcHRBYk14YzlUbzZMX2dlU3ZYQy1kV19hQ0lxa1JuX0pwNDZHWW9oTlQyZVFDWnR4aW92X1RNaVJQVGw5UzU0SjRvY2lQQjU1eUJGd0F4YkR4c3JLVDV2TWtTMU51dGRyVVF4V19TekFrbHhtMWZubnNXRTNwdE5GeXlGNHVyWnh6X1dB?oc=5",
+     "tone": ""
+    },
+    {
      "title": "Transline Technologies Presents Its Technology Portfolio At Dubais Global Tech And AI Mega Event, GITEX 2026",
      "source": "Free Press Journal",
      "date": "09 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZmNpQm0xZUg4Zk4za1RCaGp3ZGNDTDN3VENQeFladndZdE1IYUVVUU05My1rNGJBd3BueTNvZmpxSU5CZ0FDbUJMTlMtVmF6TTRmRFNnRV9OSElqckFfTVQwSVBjczRyZEhXMDFabThnVS1VYmtZMGdacmE3TXB0UzBhcU4wb3B2V1NYZVgtQVd0elV2WkM5czhGRUZlNnhUUWNyVnh2Rzhmd2FweVl2d0p1ejFrNDRRU1JBd19GMzVuSXN2dVVjZWpKSGw5NmQ0dndDODlVLWFRSEtjOHFYbnpkNVY3MFHSAewBQVVfeXFMTWhsalZJTUxVakpibEtGZ2VBem5RTl9QX3hlQ3d2LTF2UlBVaEFUMzV0S0UzNEx5X0xVSGw3N1hNV0xWY05WZXp2bVduZEh1b3VfTFZRdno1MzVjM2oxWjJDWUJmQlZsYVBuLWN2Qk53bUZ4YVBhbko2V1piZUNVV1pVN1l5QnRUUXhPODQ4aVJUOG5pZjg5WUJhNkR5aWd4UEJ3aC00UmxnU3JLckFhbkR4UmY2Y1Qyc2RMTEVCLUtKRlNBOGhoSVdVV2ZNbVZ2S3FvZHk1LXQ2d1NHUWJYWVBMMzBoU1ZwQ1RCOGw?oc=5",
      "tone": ""
-    },
-    {
-     "title": "Transline Technologies Showcases Integrated Security Solutions at IFSEC India 2026",
-     "source": "Republic World",
-     "date": "05 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeE5JOXBYQklPM0FJZWkxUWxnQmN3UUdMVXQwZHBtZGszUlh5NFpmc19VZ2w1eGRXM3BaYmtZSjZMUnl6UFp2dHFRM21MdDladUZVVks3bkRhVGNnX0RlYW9zZW9oMDhRX0YzT25ib0FhYnd0bHZWYlJ1cFBBeDlDQm1SMVQtbUpVbDViQWhjMHllWjFveWRhMEEtWUp0djdSRk5LNGlIRjdMTFhwNk9FRy0wY0Zzc3BVbjBWWDRubms4Z1FXbHFKVnVMQlVpcHNkZ2VXZVQzMDUyQdIB3wFBVV95cUxNclhjTFVvRFhtdTc0UGVTQmRUVmNmN1B2WWdaNDBVUjZxLXBIVHlONU9XN2xTeTd5a1RaN09mUER3UVdscUpCQVBOWXpXVkpLdXJHQWRORlNwT0dLeVh6N2xtSHVEQUVqRmUzRkhYRXlua1d0VE4wc3VSZFF1b2FsOXFNMmhDYlJwWm5qMzAwbHRDMk0xZHNpTkxqNjF0OWtLUzRvenVGZXZxaVZSV1lrQk5UQlhFQlBqNTdHa0JIczkxajYtTjVwQ0MzWldONERzYU83dEtNT2hocmdEZ3Nz?oc=5",
-     "tone": ""
     }
    ],
    "news": [
     {
-     "title": "Transline Tech IPO: Rs 429 crore issue to open on Monday - Check price band, issue size, other key details",
-     "source": "Moneycontrol.com",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVDhHT052cTVnU19JcG4wdzd0VGQtRVVBLWl4LUlPNzNLWjJ0NlIxRGlja3BfWWdZWHRMUEdYUDVVU1VuRzdoRFRTU3lmcHFXWS1nOWZpS3BaMU8tQWxKZW45b0tKRDZDaG1IRW9KRjFSSWg0VVhmd1k0NjFYWVJCVzN2TTVMRkJJSmdiR3VQS3MweVBEc3dYaXZDcVJVS0R6d0RteVNfSXo3blpnOW1fUFdDT0c3ZG9QUXRvbVJZN1QzSlpvUUJJZ0xnMkxDQWtENUhxc1hhbUQ1N3RVbTFnZENlMmlnbTBndlNTai1IUnNpOXU20gH6AUFVX3lxTE1MVTBLWVNfdVRCYjZhWVBwWE81YlF0ZHQyYVJIUmtwUVcydUxFbkg1Q1dOcEFlQjBmekRoa1BIYVVHcEl2TUg1WW5NUXRpdkVVOV85SEVOcnVET0tzRm4zSjlVeWZyV2tHN0JDSy00aEg1ejlMb2VmMENaSjJITjl3WXVCUTdkSVc4SG9ZSXduU3ZxbnUzV1hFS1ZTVFJIcXdNc3Vra2NNT0QzZG5nZ2RIV1U5SFh1S29HTThUalVJOE83OWN4TFAwX29xRTZ2QnliM0JVVnFZSW9wUllEWXR4NWE0elk0amVYM211U2I4M2VsZEMyakxEbHc?oc=5",
+     "title": "Transline IPO Anchor Book: Samsung, Rs 128.7 Cr",
+     "source": "Bharat Fast",
+     "date": "25 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOENUUDVXUlR1dDI4MEh3Q2hsZ1dhRFgzQ2RTQVJJR0djWV9QcjJSOXIyVFhMb0J1TGxLcHRuU3plZlhrWDhtWTM2aml0Z1F0X2RtNnhGVzdoaExQS1J3cmlzYUQzSHM2ME5ta3dRMlotYUVqbjdoWDdSb1o3alU0UlVhRkFXZHppRlBGbkxRX1d6c2pK?oc=5",
      "tone": ""
     },
     {
-     "title": "Transline Technologies IPO: Is It the Next Aditya Infotech in the Making?",
-     "source": "DNA India",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdjJ4dVFrZXlKMWx0WThjQWpwYkNuSExwSklEcXZ5eXhrRFd5OWZFWmxUbEVxMElmODJETFo4NzdIcVd2ZjgwQ2plZVBaR2VRdDZBSk5xS1docjNRc19acXU0MGlVUG1pQUtxNDhqQ3BITHRYQ3R6RWVub0JPeFFYRUpaYWtNWGV5SU0teDNrV2plY2lpNzhIYnloOTd2SG12MHRuTGdKaXBIaTFnQjlWLUdycjMwVlZtOEQtTtIBwgFBVV95cUxPWXpfYUFWZElCM0t4NE1CanBoZnJJVUY3aVlqa0NSOHRwZk5CVzNfM1UzOVNfVDh6STdsSV9Ib0NrdVVHR3FIaUpRTndWekJkaVVGVHBlVk00RUs4WDV3RW10ME43LVVTa05ENXJVY0N3cm1yRjRxVE40VUN1S1dvOGVrTVpQWHExWWpqUDdCWk9mbW5PbVdSUFY3T2ctMDlOb21YSldGOXlBdVNIbDZyUzc1RXJIWDNTNmtYTFlKRC1rdw?oc=5",
+     "title": "Transline Technologies IPO Sees Samsung Entities Among 12 Anchor Investors as Company Raises ₹128.72 Crore",
+     "source": "Kotak Neo",
+     "date": "25 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVGNTYjBiaVU2X0M4Z2NacTF1elRfUTJSamRWblRMcEVRWFQyZXhuRmU3T24wSEZPLU9CN1hRZHFUUHlpZ3pwOTM1TE9iQ1lIanVvaGswb2dNbS1sdndPY2FlSVpacmZHZFBqUGpxclJBR2ZCMTN0bEoyb3hoXzhkZmtkMUhGekwtSG40U1pjRzZ4ZDJlaXZYeF9lYXpkdmIzdWIwSGZIZ09KbXBVcF9vUXlYRkkxTklZTHY4SFBwV2pIVjNNVzB2a1ZldEJEVVZlamFyUl81LWs?oc=5",
      "tone": ""
     },
     {
-     "title": "Transline Technologies IPO: Is Dalal Street Set To Witness The Next Aditya Infotech Success Story?",
-     "source": "Free Press Journal",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTjBGdDB1MEswYVJISENJOTVWTVlid1BWSVNMVUVSZExkamU2REJnTVczQ1o4TnItaHNqYUhYVTEtUHhqUDBHSWJJLWtsYTBvRlltcnVVazBMTXFjcnhjc2xWeGZKSGgyXzdCQ2piTWpzaC1NYnM5bWJpRUNoWmE3cUlxcGVFUEVHbmFSTW1XbHQ1eXFKb2lmNjIwem81SlppZEM1N3VhR1h6X0w0aHZoMW5fYl8xWXBEZEJrNXJLVUVMdWtyWGRhR25UWlVnalVzWExtZTZNdVnSAd4BQVVfeXFMTnVYZTdDbFp3N1ppQ3lLQW16T0s3cGhvNDRXM01NNm43UjhUOWQ2bUVCOUxsSmR3RWNPaHlwU284MVE2ekFUaHp0Q2lIdmdjSjdLMXppNkxkNHg3WGdrZnU1aEFnSHhwSE1welZGb2dmMzZmM2Y2blVfa0NfX1h5RWd3WmdWOG0wU05Xb3poYjdQVTlOLUhNc2JLYi1FV3gycDJjTlhoaUFrck5HRXJhTV9KWnBfYTNsQmRuQ2tQSjlBQWFVN1FWRWJhWDJDaFlPeS03OTc5YlV6WEJjSGp3?oc=5",
+     "title": "Transline Technologies IPO: 90% Video Compression With Zero Quality Loss? Patent Filed!",
+     "source": "Howl.link",
+     "date": "25 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51VkhMNVBSZUdUOEhuMUpiUzFCWU9aS2tRME5PVUpoVEZRQWZQcUFOUXJqc0RJbFdhUnln?oc=5",
      "tone": ""
     }
    ],
@@ -1290,10 +387,10 @@
      "tone": ""
     },
     {
-     "title": "Upcoming IPO: Shriram Food Industry’s public issue launch date, price band, shares listing and key details",
-     "source": "Livemint",
-     "date": "23 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRU5wSS1tVDBveUNxblgyeWZpeGVkd1ViLXI1WkpXMXBmYlA0akRLMU1xaEloTGV3dzRkOEIyM2gxWnBGTlZQSUtWLVNvMGZidkxxT0pnTnB5YTZENnlnMmdZY2hnSDFiVXo2TGlCekdjS1dxLU1KaDM1djRrWW1GWUFsZEZjcUxId2N1VmxFMkdjaXl3Q3QxVGRyX0dOUl80Vmt4V2VlcEZ3NDdSbVg3bktydTNFQ2F5RE5YZXlxRWw2RFcwZ0pXU09zdXJGbGtyd2dhNlNZRnl2Y3NIMVRtQlVQM19EeTlEMUlORGQ5clbSAfYBQVVfeXFMUGRtZjBFbVVvZDVEQzU5WDNIZWd2cHJIMjNHbllKZm5PV0RaVEFtdTB3NFhOSmlOWl9DdlhhWlhTSTVXalp3Q0x5S1d5N3hrLXFkOUh4Y0pwRUVocUxmT0VNdHZzMDczOGFrVTNfem5ETUNnOGFoMFp4TzNMN1I1QWU5QzY4MlBOc2ItMHdUX1FfMmJ4NThqOWNCanpDYjNrN1NHcTJkS2ZsV3I0eVpaQ2x5Z2Q0RnM1TmZBNDcxM1k1ajV5NVlQWnQ0Vjc5X21GLWtTYUNVU1BqbWlVbU5vTVR3WF9sWUZpQWJTSS1POFNXa3dtOVdR?oc=5",
+     "title": "Rice exporter Shriram Food Industry to launch INR 150.5 crore IPO on 28 December at INR 52-57 per share",
+     "source": "PropNewsTime",
+     "date": "24 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVkg4RTNsRTVxNDMtZU9IZllEZ18xdHZTUTVWVTRweHI1bHlWYXFhSTN5azYwTzlwbkFPMlFoQWRQQVp1SzVZbFNWTTNqSVhjVDVrdFNmdm9aS3Jzei12VEpqZkpPWnpZRzRxZVA5LVB3TXN0VW90UWZOZUVwQXVLTDdDQmJYNmM5Q1BTcDE3UTk4WWpZR1ZUSXE5ZzZmXy1lbUh4S2UtSEdiZmZWM2ptT3l1YWI3cXdkdWJFRDJhTWw2NWxzc1I4M1psejQ1Tm9BbWpqYTdjTi16TzAyMzBxZWNJSzNUbENXSEVn?oc=5",
      "tone": "good"
     }
    ],
@@ -1413,9 +510,9 @@
     }
    },
    "reviews": {
-    "Subscribe": 0,
+    "Subscribe": 1,
     "May Apply": 0,
-    "Neutral": 0,
+    "Neutral": 1,
     "Avoid": 0
    },
    "legal_name": "Oswal Cables Ltd.",
@@ -1484,24 +581,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Oswal Cables IPO gets Anand Rathi's 'Subscribe - Long Term'",
-     "source": "NewsBytes",
+     "title": "Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO",
+     "source": "Moneycontrol.com",
      "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTVXb1NWSzJwVE01a3dUOWtRWXFKSlhtNXJCMkZldVUtM2dJMzQxZjdza0h0Y1NWeDcyWlBwRnhGSVJZNnpEWE5BT1haU25sUnRueGJES2hOc3M4Z3JLTXptb0Q5MERmeXBnb0VSQjVaenEtOFRWaDNNYzdHbjJWbEU1b0h1Q1N0OEktOHBqTGR3ckxyTkhlemY0TkZaWnNiSVI5ZQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZVZDbVkycTVOWHNqTU9EQTMwLWFXRFI1X0RQRTBHNjJTT2ZKV3JuWXlYM0ZlamRuelJFc3ZUSm1kUC1VSHFGcTVxdHJtR0F2QnJTSWdBbW1QY1ZDZ0FkY2V4M2dYVlowOFh3TDJrMGM5WHdiVzNrVS1Pa1E0ZWZkcnFfUXE4NnJZakVxbWxqQUNfOGxTSGs3UVh2bzBBc2tVbExmOG5LejlhcTlHSkI3QjEzYXlJNWZPTHVwdl9FTkl0a21HT010UzRTenRBSFNLaFFxSTFkc1RxblVTSVo4YzJYV0JRQXZIdkRsYnlTV09Ud9IB9wFBVV95cUxPdUJGMVd0M1hPT2ZjYzJEdVJzT1pFRVNQWUVMTm5NcTU3bHd6MTdiLU9oa2VpczJSVGlmdXI1b2xOYzJWN0hWX19jVVpqbnF6bmdOR3VLRjJmekFVdm1USUxQUi1ianJiUzJaVVBUNmFnb0h2QlBmY0g5b0JrZ0xTVE4xUi1oVnRHUXJSUVFzUEt6c29WUS0zRDlLc1ZNSGh6QllXblpVMHJ6TTBqSFF5cHhuQzkxUkdpbnFnRlViOWwxM3liV2hsTXIyd2RtSXRPbmNZcWpxeWEyRm1LcTVwa3lEbXhScFZ0UzlHZ1BJZTV2Q3M4VUE4?oc=5",
      "tone": ""
     },
     {
-     "title": "Subscribe for Oswal Cables Ltd IPO; Anand Rathi",
-     "source": "Moneycontrol.com",
+     "title": "Vikas Khemani-backed Carnelian picks up stake worth Rs 35 crore in IPO-bound Oswal Cables",
+     "source": "The Economic Times",
      "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjZYaXB0dDN0aUZMTkRLbEEwU0VtWlF6Mnk3cWdXUjRETTg4enVFWFBGYVAxblRuLW83dlIyQlVDVWUyQTBQeUNxbmxvblhKSDJUNkl5R25BeERhMDJOQzhYdEV4Znc0UWFvVElYYTZlOWZ4THBGc0FHTll6ZGF3Z2RzV3l3b3dRU3ZhT0ptSkZXVWVGWHVyUDJTaFhYLXNZaWdqLWRNcTJXQTDSAbABQVVfeXFMTWxmNVBNbXFOQ2YyZjF3QmxtMDdGU1BLc204QWpGVFVwdTdSMENBY0FRMVBqbTlDeEc4V3M3Y2tRWl9NeTBlcXhESk5TTG5PM1ZyWlRyVDZ1ZTRDOVR6OHJUSmc2ck02T2tDNjZOQUFGNkF6dlhmZTdHY29acHJvMVUwY2tPTjJzRFRUdVRHM2MyMFB1eGIyTDdmelRDa0dpcTVDRHFXU0pSb0NDWUpsTk0?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUVMwSVFBQ0pLVG01SXVTdXVma0dMUzJIQUZIUElibWpsQ3JlY1dFeS1tZnZGQnk3bmdvWE1lNGZsT0lxWWZ5eV9fQ1o2NUFhX3RkdW5sNjRTWEcxUkd2ZVNxQV92Mm1oNGxfdWhJaFpDaFJuQWREVWJjMmRyeFZNQXpYMm1JQ29zTXhIbXZjUHpFenlRWnV2aTVPVkpSeHVGdmhhR0RqMWVPdzZkc2Y5bW1UanhFMTVvMXRNcUI3eXVsYUFEb3kzSVNhOUR1ZjdvRTMxaGFSb0FfS3VCQ2VMMzhraC1SZDhEaFVyTjBpNWhMZXPSAfgBQVVfeXFMTnJZR2VKdjgyRGFYR1g4S09DMy1pWjdpdm52N3Nqam1UbmRHM0FjY256ZmJNWXZvdUNwMDZlX1BxTl9CekNpUVJEaVJmYlU4b2N6U0tJdy12NHhMU012dFhDQmplMTRYdE90WWY2b0F6Zl84eE5WRWlwaE5MV1RtLVV0Rm53a1h4Y3o4RFhvWGY4bWRQVTk2eWRQTHlJeUJ5dnhXWUtOUnhZeWI5bGVmaEZfNVlfbFN1Y1hPd3FUSjBvUUNMU1Bmb2FvVVhEY291N25lcUxxaW5TcVgwWko5ZUhKUjJJbTlES3JoT1kwZHhQaE81eTZOeW4?oc=5",
      "tone": ""
     },
     {
-     "title": "Vikas Khemani-backed Carnelian invests Rs 35 crore in Oswal Cables ahead of IPO",
-     "source": "Moneycontrol.com",
+     "title": "Oswal Cables raises $14M from anchors ahead of $23B IPO",
+     "source": "Dealroom",
      "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR1BlcHlOYmtHS2libTZPbHlkU2RoZkhscWlTdDY4NlBZczFaZVJiSHVYWHNpa2Z6SEdZSG1JY2lCSGlCVWhEUnRGOGQyTDZVRHo5b0o2YWxIeXRGZVBtc1k5QWFaanNIQnRrS1NrWkw0TGZvdzRYUGhnM2xnYVYxcGZDM25Vc04td1c2dzBaZWtyc1JESHM5MmM3LWZGNWRnN0h0djFGZ1AwTmE3eEZCemhIRU1uM0tHR3ZzaWtNYkRRMXRuVVZzeUE0dE9KVXJRMW0zalpFa9IB3AFBVV95cUxNTEVLbzZnYVJCNjNvNlBRSGUzaEozRXlDNFF4dWtlcTJ4MVNEUVhuTWpETEh4UGoyWUdSd2tGbExINVVkQTc0bjdQaUtNaUNnalZNWmFrMTA4d0FxYVJQcWxvYUxVZXpISElvc2d0eGRaNUZuZldGajktUzkwZVY5QzB5d2s5QWVuN0RObWdkcVYwNDVER1NNNjJsMmlEVnk5Tko1YnRoZ3RQNmptYk5Oc3FrYlBkOVVCWUVHT2hTcDU3d1FzbzNxU0d5djVtT1NoR25wWW05V3RZcTB1?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZDY5NUtXdTQtckdab21fcWlEa3dPTUxoal9lSEpqczJmR0t2TFJaQlVWaVdWeHRjb1VSMGVYYTZCbFJKRnNhRDhsS2FLNFBpc2k2em43bm8wcUxxTEh6VEVsQUtDa0FWd0FVb1BzM21JblU4ZVZpNkJBZ0NDa1liT0RvOTJBNElHeTNVdVh3WHo?oc=5",
      "tone": ""
     }
    ],
@@ -1618,18 +715,9 @@
     "P/E (x)": {
      "pre": "11.43",
      "post": "14.62"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹48.18 Cr.",
-     "post": "₹65.67 Cr."
     }
    },
-   "reviews": {
-    "Subscribe": 0,
-    "May Apply": 0,
-    "Neutral": 0,
-    "Avoid": 0
-   },
+   "reviews": null,
    "legal_name": "Utazzo Services Ltd.",
    "about": [
     "Incorporated on March 10, 2012, Utazzo Services Limited is engaged in providing comprehensive travel and holiday solutions in India and international markets. The Company offers a diversified portfolio of travel services, including customized domestic and international holiday packages, group tours, corporate and MICE travel services, airline and hotel bookings, visa assistance and travel insurance. Its services cater to individuals, families, high-net-worth individuals and corporate clients through personalized travel planning and end-to-end fulfilment solutions.",
@@ -1672,24 +760,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Utazzo Services Ltd IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
-     "source": "Moneycontrol.com",
+     "title": "Utazzo Services IPO: ₹17.49 Crore SME Issue Opens December 28, 2026",
+     "source": "Multibagg AI",
+     "date": "25 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYm1rbGJWcFhMUFJBUUhBVGViT05LeWliNjQzY3BIOXowSjJBN3Q3ajE2OWR4RVZ2UzRsaThHVDRSazVhSTl1bU5aWHJ3Z0FzcExOQnk0ZVpubnhPSHZHMkVKY3M2LWR4VmtCVWNZQTltZkVEMmhoX2lrNlJvSEU4YTRWWDdocFdNYmw3OA?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Utazzo Services IPO: ₹17.49 crore fresh issue; FY26 PAT up 335% to ₹4.22 crore",
+     "source": "scanx.trade",
      "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yQ3lmMU9XU3VkdE5vQ285bGVkTXZJRU1TUGwteDVvVkxqRjJ4TWctTE1WLXYzZXByeXdKYlVOZWRYeG1vc05zN0UtUVFMTlJ1cGthV0xzelhOenp6MVZ5WDJYS29uS3hHcUkyMUVaR0E0T0FGZXVZ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWJaZ0toc2dldkplZ3U0OWduLWVfalFrZXE3TGxiZV9XSmtqeGp2X1c4VGpvcVpXS1pQRnlZTXRDQU9FaG9Ja0VQNWtIZVh3Q2lMMHA0YS11Q25kdW0zUVhWODNkeDBIMjlxdXc3R1l4eVZETVhXRXpwZk1nY2tFaWxLTUpWSndMSkVtMVlEVXQzaktxRlF6Qkh4Q3FEaWdRTjZMdDgwTmdiOVBCQzZWYWk1cUI2NVUwbHlkYnozaVNDSVFkNzRWeDlVSkxCbHRBZTllRzRsOEZqLWg4?oc=5",
      "tone": ""
     },
     {
-     "title": "Utazzo reports ₹82.96 lakh in pending tax contingencies",
-     "source": "Multibagg AI",
-     "date": "23 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmhidjV3MjFEWFh6a2l0NHRBSFJHbGU2SHlHTEMwOG53TVVJaW94U0tHNEk3MWM3T2tvWE1sbnlZdGMtUHJ4dW5FRFBqemtmbGxSUmhkTndtMmlaOE9qajVYY0V3aHpHV1ExcUJZRmdaZmJmdTlmVE9uc1lVLVdCcXQ1Qm16S0VkQ3F5ZlloWlM0SFRDNWJtbzhmdU1JUDQ?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Utazzo IPO Requires Rs 2.52 Lakh Minimum Application Size",
-     "source": "Multibagg AI",
-     "date": "23 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQzJnNGkxWnk1SmhUc3JRMGkxNGxUdkJMc1FmNWRFbmI0Y3NqQVp4dU1rbTU4ZERjYTVHaHZwVHlMeW9rck5rc3ZhLU00LUx2ODJmb0hiY2ZUYm1DWG9kb1h1Ml9WUGtDd3hhSFJYdXBNMV80WnZGdHQzYVlOclJ5dWxaMlZKOExBc0NLZ0tzMFE0XzlXeFc0Y1J3TQ?oc=5",
+     "title": "Utazzo Services IPO GMP Today, Expected Listing Gain & Price Band",
+     "source": "IndiaIPO",
+     "date": "24 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WNkxLS1VVdlo4QXBHaFdoWF91cmNFckJ1LWR1R3VTbzNXc3NCV1BUdS1rcEdNdFR5M0xKYVlqanE5REMzSnN1djhpVkJCamltVXZlSnl5R09BQTQwTnNTZFhkS1Q3c3Eta0JXdWdsSQ?oc=5",
      "tone": ""
     }
    ],
@@ -1868,24 +956,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "SME issue: Conceptia Tech IPO to open on Monday - Check price band, issue size, other key details",
-     "source": "Moneycontrol.com",
+     "title": "Conceptia Technologies Ltd – Share Price, Fundamentals & Ratios",
+     "source": "Multibagg AI",
+     "date": "25 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Hd2NGeTEybmJMM1NJN0NiM2h6Z1FrR05tVW1pUWwxb3dLU0tSa015V0NPMGd4V0kwQ0dqWnNfcG0xSGNHX0MzeDRVSXdKQ20xUnQ5RktWWVFjbktwZXNuNmlkTTBRbGEwZjJZcXpGT0tra29zOWlz?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Conceptia Technologies IPO Price Band Rs 77-81: Date, Lot, GMP",
+     "source": "Univest",
      "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUktIaURxcVM4elFodUVmS3JUOGFOLXVFdUI1WFlDOXpkMmZ0S1M4VXJvZEU5SHBrRkxTVnhUS1I3M3M1bmc4ZEVET0cxb0k2cUZrZEFlRkxXTzRYV05FRzJvOWhqU0s2eXFlQkx5VjJFWHVTMGpSSzhyaWRwbWdkNUNTOHFIS3otZmhuUGdxS3VqWlBMMXBFYjRHWXJtaGNEYUtsWlRXbGpmVFNDRndCeG5rZmdpeGVhQ2t5anJIQW1CZ092TjRTWER2NGlTNEhlcDctWVNyN3ZYQTd4cHNaVGpid3dsVHA20gHuAUFVX3lxTE15aUlONVhDNkpQM1ZTT0Jhc1pGcHhOdXhzVmhhZjJMbEUzR2RsWTNxUXhYaUlackxxeHZuRXZiMHRMZTlnVXVBU2tOc0FFaDg2alJLQ0JCdm5WVVllamlNSnJzVW9CdTctRGh1SHdDWFA4ZmxMSy1ZVjNReTRDeUxKMXgweFdhMTFzb2FVMDZVRHZHaGpjNnJpSTNDUHZCeWpVVE0wdE0tcVlDV25jd2xOZkNiSWNFU2pkNHR6MVZHTERDRnVaTkFzYndPNWNmOGJ0NGRPRDhNZGRsVV8ybmlZakttZFVpd3ItZng5OWc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRzVPTG0xc2RzTDRuWTlvX0ZnVWRsV2xjQ1gxRWZ6Y3czQ2cyclBKV2VWX3lLQUVSWVFpaGRpUkRsaW1OVW5YbXhOUTBYSDUzMjByaFYzd0RGN1hfTlB3Z1dFLXJGVjYzaHZIbjRwMktBV0FGbWkyZU9ieTZqZjY4cUpDaU5UcE5tUGVwYVhVS2JwVVRuSjZZWndEU1Rhbk1nR2xRbTVCNWp2ZUJwMXdPdk1hLVdWMnZ6Wm1GWXVBbWIyajhhOVFqS2lkdFZfQQ?oc=5",
      "tone": ""
     },
     {
-     "title": "Conceptia Technologies IPO GMP Today, Expected Listing Gain & Price Band",
-     "source": "IndiaIPO",
-     "date": "23 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zblpybGllNnEtQko4cDl6TFg0UERHekdydXJ5cGtKX0oxenVUWjYwaWJFZXFPT25ReWppazVhVUxNVUFGMTVVRV9CVzJMR3dzam1Vb1BCYUpjSlJSdjY2a0szeHUxOFppeDV5TlZyajhkSXg3NnJNbg?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Conceptia Technologies IPO, Date, Price Band & Review",
-     "source": "IndiaIPO",
-     "date": "23 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM08xMXhEMFUtamUwTjlHeHRCeVZnS0c4MnVsdEVFc0lZZ3J0aC1fOTJteUt0amF0OEFQeDUtUWotQVBIRGFET1Z5enkwN3lwUFJKNU9acWdHRnJOcVBkLS1NSHMydkpyMThBeVk1NTdlNS01ZE5sRm82bHU0QVEwT0Vualo?oc=5",
+     "title": "Conceptia Tech IPO opens Monday; check price band, issue size, key details",
+     "source": "FlipItMoney",
+     "date": "24 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVViQ0ZnMFB0STYxTmVmT3Fucl9QOWI1aFhLbUR2b0F0WlFWcG1JajNCdElSR1BTemNMSWFZbVpnOGphOWtwWG85cEFOVngyLUlvdkV1SkNJNW1rV0phcXVxSVdzeDE0RHZoc01rYVNxZ1c1S1phVTNNU0tZTWZFTXdONGpDMEtrVHRSSnB6WTVkejdEelBMYnFJam1DRWs?oc=5",
      "tone": ""
     }
    ],
