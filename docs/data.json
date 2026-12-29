@@ -1,8 +1,7 @@
 {
- "generated_at": "2026-12-28T15:41:16+05:30",
- "generated_display": "28 Dec 2026, 03:41 PM IST",
- "open": [],
- "upcoming": [
+ "generated_at": "2026-12-29T15:23:48+05:30",
+ "generated_display": "29 Dec 2026, 03:23 PM IST",
+ "open": [
   {
    "chittorgarh_url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
    "name": "Transline Technologies",
@@ -95,7 +94,7 @@
     }
    },
    "reviews": {
-    "Subscribe": 3,
+    "Subscribe": 6,
     "May Apply": 0,
     "Neutral": 2,
     "Avoid": 0
@@ -132,8 +131,26 @@
     "Strong Customer Relationships and Repeat Business.",
     "Established Vendor Relationships and Sourcing Network."
    ],
-   "status": "upcoming",
+   "status": "open",
    "day_label": "",
+   "subscription": {
+    "as_of": "Dec 29, 2026 15:20",
+    "rows": [
+     {
+      "category": "Qualified Institutional",
+      "times": 0.78
+     },
+     {
+      "category": "Non Institutional",
+      "times": 8.02
+     },
+     {
+      "category": "Retail Individual",
+      "times": 1.98
+     }
+    ],
+    "total": 2.93
+   },
    "insights": {
     "metrics": [
      "FY26 income ₹489.8 Cr",
@@ -170,24 +187,24 @@
    ],
    "news": [
     {
-     "title": "Transline Technologies IPO fully subscribed on Day 1; NII portion booked 3x, retail at 45%",
-     "source": "Moneycontrol.com",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUS1XTm82NVJpRUNlLVY3OWxTd2o5YjFrUlVtUG11cmJ1bHdyeURGLWxOc0hURXFCWDBiM1BNUllGeFh5N3FPWVAzaVMwTUJUNlZ5MGdRbGI4aHp4NThTNVk3aHlwR3VaRWY4TnUtazJvODY0MXFDcTM0WGJqbGZDZ2tVREhRWEpPNDVXODA0ZXN6LTVtU2diTWp3dVMyWk43RE5LSURQYmh2OFFTd0h3bXFYdmxoSXRJWXJSMnlNUXFJb1NfOTM2V3JLSWs0a2NfRzJVbTBWa2JwSDBPUHF3ZlRR0gHnAUFVX3lxTE5xMlM5eGxocVJWbGZvS18weVZSSkdNanBndWVHTTVnTXZpcERKTnZFMFl6alFYT3hINC1oa0dzYnVJQkkxVGZhYmc3LVBIVnptM2l5UGJmTW9FZXlZOUxFYkZOb1VBbEN1SEhaZk1yZG5KcFdzRnJEbjRQZFpYci1EY2dsamFyVFNxNTYxY2lEOGdZWm5pdXpCOUt1d2pZMm40NkpObnk5S19VYlRhQWFYUVNtbnVHVUFWaWNfb3hiUElnMUltZGZIWDhpV0F0X3pfWkg2bzAtc0ZhVThianJEbDBpOURFcw?oc=5",
+     "title": "Transline Technologies IPO subscribed 2.80 times so far on Day 2; check key dates",
+     "source": "Upstox",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR2Y3NEctUVBqRWl3bUp5b19ERk1fQTFGY0RJQncwRVI5TEdXMHhlWFd2WXM5OWZFaVdYWTV0T1Ytdjl5VXNHVjR3N04zMTB4TmJUMkRHRVBEc0ZqYVNWU1gyLVo3b0cwSUpKRGFDRWFLTDRLb09aU2NqVUxUS0h4dVJ6akQ2VVZWeVZSMncxN19KTEFFQzhhMHlpWjdraFpjQXZPam1MZzVVLVVMSnFjRFNGNGtERl9DUEJrWlNfMllRUnd3TElYeE1SclRUQ094Mmc?oc=5",
      "tone": ""
     },
     {
-     "title": "Transline Technologies IPO: Should investors subscribe or avoid the Rs 429 crore issue?",
-     "source": "The Financial Express",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb1d0ZExtVVF2cVNYTDVmY3JVRGpDUEdaVmd4dm13WkhzYkpRVEYxWmtpamJJLW5KWEZHVzdQUXZXRjRLNzdaZURpTkNCN196S0V1VFRoSkdCYWtUOURjSG4ydHoxVTltcDIzejEtOThfUmJ6Z1NQMDIzR29VUC12bFhLTUVFcUlGQWpjSnNkTHdScnNqTEo3V3VHcWZ1a1I2R19RRUpmZmJ1RnVrRThoUndGZUF2cnUxRUdnbUNzN1JZcWJNWVM2NUxqLWpWNi0waHM3cnFxSXFzaDjSAeIBQVVfeXFMTjdwa1RDVmt3VGVmenVFX0dDM1dSZ2o1RlJ1UEp4VmhXS241VlRKdDR1NTBzMDF3SHZ4WWhfdFVTdlFieVBvUFFOaWgwYldqUFVqQS01R3lEWVNkT29RQy03LWRZd29aWmxBZmdzMWhzZGg4bVAtRDRIb1RsbmVmZk05YjRyVVVwRFBoRDFrS1BCWlhRQUhFLTNKN052RmZoS0tvSHU1M2RjR1ZxSTQzS3FjWl9rNGVkZlBSYlpFcTdHQ1ZOZTVvU1NLdldwbEZjS3JwQXRDWTJYMU5ONGNfZVBUdw?oc=5",
+     "title": "Transline Technologies IPO oversubscribed 2x on Day 2, led by NIIs",
+     "source": "FlipItMoney",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMkRIbXNSOUxTYWZ0QnVtMHdWRy0xNWpRVDVILTNGMkxrM180bzZfU291eEU4RDN1WkxicDl4TmtNc0tURkUxYXNhV19kNkRUU0piZ0REWkloRU1rZ2N6U2QwbmI5V2t0VUFUbC1QVEZNWGYzckxGN2xXVjVBTjVsMzJ0RzRaOVpyYlo1WXZzY1dvNnBxalBJ?oc=5",
      "tone": ""
     },
     {
-     "title": "IPO Review: Transline Technologies Limited",
-     "source": "Moneylife",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUl4Ty16d0RENTV2RFVrang2UnhwZF9LcW16WWo0Y0dYZ0w2TE5RcWM1Ty1SZ2djeVpJbWFzOVJRSEZZVUtyN0R0MjhabUY2M0h5YmxfUmlPMHpmejFnUnppQmU1MHFJSm1nc3ZudWhwYkFlVGJYdW1mS0VwVWpFMTRPTFktX0NScVZtTG93?oc=5",
+     "title": "Transline Technologies IPO Day 1: Subscribed 2.58x; NII (sHNI) leads at 9.48x on opening day",
+     "source": "scanx.trade",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTmxRbC01cFRsTkVxTk1yeVVIWGNUQ2lTdlFmWV83dUV4ZHE0UHhHVGRNTHc1WUdHQ1QxZjgwVk5zWGVjMVVJakR4cE5yR052N0t2amEyQ0ZQeXp6ekZiMHpQSDFoa0pTSmdCN01zZkZxbFhMSVhOenVoZU5aTEVPd1lIUF9UQk9DUW1zX05GVHRDU3ltd3M5LXJnTHBhTHFmaTNlZXM0bkZDYTFUZlBXSzNjbzA1bGRwNW5jbW5KZ3VFcTRyTDQzaktkVjNSTmQzM091eTVUdw?oc=5",
      "tone": ""
     }
    ],
@@ -337,8 +354,30 @@
     "Diversified Rice Product Portfolio.",
     "Quality Assurance and Processing Capabilities."
    ],
-   "status": "upcoming",
+   "status": "open",
    "day_label": "",
+   "subscription": {
+    "as_of": "Dec 29, 2026 15:19",
+    "rows": [
+     {
+      "category": "Qualified Institutional",
+      "times": 15.74
+     },
+     {
+      "category": "Non Institutional",
+      "times": 12.43
+     },
+     {
+      "category": "Retail Individual",
+      "times": 1.94
+     },
+     {
+      "category": "Employee Reservations",
+      "times": 3.5
+     }
+    ],
+    "total": 5.11
+   },
    "insights": {
     "metrics": [
      "FY26 income ₹1,375.6 Cr",
@@ -359,24 +398,24 @@
    "business_news": [],
    "news": [
     {
-     "title": "Shriram Food, Oswal Cables, Transline IPO Day 1: Bids, GMP",
-     "source": "NewsDrum",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjlNTDBXUGF5d1JoWk5GbGhtbm01NVZwb0ZIYzRFd2lOY3VwaEZFVndzYXREREprYzJWSG9zVFlfNWgwSnpxNW9KaGs4cjhnSWZlVlpKVDJPU3NIVUVzaUN2ZmtocDVaVEI2ZzZXMmJ6ZnFQNFNBR25uNFNSZFQxcWVNQ09aeURUMHk0amJoMDFjbTNMNHpsWHJ2cGZSaDFPWXc4a1pJWdIBpwFBVV95cUxNMjlNTDBXUGF5d1JoWk5GbGhtbm01NVZwb0ZIYzRFd2lOY3VwaEZFVndzYXREREprYzJWSG9zVFlfNWgwSnpxNW9KaGs4cjhnSWZlVlpKVDJPU3NIVUVzaUN2ZmtocDVaVEI2ZzZXMmJ6ZnFQNFNBR25uNFNSZFQxcWVNQ09aeURUMHk0amJoMDFjbTNMNHpsWHJ2cGZSaDFPWXc4a1pJWQ?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Shriram Food Industry IPO subscribed 52% on Day 1; QIB bids 8 times allotted shares",
+     "title": "Shriram Food Industry IPO sees 3.75x subscription on Day 2 amid strong QIB demand",
      "source": "FlipItMoney",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcElOMmtOQ2RpOElER0VCWFBfcVhFcHByMElnUFBCQnNNWm0wNnZ0cGpJNHcxcjJobUlfTW1Gb3ZFUF9xZWkyZFk0QzF5RlZfTEd3eHE0LUcxeHBrSWtfSUI4QWxwVUpqaU5oZWRWX3lyV25zaXRpSThDTjd4TkF5UzBTSjN2Yl9zeDBiQnk1U2VKRXp0b0VXQUFlb1lLcHdPNmktbUhON2VSa25E?oc=5",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS1JMNnVjY0RZa2ZjOFhyQXRzTUtHUDJ2RkFkYlBOeW1wb0lCb2ZZZmhSZGZIX1FycUdBRkg2eWx3WnU1V245dWFOMWZ6blYzci02cVRJLTk1SVdnU3lPTjhHeDBpVzhZU21TVjBvWnE4Nks3RXNoRGxPSW1HWW9hUS1RNmVvMHhRMlNsejdRQTRJcnpqSi05N1JpYTJRNVdLenpMLW9FbVdnZk0?oc=5",
      "tone": ""
     },
     {
-     "title": "Oswal Cables Vs Transline Tech Vs Shriram Food: Should You Subscribe Now Or Wait For Listing?",
-     "source": "Business Today",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMHdaYzE5US15d3dxQnY5NnR3WFYxaHFBaGJ3MU9oeVB3ZnpYTVZfUHdCZVpYME0zMXE4NTlkZm1PbGhkNEFEbklHTnJlT1ItY0Q3WE9hd0VQRko0S1hPM3FtQ29DUFNXamU2UHNqOXQ0enJwM1NELTVzdGNvZWF1TFU3dFhBSDZxRUcyOVRtYks3dnhFQnRhQUxjRFhvWnloeHNpYUUzQWlhQ3lnc21pWVhUWFNEcWNEdGl5ZjQ1RFpPQkF6RWo1cnlNQldBb0hTbWlPaVFmcGtPcEVNbFBqMnk4UGRYVUNyTDJiOTFSYWlFMG5NbEHSAfsBQVVfeXFMUFZGSnBCcDRhUzMzY0pock5xOTlyQzdRTjFLRTlEQWVCZGd5eUYxbFVXdWxjUEhYMGRQb1JQbFRIN0o1a1l0MXJGQjZhMU1TQmVucnBVaW5RdUhaSUhmeDR4YTF3VXVYS2dsNC1neFVGUmlZMnNMRTBLRDdLSl9GVWs1YTlHZlJrV2psV1BpUFVWQWRQWHBQdUF3SUx0eVVOeS1iLXBEazhYbDBDU2FWeVFPUTR0VEdNQlZKdTJ1Q2d2cWxOT2FWV29fNGRWX1pGZnRvWm1FV2lqWHB6d3JoakZVUTNyYThteDdzVEd3MExNT2dmRm9EY3lpN0U?oc=5",
+     "title": "Shriram Food Industry IPO subscribed 3.44 times so far on Day 2; check price band, lot size, key dates",
+     "source": "Dailyhunt",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbzBQZWZZVkk1U0FXYVpZRmdnS3pnaTdWb2MweTI4MUs2ZkxMY0RKMUMzX255QVp6X2JfUHdPQ0l4MEFYMzZsNUtCaU1NYnNlcWtKa2Z0R09zUHFaN0p5WGZOa05KOXRxZnpfUDJ3dENIRUV0cnpIMzNzUE1vT0J3bWY4UFhOQVVyQkVOeGN6OURuZzI4MjhvdTRTdkp4R2tWTmo2TXF1SEgtR1Bka3FFdnAzQmw1RERpYmVwcXJnZXhZZ3VSeGVVem5aNmVYV1FNcVhORVZBTXcxX0dhUVdHdHdMSVRaQW5lTHA5SFZhOG9qaVdORHctam91MDU2YXNXbnMxSG9zaG94amc?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Shriram Food Industry IPO Day 1: Subscribed 4.62x; QIB demand leads at 15.74x",
+     "source": "scanx.trade",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX24xN0c0RHhKRF9lT1VFMVFqOTcyeUZHVE9SVDdXcFl3RlJaeVFpN2hWWkFtUUhWdHU3MHc0cTM1TGduSURVcjhSN0t6Z1JSbWljT3BJQy1JbElXeXpKM1ltNUtBU1hQY1podUEtc2EzUFI2LTdZcDZ0OEpvOTdpSFh5dlJKYlBRb0R3MEtsc1dXRlNiR0p3Rno4Zko5WWllNThJLUtQUmd3Yi10OUxOZ21FTE5jUmdvaF9kVklLN3h2WWNoRkhwSFFTUFhmUjZELU5qUXNmYWNodw?oc=5",
      "tone": ""
     }
    ],
@@ -496,9 +535,9 @@
     }
    },
    "reviews": {
-    "Subscribe": 1,
+    "Subscribe": 3,
     "May Apply": 0,
-    "Neutral": 1,
+    "Neutral": 3,
     "Avoid": 0
    },
    "legal_name": "Oswal Cables Ltd.",
@@ -533,8 +572,26 @@
     "Focus on Renewable Energy and Sustainability.",
     "Capacity Expansion and Growth Opportunities."
    ],
-   "status": "upcoming",
+   "status": "open",
    "day_label": "",
+   "subscription": {
+    "as_of": "Dec 29, 2026 15:19",
+    "rows": [
+     {
+      "category": "Qualified Institutional",
+      "times": 0.35
+     },
+     {
+      "category": "Non Institutional",
+      "times": 1.38
+     },
+     {
+      "category": "Retail Individual",
+      "times": 1.55
+     }
+    ],
+    "total": 1.17
+   },
    "insights": {
     "metrics": [
      "FY26 income ₹626.5 Cr",
@@ -567,207 +624,28 @@
    "business_news": [],
    "news": [
     {
-     "title": "Oswal Cables IPO: Know issue size, main risks, and purpose of the offer",
-     "source": "FlipItMoney",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3lTcGVvWUVtWW1yb1l0ZHNHcHVvSFlsTWp2ZE1CRl9NQzkzS2lQNFZmbnN1TVFXVVoteTBibXJhel9NN1BVdHcxWkhfc1QwTE5jaUJITWdvc0R2X2xnazJuNEp3UlB1LWVBTFFEQ1VHVWFUcnVOZnZEVmd2LW9yUDI0S2FkVU9vWk0tRXBMUTB4YWF0d0dqY205Yw?oc=5",
+     "title": "Oswal Cables IPO booked 89% so far on Day 2. Should you subscribe? Check price band, objectives and broker",
+     "source": "The Economic Times",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQRnVEdE83aTFzcS16YzM1Ty16NnlCNGhNZmRULTRVM2ZaQXF1WkI0QmZTMEd6d3dkck56S2JYY01tZ3NidkhFcWtjbGRPOUczOVRfM0xvQ3VYZnFSLTJNaUdxT2p0UkFLRzBzTXpKZGJNRTZScm45cml0WUZucFhHS2hYbnpwZzc0dUIya2JuYXdoY2dQOUliMVRhLUpMbG1MWHhScDFCcS1ycVBfV1ozTEpiT1BwMXRiWG1ZbE1vOVVkTGlqRDZNV0pTb3RDUUx2amdMSGx4cEYtWUY1ajgtS3h1NXE4c2FVOVFBSWtNZWhPTFN3SDM3b3pCT3pIRjgtU21pRUV5VjI5dk91WUN5TGxRRdIBmAJBVV95cUxOWmZBT05ZY0lqeTQwaFJNbkE2M3FkanJoX3VXSTlaUldJZy1na1FKbWV4V2lEN2tCeGhrTXNYZ19Ld3JfdS13MGc2cVh6WTE0b2JnU1dsUkdHblMwZXRFUlhUMDNkaDZELVRPX015bnhtZnd6dXNWNU1GeXVxMWl5a2R1TS1YbVhlSllBYnpwcFVHMmtSUEJIX05ZYjhTRXI0aFJlVmotc3lRcjFQa2x3aFZzQmRhQzkycWNHWE1Gb1d4UzIzMjBVM3VHWW4tRlJRa3ByVkRCRll3Y1RWaFM2UXIwdnNzMzY0bGZlWFl5cjhTbEd3a0tpQ2lleE40cWlWbjVMMlZMRV81NDJhdlp0ei1vTXExdkV5?oc=5",
+     "tone": ""
+    },
+    {
+     "title": "Oswal Cables IPO booked 75% so far on Day 2; retail portion fully subscribed",
+     "source": "Moneycontrol.com",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY3JoU21IUF9UVVowUjBaRG50WTNtekVnVl85cksxSENJYkgzVC0xTHRERjl0WHdsWXdfYURPN2NjMHRLNzdKdktxN1VVR1JEdG9DMmh4Y2pSM3RzeU15Z3FjR2xWZDFrQlU3Uk5UclNqOEtJRnRnVkhEX1VjSXpLSlo4QUVEN0dBSzRRTy1LNFg4dEc5d19jbTNGbUZ0dkpLSlFrUUhmdnVhSGFYNVVqUmV0QUlRNmlvd3VDME52NTUyVzRjd3JLWUpmSk4yOU5f0gHWAUFVX3lxTFBrQmlWQzZPLU9rWDEzT004QWlhWlN3YXp6NEk0QzZPbGhBbDFjWE5MQ0hobm90LTdaU01CTUI4Vy0tQUtYVDcwanpQNXNrc2NTVWdFTzBrMnBJWHVYbkhsMlBiT1BkRzhQT1VXbUs2dEtQbl9lTmV5Um4wRzFnTWNLUUhRWEtwT1pITFN0RWtGenJhbUttSTBjM1BZaV96U1dxRHF5dEU5bG9Ra3Q1U09xZm5hWmZndG1NdmNEUUE2VkEzVzF2YjhjTVp5blM0Z2EwYXA3elE?oc=5",
      "tone": ""
     },
     {
      "title": "Oswal Cables Ltd IPO - Date, Price, GMP, Details",
      "source": "Value Research",
-     "date": "28 Dec 2026",
+     "date": "29 Dec 2026",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sQ2J4R09YemNnZUM3bzg0aEZtZGJUeExHbnRfUWh1WXdGaVN2SF9EM3RwUXc3eW1Yak54TWZzcDlpUWRyVzRVcTdBbkxkMENkX3hzR0hQNlNFZGtQQ1MxY082RmJBbkRvb2dQalhsX1IzZw?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Oswal Cables IPO opens today: price band ₹100 to ₹106, ₹435 crore issue, anchor investors put in ₹130.5 crore",
-     "source": "Business Upturn",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeEltTFctNzhmeGVsNFBTN09SRmlXWUZPcV8tT2I3QktDNl9pbEY1Znl0Qm5uVGJHa0h1M3NOQTllOTdKTGNnd1cxQ0ltS0kwVTV6OHJ0bFh4dUR1aVZPd0d6YUp4eFJxc1pWY2xEU0ZqUjRha3BnOTBZTFNmZlVSdG5BWmxUdmxVa2FIUU1ubGtrNGpsVXhfY3lnaE13NFdNcDIwcGlWeDhSRXd3WUV5cEFnbTZKVkJJVnlJZFQ3SlVhQ2VGWnh3Q3hkUEdrejBWc1J1Q2NGM3hydElzdjdodTVVejR3V3d5dGc?oc=5",
      "tone": ""
     }
    ],
    "key": "oswal cables"
-  },
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/utazzo-services-ipo/3147/",
-   "name": "Utazzo Services",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "SME",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Individual investors (IND) (Min)",
-    "lots": 2,
-    "shares": 4000,
-    "amount": 252000.0
-   },
-   "financials": {
-    "periods": [
-     "30 Jun 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      18.02,
-      14.26,
-      8.68,
-      7.36
-     ],
-     "Total Income": [
-      5.55,
-      22.27,
-      20.22,
-      19.59
-     ],
-     "Profit After Tax": [
-      1.12,
-      4.22,
-      0.97,
-      2.35
-     ],
-     "EBITDA": [
-      1.64,
-      5.95,
-      1.57,
-      3.6
-     ],
-     "NET Worth": [
-      11.44,
-      10.32,
-      6.93,
-      3.54
-     ],
-     "Reserves and Surplus": [
-      3.8,
-      2.67,
-      4.75,
-      3.49
-     ],
-     "Total Borrowing": [
-      4.08,
-      1.72,
-      0.22,
-      1.9
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "Working Capital Requirement",
-     "amount_cr": 11.0
-    },
-    {
-     "object": "Capital expenditure towards extension and scaling of Proprietary Technology Platform",
-     "amount_cr": 0.5
-    },
-    {
-     "object": "General Corporate Purpose",
-     "amount_cr": 2.62
-    },
-    {
-     "object": "Issue Expenses",
-     "amount_cr": 3.37
-    }
-   ],
-   "kpis": {
-    "ROE": "10.33%",
-    "ROCE": "10.51%",
-    "Debt/Equity": "0.36",
-    "RoNW": "39.27%",
-    "PAT Margin": "20.27%",
-    "EBITDA Margin": "29.54%",
-    "NAV": "14.96",
-    "P/B (x)": "4.21"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "5.51",
-     "post": "4.31"
-    },
-    "P/E (x)": {
-     "pre": "11.43",
-     "post": "14.62"
-    }
-   },
-   "reviews": null,
-   "legal_name": "Utazzo Services Ltd.",
-   "about": [
-    "Incorporated on March 10, 2012, Utazzo Services Limited is engaged in providing comprehensive travel and holiday solutions in India and international markets. The Company offers a diversified portfolio of travel services, including customized domestic and international holiday packages, group tours, corporate and MICE travel services, airline and hotel bookings, visa assistance and travel insurance. Its services cater to individuals, families, high-net-worth individuals and corporate clients through personalized travel planning and end-to-end fulfilment solutions.",
-    "The Company's operations are supported by an omni-channel business model comprising digital booking platforms, strategically located experience centres and a network of travel partners. Its service delivery includes itinerary planning, hotel and flight reservations, destination experiences, visa facilitation and on-ground coordination through in-house teams, destination management companies and global suppliers.",
-    "The Company focuses on customer satisfaction, repeat business and referrals through its established supplier network and technology-integrated service model.",
-    "As of October 31, 2026, the Company had a workforce of 32 employees, excluding Independent Directors, across management, travel operations, marketing, visa operations, finance, administration and sales functions."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Strong repeat and referral-based customer network.",
-     "Established corporate clientele across multiple industries.",
-     "Diversified portfolio of domestic, international, luxury and group travel services.",
-     "Experienced management team with expertise in the travel and tourism industry.",
-     "Integrated travel solutions supported by a network of suppliers and service partners.",
-     "Omni-channel distribution network supported by digital platforms and experience centres."
-    ]
-   },
-   "strengths": [
-    "Strong repeat and referral-based customer network.",
-    "Established corporate clientele across multiple industries.",
-    "Diversified portfolio of domestic, international, luxury and group travel services.",
-    "Experienced management team with expertise in the travel and tourism industry.",
-    "Integrated travel solutions supported by a network of suppliers and service partners.",
-    "Omni-channel distribution network supported by digital platforms and experience centres."
-   ],
-   "status": "upcoming",
-   "day_label": "",
-   "insights": {
-    "metrics": [
-     "FY26 income ₹22.3 Cr",
-     "PAT ₹4.2 Cr",
-     "PAT margin 20.3%",
-     "Income +10% YoY",
-     "PAT +335% YoY",
-     "Post-issue P/E 14.6x"
-    ],
-    "flags": [],
-    "partial": "Period to 30 Jun 2026: income ₹5.5 Cr, PAT ₹1.1 Cr (part-year, not compared)"
-   },
-   "business_news": [],
-   "news": [
-    {
-     "title": "Utazzo Services IPO GMP Today, Expected Listing Gain & Price Band",
-     "source": "IndiaIPO",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WNkxLS1VVdlo4QXBHaFdoWF91cmNFckJ1LWR1R3VTbzNXc3NCV1BUdS1rcEdNdFR5M0xKYVlqanE5REMzSnN1djhpVkJCamltVXZlSnl5R09BQTQwTnNTZFhkS1Q3c3Eta0JXdWdsSQ?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Utazzo Services IPO: ₹17.49 Crore SME Issue Opens December 28, 2026",
-     "source": "Multibagg AI",
-     "date": "25 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYm1rbGJWcFhMUFJBUUhBVGViT05LeWliNjQzY3BIOXowSjJBN3Q3ajE2OWR4RVZ2UzRsaThHVDRSazVhSTl1bU5aWHJ3Z0FzcExOQnk0ZVpubnhPSHZHMkVKY3M2LWR4VmtCVWNZQTltZkVEMmhoX2lrNlJvSEU4YTRWWDdocFdNYmw3OA?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Utazzo Services IPO: ₹17.49 crore fresh issue; FY26 PAT up 335% to ₹4.22 crore",
-     "source": "scanx.trade",
-     "date": "24 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWJaZ0toc2dldkplZ3U0OWduLWVfalFrZXE3TGxiZV9XSmtqeGp2X1c4VGpvcVpXS1pQRnlZTXRDQU9FaG9Ja0VQNWtIZVh3Q2lMMHA0YS11Q25kdW0zUVhWODNkeDBIMjlxdXc3R1l4eVZETVhXRXpwZk1nY2tFaWxLTUpWSndMSkVtMVlEVXQzaktxRlF6Qkh4Q3FEaWdRTjZMdDgwTmdiOVBCQzZWYWk1cUI2NVUwbHlkYnozaVNDSVFkNzRWeDlVSkxCbHRBZTllRzRsOEZqLWg4?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "utazzo services"
   },
   {
    "chittorgarh_url": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
@@ -920,8 +798,26 @@
     "Focus on Innovation and Product Development.",
     "Pan-India Operational Presence."
    ],
-   "status": "upcoming",
+   "status": "open",
    "day_label": "",
+   "subscription": {
+    "as_of": "Dec 29, 2026 15:19",
+    "rows": [
+     {
+      "category": "Qualified Institutional",
+      "times": 0.01
+     },
+     {
+      "category": "Non Institutional",
+      "times": 247.48
+     },
+     {
+      "category": "Retail Individual",
+      "times": 209.27
+     }
+    ],
+    "total": 158.06
+   },
    "insights": {
     "metrics": [
      "FY26 income ₹92.3 Cr",
@@ -942,30 +838,31 @@
    "business_news": [],
    "news": [
     {
-     "title": "Conceptia Technologies IPO: Profit Triples, Price Band Rs 77-81",
-     "source": "Flickonclick",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0QzYmxRYWtybkc1MDM0bFl3NTJ4V20wRkRXa3Boa2YtSWhpdk5nZzQ3Q1hLekFqeWtvNHlEcW9tR2FsYktTVlFMSHpkOHBBMnNtVnpYZHh1RUcybFBPWXV0dkloSU1nejkwS3lTN0lkSHpjZG1sV1RmT3ZKaUVJMXhacTBsTlU?oc=5",
+     "title": "Conceptia Technologies IPO Day 1: Subscribed 124.46x; Retail and NII drive massive demand",
+     "source": "scanx.trade",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWHdWR3ZZaF91anNTUTNJTUdTbUVlOXFoZlp1QXkyMjFtUTNOelRmdzUydi02bXdIU1ltQmROYzFrR05Ldm90TnczRVVONUdFc1BrSTdaWnpIY01fUlJoM3RrMHY2MWhPYkpYeGdDUS1GTXNTYXlsN1AxQmRvRGpTRHZHeENHMlRKczdwYVN2U0N1N2x2Z3NPOVVxbVdaYnB0SW53Q29oeS1SU2o3LU13Y21JUmR6MlN3MWstZnNueE85LTZlQ29BeHhIMHFfS3VNQVBiZ3pRdXZfZw?oc=5",
      "tone": ""
     },
     {
-     "title": "Conceptia Technologies IPO opens today: Here's all you need to know about the SME issue",
-     "source": "The Economic Times",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSG1ucG41Y3VfOXVLaGtONGZOeWRuSW1NLVhTaVhISlRZdlZiTXNiVFRGUDhGZmxCeXNaaXlzQ1VLT0ltSjhmd3dYMnRxY0JGaTlTd19maFllQTNVdl9CelFmcVBfdksyazFQakt2MEQ4VlRadmVVdm1rNlZWT2twbThJOVlzSTc2QVREQ3BZOGs4WlljZERuNUliVXVOcnBSOE1QbjBIeUpXUDFndWZ6X3JOcjhQZWpqYS1Wblpiamh5YXFnTG1hWF84WHIwM1NTRFdfZk12NWVvLWs4YVZfcGxKR3B5ZFBYOGQ4b2Vn0gHzAUFVX3lxTE1pQ2ZIWlJoaGR0NlpkQ1ozQXNoR0xlTmFNOHFfNEZxNF9YdWV2R3N2YlF0UXRhazhrdG9RMFZCdlNHY3YtNVhCRjUwUFpFVFdVT09qMFRjTDFzd0RQQ2dNZmpNVnpKVW1kaVktSUQ5cHhUdnE1UkdoeXdrYXk0ZG04UlRJRXhiSnJzUXEzYjh2Z0xJeHZwNUZRLUFIMkFlVURMZ1VoTTJ0MGs0ZWxaVEtlNGdwc3lITnJ1Z3VfUXB6OEpDaC14OUdZRjlvSERqX01RQ1FYenpqeURRWmlOZE9LRmkwSHNnUFYzWVVNSWpQRUVUNA?oc=5",
+     "title": "Conceptia Technologies IPO Day 2 Subscription 29 Dec 2026",
+     "source": "Univest",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGc0dkEzaF9rclQ4U09TaTUzRG1BNFp4NVQtVlhKS28wOF80anVuQUd1SFdPUFFhWmlpMldUM2YyemY1ekxOWjBJejFTOE9NZklLdkFhbmRCbDd6ZDIxREw1ZmpxQ3JSejRLWW5GRG9lVHR5MmhLcE5OWFBJV2ljemFpaEF4SGg1cWRudzlKTEZDd2s4cnREamxyVUFVbVlic041eGJWZE9SRHc?oc=5",
      "tone": ""
     },
     {
-     "title": "Upcoming IPOs this week: Shriram Food, Transline Technologies, Oswal Cables, Conceptia Tech issues to open; 9 listings scheduled",
-     "source": "Upstox",
-     "date": "28 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaENjWGx4WDU1eS1ENmpLTEUxZi1fd1NGV3BXTHJueTA5SXFoWng1MElucjFfZXluM0J1NXU1blBldC1TOEdlTGZsSEVWTXVjd09XVDMzV0szTlhfYjd0ZFdJZ3Q3MXJVakdvdjRpbUhMMC1BMmItUzlnWkhNZEVTOVJRbEJmU2FTU1FMLTR5NDkzdF9CR0pLcnRuRkJqRG5ha1JER1lYUk41akdNR3FRYW5iaDllX1lhdmVWX2tzLUFwMXNlUVNxdU9aM1FHcFZDUlRnRnBmX0lRYlI3anF1VUp0MFdtcWZvekg0Y09VWkROd0tsbWhlcml5MUgxWVYwOXpFMEk0OS1HLVE1?oc=5",
+     "title": "Conceptia Technologies IPO GMP Today, Expected Listing Gain & Price Band",
+     "source": "IndiaIPO",
+     "date": "29 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zblpybGllNnEtQko4cDl6TFg0UERHekdydXJ5cGtKX0oxenVUWjYwaWJFZXFPT25ReWppazVhVUxNVUFGMTVVRV9CVzJMR3dzam1Vb1BCYUpjSlJSdjY2a0szeHUxOFppeDV5TlZyajhkSXg3NnJNbg?oc=5",
      "tone": ""
     }
    ],
    "key": "conceptia technologies"
   }
  ],
+ "upcoming": [],
  "market": {
   "performance": [
    {
