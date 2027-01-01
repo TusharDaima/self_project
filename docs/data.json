@@ -1,658 +1,11 @@
 {
- "generated_at": "2026-12-31T15:14:54+05:30",
- "generated_display": "31 Dec 2026, 03:14 PM IST",
- "open": [
+ "generated_at": "2027-01-01T15:33:18+05:30",
+ "generated_display": "01 Jan 2027, 03:33 PM IST",
+ "open": [],
+ "upcoming": [
   {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
-   "name": "Transline Technologies",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "Mainboard",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Retail (Min)",
-    "lots": 1,
-    "shares": 56,
-    "amount": 14840.0
-   },
-   "financials": {
-    "periods": [
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      548.11,
-      397.47,
-      219.5
-     ],
-     "Total Income": [
-      489.8,
-      371.91,
-      226.34
-     ],
-     "Profit After Tax": [
-      70.28,
-      48.33,
-      35.47
-     ],
-     "EBITDA": [
-      109.23,
-      79.37,
-      52.27
-     ],
-     "NET Worth": [
-      249.09,
-      178.56,
-      83.7
-     ],
-     "Reserves and Surplus": [
-      230.94,
-      160.67,
-      67.49
-     ],
-     "Total Borrowing": [
-      110.71,
-      86.08,
-      41.43
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [],
-   "kpis": {
-    "ROE": "36.86%",
-    "ROCE": "53.37%",
-    "Debt/Equity": "0.48",
-    "RoNW": "36.86%",
-    "PAT Margin": "13.00%",
-    "EBITDA Margin": "21.39%",
-    "NAV": "19.91"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "7.84",
-     "post": "7.84"
-    },
-    "P/E (x)": {
-     "pre": "33.8",
-     "post": "33.8"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹2,376.39 Cr.",
-     "post": "₹2,376.39 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 6,
-    "May Apply": 0,
-    "Neutral": 2,
-    "Avoid": 0
-   },
-   "legal_name": "Transline Technologies Ltd.",
-   "about": [
-    "Incorporated on February 2, 2001, Transline Technologies Limited is a technology-solutions provider engaged in designing, developing and deploying integrated security and surveillance systems, biometric authentication platforms and artificial intelligence-driven software products. The Company offers a diversified portfolio of solutions across video surveillance, biometric systems, IT infrastructure, software and technical services. Its video surveillance solutions include high-definition IP cameras, AI-powered video analytics, facial recognition, centralised command and control centres and IoT-based monitoring systems. Its biometric solutions cover Aadhaar-enabled iris, fingerprint, palm vein and facial recognition technologies for identity authentication, attendance management and e-KYC applications. The Company also provides enterprise-grade data centre infrastructure, communication networks, technical manpower, field support, annual maintenance and managed support services.",
-    "The Company has developed proprietary software products, including StorePulse, an AI-powered video analytics platform; CamStore, a real-time video compression and storage optimisation solution; CheckCam, a CCTV network health monitoring system; IDOne, a biometric attendance, payroll and HR platform; and CamPulse, an AI-enabled video management system. These products are offered as standalone cloud-based Software as a Service (SaaS) solutions or integrated into turnkey deployments. Its revenue model comprises project-based system integration contracts, SaaS subscriptions, hardware and software sales, and technical services.",
-    "The Company follows a project-led delivery model, providing customised solutions to government agencies, public sector undertakings, state governments, smart city authorities, law enforcement agencies, educational institutions and private enterprises. Its projects include an integrated command and control centre under a nationwide video surveillance system covering 151 railway stations across more than eight states, as well as biometric identification infrastructure involving the supply of over 2,200 biometric kits and computing devices. The Company is also developing an Automatic Number Plate Recognition solution under the National Highways Authority of India's Multi-Lane Free Flow tolling framework.",
-    "The Company has progressively expanded its capabilities from IT infrastructure support and surveillance solutions into biometric systems, IoT-based smart infrastructure and AI-enabled security applications. Its research and development team focuses on scalable AI-driven analytics, IoT integration, cloud-based monitoring and command and control applications, supporting the development of its proprietary software portfolio.",
-    "As of September 30, 2026, the Company had an order book of ₹1,400.23 million and a workforce of 464 employees, including 66 personnel in research and development."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Established Presence in Video Surveillance and Biometric Solutions.",
-     "Diversified Portfolio of Technology Solutions.",
-     "Proprietary Software and In-House R&D Capabilities.",
-     "Experience Across Multiple End-Use Sectors.",
-     "Track Record of Executing Large-Scale Projects.",
-     "Integrated Project Delivery Capabilities.",
-     "Diversified Revenue Streams.",
-     "Strong Customer Relationships and Repeat Business.",
-     "Established Vendor Relationships and Sourcing Network."
-    ]
-   },
-   "strengths": [
-    "Established Presence in Video Surveillance and Biometric Solutions.",
-    "Diversified Portfolio of Technology Solutions.",
-    "Proprietary Software and In-House R&D Capabilities.",
-    "Experience Across Multiple End-Use Sectors.",
-    "Track Record of Executing Large-Scale Projects.",
-    "Integrated Project Delivery Capabilities.",
-    "Diversified Revenue Streams.",
-    "Strong Customer Relationships and Repeat Business.",
-    "Established Vendor Relationships and Sourcing Network."
-   ],
-   "status": "open",
-   "day_label": "",
-   "subscription": {
-    "as_of": "Dec 30, 2026 14:39",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 1.22
-     },
-     {
-      "category": "Non Institutional",
-      "times": 25.98
-     },
-     {
-      "category": "Retail Individual",
-      "times": 5.56
-     }
-    ],
-    "total": 8.7
-   },
-   "insights": {
-    "metrics": [
-     "FY26 income ₹489.8 Cr",
-     "PAT ₹70.3 Cr",
-     "PAT margin 13.0%",
-     "Income +32% YoY",
-     "PAT +45% YoY",
-     "Post-issue P/E 33.8x"
-    ],
-    "flags": [
-     {
-      "tone": "good",
-      "text": "Strong growth: income +32%, profit +45%"
-     },
-     {
-      "tone": "good",
-      "text": "Profit up 3 years in a row"
-     },
-     {
-      "tone": "good",
-      "text": "High ROE 37%"
-     }
-    ],
-    "partial": null
-   },
-   "business_news": [
-    {
-     "title": "Transline Technologies Showcases Security Solutions at GITEX GLOBAL 2026, One of the World's Largest Tech and AI Shows",
-     "source": "Republic World",
-     "date": "11 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaXZ1dUNCMks1eFBmbHowRWtESHRqMGdFcVkxeVVrVTMyLVJjRkttTkNqdl95eHZzQ1A2dVlCb2x5R0FjNnhlR3FSd0lXa1NPYUdoajdCVmVGbkx1MWZiQkxBLUY3VXJ3U1ZVWVczNmRSZkktVGdrYXRxQWJhWERSVUpQUnZWWlFLSHYweHlZNkRSMHUxUnFOWlVZT1B1Mmo4WlVKSmtGNGcxeU5ZcXhTYXFzUG5yaXRZM2xnMmltLWdmRHMycGYxYTNYT0lBbmpHMTJjd20xcjRpMlh5MzV4V2dZQThha00ybWR1VlhDWUlPamU5cGZ4aVZxVVJ4REx3ZF9vUkNIMGTSAY4CQVVfeXFMT3N5aGhfTmV3cHNsZVBLVmRXUVFZZ2EtZE82bnVUcTVadGQtdlRwZFZaVVlvSmY1Rk1ibnhlTDMyUzRYeGk4YW5XQmRpTmxQSVk1VURtaGFaanNDdU83MGVwaFhmaVBONFBFbHdBT0ZTNV92MG9UY3F5UVlmb2JWR2Fzc1dmUjlwbndxcHRBYk14YzlUbzZMX2dlU3ZYQy1kV19hQ0lxa1JuX0pwNDZHWW9oTlQyZVFDWnR4aW92X1RNaVJQVGw5UzU0SjRvY2lQQjU1eUJGd0F4YkR4c3JLVDV2TWtTMU51dGRyVVF4V19TekFrbHhtMWZubnNXRTNwdE5GeXlGNHVyWnh6X1dB?oc=5",
-     "tone": ""
-    }
-   ],
-   "news": [
-    {
-     "title": "Transline Technologies IPO Subscribed 3.3x on Day 2; NII Quota at 9.12x",
-     "source": "FlipItMoney",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnNCS0RGS19wTHd4N2s3VW8tNWJ1eWI5ZTA2YU1fMzZBVDRWbHVEOHZSVWZ2WWxkMzFsZVh0ekVJSDZPWHJkNUk5amEzUlZMVm1IYVBiLVM5eHNBZ3hlLVVrb0swdmdxTFd5ZVQ1SXZwVnVKNHE5S29uTTZ0QUVCYnlOT2Y3ay1ZVGpSNjBEcXJFSjcxelo3WjFkWQ?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Transline Technologies IPO booked 6x so far on Day 3. Check allotment date and other key details",
-     "source": "The Economic Times",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOM1p0a0NRQkR4V1VVbXN1WlNSZVJiSFY1ZzVUbXI4dlRiSWdyRVRIRHJjMzNuWXZnUFk0MllEUElVRmwtZFByZzZZM19wV2VkcllYaFFzaXlnVTgxd3pURmpVUk80QmtCN015YlQzS0ZJSzR1OGhYcnJpZmY0X0lCZmZrTGFhdGZjUWJSRlRVNC1MNFlzdW9WRC03d19Jdnh2VjRuT2s0Yk5vYlItY0hIbm41Qng5T0F2N1VmTE9zeE55ZTU3VjVDeno1X2t4cUJUVWdZaU96MldULTM4Ym84cFg4cWFDVHpvOV9tQ0hTZnA0QUZJb3lIVHprQdIBgAJBVV95cUxOSVBCelNWTkJfZ0JWWkNFZHNPVjlMdFR0T1pjMWh0RWNTNExTRDc3REo4MGxzU3hPY3RQZEVTa1VDNjhxVk1uSVRWUkQwSTFGek4yWnhjNU5JemZQUTBxRUVsTlAtMk45MWo0NGd1LXE2SlAtRU5FdmtqX0dxSWloeHNkcWw2QjJLTXdiV0JnNy1WLWpBZ0ptS2l5LVRDN0poTlhEOEtXSWVQT2hyQ2RnR09NanotSGFNN2xhRGlaYVBqbk1NbDRLbUQ4WXJoY3JfcmVkLVBmVmZqNm9HVjdvS3cxRjM2OXpBdHR4YkFvNlpsa3Y1ektzcEYyU1VSTUhi?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Transline Technologies IPO: Should investors bid on the final day? Anil Singhvi explains",
-     "source": "Zee Business",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29sTTlRTTQwZjFnRXBSX05rRWMtN1lBaVNoclFaNk1lUURRNlQ3SmlaTlpubWlXSl9GTGR2eVpLcEJHU2txUGlFdld2dEgzRmlXaEdOYXBMaG04YTZWUEhSaXdEb2dLblhGSGpaTE1lVVF6QUtxQjFOUldtMHczemJ1VXpSV0JDakh0U2NpUE9LalBmMm5BYUJPbDhNalNzcFJtMHhiaHpRMGRVN0VMZlR1bUlqUWc0OG1YNkh3MGJ3TUFUNmRLUVl2cnlmdw?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "transline technologies",
-   "stale": true
-  },
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
-   "name": "Shriram Food Industry",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "Mainboard",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Retail (Min)",
-    "lots": 1,
-    "shares": 260,
-    "amount": 14820.0
-   },
-   "financials": {
-    "periods": [
-     "30 Jun 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      831.59,
-      637.25,
-      410.88,
-      161.55
-     ],
-     "Total Income": [
-      508.22,
-      1375.62,
-      1370.71,
-      674.07
-     ],
-     "Profit After Tax": [
-      13.76,
-      32.35,
-      42.76,
-      14.48
-     ],
-     "EBITDA": [
-      22.68,
-      57.18,
-      73.55,
-      27.82
-     ],
-     "NET Worth": [
-      191.36,
-      177.45,
-      145.69,
-      102.96
-     ],
-     "Reserves and Surplus": [
-      106.95,
-      93.19,
-      121.64,
-      78.88
-     ],
-     "Total Borrowing": [
-      254.51,
-      162.83,
-      222.36,
-      24.03
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "Repayment and/or pre-payment, in full or part, of certain borrowings availed by Company from banks or financial institutions",
-     "amount_cr": 70.0
-    },
-    {
-     "object": "General Corporate Purposes",
-     "amount_cr": null
-    }
-   ],
-   "kpis": {
-    "ROE": "7.46%",
-    "ROCE": "5.45%",
-    "Debt/Equity": "1.33",
-    "RoNW": "7.46%",
-    "PAT Margin": "2.71%",
-    "EBITDA Margin": "4.47%",
-    "NAV": "22.78",
-    "P/B (x)": "2.50"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "3.85",
-     "post": "5.23"
-    },
-    "P/E (x)": {
-     "pre": "14.81",
-     "post": "10.9"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹478.80 Cr.",
-     "post": "₹599.64 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 0,
-    "May Apply": 0,
-    "Neutral": 0,
-    "Avoid": 0
-   },
-   "legal_name": "Shriram Food Industry Ltd.",
-   "about": [
-    "Incorporated on January 22, 2014, Shriram Food Industry Limited is primarily engaged in the export of rice to international markets through a business-to-business (B2B) model. The Company engaged in various sectors, including steel, scrap metal recycling, power generation, mineral exploration and food processing. The Company represents the Group's presence in the agri-commodity sector, with a focus on the rice industry. The Company's product portfolio includes Parboiled Rice, White Rice and 100% Broken Rice, along with by-products such as rejection rice and rice bran. Its business model combines manufacturing and trading activities. Under its trading operations, the Company procures fully processed rice from third-party suppliers and sells it directly to international customers. Under its manufacturing operations, it procures paddy and raw rice for further processing at its own facilities to meet customer-specific requirements relating to quality, grain size and packaging. The Company primarily exports rice in bulk under third-party labels and offers customised packaging solutions, including BOPP bags, metallic bags, jumbo bags, PP woven bags and sacks.",
-    "The Company operates two processing facilities: an integrated rice milling and processing facility in Nagpur, Maharashtra, and a rice processing facility in Kachchh, Gujarat. The Nagpur facility has an installed processing capacity of 1,63,200 metric tonnes per annum and storage capacity of 50,000 metric tonnes, supported by 23 dedicated silos. The Kachchh facility, which commenced commercial operations in FY26, has an installed processing capacity of 1,80,000 metric tonnes per annum. These facilities are equipped with processing and sorting machinery to undertake activities such as whitening, polishing, grading, destoning, colour sorting and packaging. The Company also operates an in-house laboratory at its Nagpur facility for quality monitoring and holds certifications and approvals including FSSAI, APEDA and HACCP. It has also received recognition as a Three Star Export House from the Government of India.",
-    "The Company has exported rice to more than 37 countries, with key markets across Asia, Africa, Russia and the Middle East. It procures raw materials through a network of more than 200 brokers and agents across major agricultural mandis in India, supporting its sourcing and procurement activities.",
-    "As of October 31, 2026, the Company had 163 employees."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Strategically Located Integrated Manufacturing Facilities.",
-     "Integrated Business Model Combining Trading and Manufacturing.",
-     "Third-Party Labelling Services for International Markets.",
-     "Long-Standing Customer Relationships.",
-     "Efficient Supply Chain and Procurement Network.",
-     "Established Export Track Record.",
-     "Diversified Rice Product Portfolio.",
-     "Quality Assurance and Processing Capabilities."
-    ]
-   },
-   "strengths": [
-    "Strategically Located Integrated Manufacturing Facilities.",
-    "Integrated Business Model Combining Trading and Manufacturing.",
-    "Third-Party Labelling Services for International Markets.",
-    "Long-Standing Customer Relationships.",
-    "Efficient Supply Chain and Procurement Network.",
-    "Established Export Track Record.",
-    "Diversified Rice Product Portfolio.",
-    "Quality Assurance and Processing Capabilities."
-   ],
-   "status": "open",
-   "day_label": "",
-   "subscription": {
-    "as_of": "Dec 30, 2026 10:34",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 15.85
-     },
-     {
-      "category": "Non Institutional",
-      "times": 15.24
-     },
-     {
-      "category": "Retail Individual",
-      "times": 2.96
-     },
-     {
-      "category": "Employee Reservations",
-      "times": 4.83
-     }
-    ],
-    "total": 6.64
-   },
-   "insights": {
-    "metrics": [
-     "FY26 income ₹1,375.6 Cr",
-     "PAT ₹32.4 Cr",
-     "PAT margin 2.7%",
-     "Income +0% YoY",
-     "PAT -24% YoY",
-     "Post-issue P/E 10.9x"
-    ],
-    "flags": [
-     {
-      "tone": "bad",
-      "text": "Profit fell 24% in FY26"
-     }
-    ],
-    "partial": "Period to 30 Jun 2026: income ₹508.2 Cr, PAT ₹13.8 Cr (part-year, not compared)"
-   },
-   "business_news": [],
-   "news": [
-    {
-     "title": "Shriram Food Industry IPO Subscription Status Day 3: Big Rush",
-     "source": "Flickonclick",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EMFVUcDRnbHhFeXNjZ2lqQXZWRFc3c3IxeG9mbHVGeFhTaFNTT0tPLUpwbUhnZWF4MlpFWHd3VEZhZlhhem9sWllNN1h1TVdKaDJacG8zcUU3SnlvbjdWLS1lTDQ1MmFrU0lkSjA4QTBPekt2c3FV?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Shriram Food Industry IPO sees 7.21x subscription on final day, led by NII, QIB",
-     "source": "FlipItMoney",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMkRGNHdUd3pZeFdLYkJ3b21OSl9sUVFBMlVxbzVudjhfS00zOVFRcThVLXZ5V19PZDZkZFItbnd0S1ZhbFFiMFVXODNMOVlFbkdaaVZVb3ZnZzJLNVhpSk1URmpFUm5uNFJtaG8zbEtmZEV4SC1NTjVvZTdseVh4cWQ3T1ZJVDRJRlFFVGVYNXI3dldTUmh6b2N4cS11NEgwZ0FMQVpn?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Nagpur Rice Exporter Shriram Food Industry Opens Rs 150 Crore IPO",
-     "source": "NUFFOODS Spectrum",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1pqNXFLdDJzdi1qSnBLY1hSOUJyVDZBNzktNGdLRnNUM0RreWh5Q0N0SFNOekZ5a200X1g5akdTWlpuMThCUl82Zk9TMFJaamFpWmkyUUZibTUwdXM0R0dGMHhsQ2NwVFlfYTgxVHppVk8waWtsY2g4ODBWc200cWJVQi0yY1hrSTN6RHlOVjh1U0lxSWEwWkJlVlRTSEE1cEJWNF8wbjNQRC1PWmNlN3V3?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "shriram food industry",
-   "stale": true
-  },
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
-   "name": "Oswal Cables",
-   "open_date": null,
-   "close_date": null,
-   "ipo_date_text": null,
-   "listing_date": null,
-   "face_value": null,
-   "issue_type": null,
-   "sale_type": null,
-   "listing_at": null,
-   "type": "Mainboard",
-   "lot_size": null,
-   "price_band": null,
-   "price_high": null,
-   "issue_size_cr": null,
-   "min_application": {
-    "label": "Retail (Min)",
-    "lots": 1,
-    "shares": 141,
-    "amount": 14946.0
-   },
-   "financials": {
-    "periods": [
-     "30 Sep 2026",
-     "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
-    ],
-    "rows": {
-     "Assets": [
-      806.8,
-      571.66,
-      342.5,
-      304.73
-     ],
-     "Total Income": [
-      657.11,
-      626.47,
-      638.9,
-      504.46
-     ],
-     "Profit After Tax": [
-      44.23,
-      28.93,
-      29.77,
-      26.74
-     ],
-     "EBITDA": [
-      67.42,
-      56.97,
-      53.63,
-      34.28
-     ],
-     "NET Worth": [
-      181.77,
-      137.45,
-      108.58,
-      78.95
-     ],
-     "Reserves and Surplus": [
-      87.27,
-      42.95,
-      90.58,
-      60.95
-     ],
-     "Total Borrowing": [
-      314.13,
-      233.32,
-      118.43,
-      104.34
-     ]
-    },
-    "unit": "Amount in ₹ Crore"
-   },
-   "objects": [
-    {
-     "object": "Funding capital expenditure requirements for setting up a new project",
-     "amount_cr": 178.74
-    },
-    {
-     "object": "Repayment/pre-payment, in part or full, of certain borrowings availed by Company",
-     "amount_cr": 48.0
-    },
-    {
-     "object": "General Corporate Purposes",
-     "amount_cr": null
-    }
-   ],
-   "kpis": {
-    "ROE": "24.33%",
-    "ROCE": "13.53%",
-    "Debt/Equity": "1.73",
-    "RoNW": "24.33%",
-    "PAT Margin": "6.73%",
-    "EBITDA Margin": "10.42%",
-    "NAV": "9.62",
-    "P/B (x)": "11.02"
-   },
-   "valuation": {
-    "EPS (₹)": {
-     "pre": "1.53",
-     "post": "4.07"
-    },
-    "P/E (x)": {
-     "pre": "69.28",
-     "post": "26.04"
-    },
-    "Market Cap at Offer Price": {
-     "pre": "₹2,003.40 Cr.",
-     "post": "₹2,303.40 Cr."
-    }
-   },
-   "reviews": {
-    "Subscribe": 3,
-    "May Apply": 0,
-    "Neutral": 3,
-    "Avoid": 0
-   },
-   "legal_name": "Oswal Cables Ltd.",
-   "about": [
-    "Incorporated on September 6, 1971, Oswal Cables Limited is an integrated manufacturer of high-voltage conductors and cables, catering to the energy transmission and distribution industry, renewable energy integration, railways and industrial applications. Its products are designed for voltage applications of up to 765 kV. The Company's product portfolio includes standard conductors, advanced conductors, aerial bunched cables, low-voltage energy cables, railway signalling cables, service drop cables and concentric cables. It manufactures conductors and cables of up to six cores, with sizes ranging from 1.5 sq. mm to 1,000 sq. mm. The Company also provides turnkey engineering, procurement and commissioning (EPC) solutions for transmission lines, substations, underground cabling and renewable energy evacuation projects.",
-    "The Company operates three manufacturing units: Jaipur Unit I at Bagru, Rajasthan; Medak Unit in Telangana; and Jaipur Unit II at Mahindra World City, Jaipur, which is under implementation. As of September 30, 2026, these units had an aggregate installed capacity of 28,200 KMPA for cables and 28,000 MTPA for conductors. The manufacturing facilities are equipped with machinery that supports multiple product categories and enables flexible production. The Company is also expanding its product portfolio and capacity through Jaipur Unit II, where it plans to manufacture medium- and low-voltage power cables, building wires and solar DC cables.",
-    "Oswal Cables commenced exports in 1992 and has supplied its products to 24 countries across five continents. Its products are also supplied across 20 states and union territories in India. The Company serves customers in the energy transmission and distribution industry and has obtained approvals from more than 50 customers. Its products comply with various domestic and international standards, including ASTM, BIS, BS, DIN and NFC. The Company also holds quality and management certifications, including ISO 9001:2015, ISO 14001:2015 and ISO 45001:2018 for its Jaipur Unit I.",
-    "The Company has also invested in renewable energy through four windmills with a combined capacity of 4 MW and two solar power plants with an aggregate capacity of 7.5 MW. It has additionally installed rooftop solar panels at its Jaipur manufacturing units to meet part of its energy requirements.",
-    "As of November 30, 2026, the Company had 202 employees and 438 contract labourers."
-   ],
-   "about_lists": {
-    "Competitive Strengths": [
-     "Comprehensive Product Portfolio.",
-     "Strong Manufacturing Capabilities.",
-     "High Entry Barriers and Customer Approvals.",
-     "Established Export Presence.",
-     "Long-standing Customer Relationships.",
-     "Diversified Business Applications.",
-     "Quality Certifications and Standards.",
-     "Focus on Renewable Energy and Sustainability.",
-     "Capacity Expansion and Growth Opportunities."
-    ]
-   },
-   "strengths": [
-    "Comprehensive Product Portfolio.",
-    "Strong Manufacturing Capabilities.",
-    "High Entry Barriers and Customer Approvals.",
-    "Established Export Presence.",
-    "Long-standing Customer Relationships.",
-    "Diversified Business Applications.",
-    "Quality Certifications and Standards.",
-    "Focus on Renewable Energy and Sustainability.",
-    "Capacity Expansion and Growth Opportunities."
-   ],
-   "status": "open",
-   "day_label": "",
-   "subscription": {
-    "as_of": "Dec 30, 2026 13:19",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 0.5
-     },
-     {
-      "category": "Non Institutional",
-      "times": 5.54
-     },
-     {
-      "category": "Retail Individual",
-      "times": 3.24
-     }
-    ],
-    "total": 2.95
-   },
-   "insights": {
-    "metrics": [
-     "FY26 income ₹626.5 Cr",
-     "PAT ₹28.9 Cr",
-     "PAT margin 6.7%",
-     "Income -2% YoY",
-     "PAT -3% YoY",
-     "Post-issue P/E 26.0x"
-    ],
-    "flags": [
-     {
-      "tone": "bad",
-      "text": "Profit fell 3% in FY26"
-     },
-     {
-      "tone": "warn",
-      "text": "Borrowing up 97% (debt > net worth)"
-     },
-     {
-      "tone": "good",
-      "text": "High ROE 24%"
-     },
-     {
-      "tone": "warn",
-      "text": "High debt/equity 1.73"
-     }
-    ],
-    "partial": "Period to 30 Sep 2026: income ₹657.1 Cr, PAT ₹44.2 Cr (part-year, not compared)"
-   },
-   "business_news": [],
-   "news": [
-    {
-     "title": "Oswal Cables IPO subscribed 3.84 times so far on Day 3; check allotment date and steps",
-     "source": "Upstox",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMVdYQ2hiQUF2azhaVWQtb2J3SVJqVkFVV2tNS1FGNkxsTjI4OUFOVUdSNkVLamZMYkc2NTdLb3ppOWw3ZzZWdGpzc1NVQ2NYTzF0Z2NvWXBkcFhiNko5NEJ5MjhYc3RVMGZGWEtFUHd6aFotQzk4emN1dWVMVVpmSER4djVidmpiXy1pZjl6T3lxcmU0V1lubWtzWEdTbzROQ3lKYkl4STFDQWdXZ2xlZzZSQWxEbHVPZEhHV3N3VExxS2w3blA2TU1Hb2tiX2E3QmZ6cFloVVM?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Oswal Cables IPO subscribed 2.29x on Day 3 as retail, NII investors lead demand",
-     "source": "FlipItMoney",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmFWNW4zR3ZwVkxyUm5YalZIWVBFSnZZOTBWU2lVUFJVWGlMWTZoU3UwVmU4R1FnVjdSLWZJMFc0Yzl2a1cyZGVzVXFQelVFckNUb3BKalBXV3o1c2tnZ002SU1DSmpoMHh1amxRY0NrMzNWalhEb0NQQ3diRTAtN1FFSXQ5R1F5VG5lSGxmekE1QU1uV0VLbVJTVWlJRE90endJTUNabw?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Oswal Cables IPO Day 2: Subscribed 2.16x; sHNI demand leads at 4.35x",
-     "source": "scanx.trade",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeFpMLVNfWUs4NmdzZmctNjRWQ1dWNW5aMGp4ZkY5a2RFeGRRVUpSR1Y1azRPY1l2UXM5dmtpaTNLdzhXTDQycFRUZ1RBSkxFSHBBOE9EbDdMdXhxY1ZvZmJ4aS1rS2htRVVpa2ZMbUdYVWE0N0dueF9UYlpKRTVsanpDS05GQV9fSHJtblZzV0puOWZjQ09DVkRISlNoZTd2bjE3RjI1dUpyWkZIYmZSUkFKbFN4bWxkdl9HZVd3c08wWm54QzRhZGhSUHdheTJjel9n?oc=5",
-     "tone": ""
-    }
-   ],
-   "key": "oswal cables",
-   "stale": true
-  },
-  {
-   "chittorgarh_url": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
-   "name": "Conceptia Technologies",
+   "chittorgarh_url": "https://www.chittorgarh.com/ipo/nexa-defence-ipo/3285/",
+   "name": "Nexa Defence (I)",
    "open_date": null,
    "close_date": null,
    "ipo_date_text": null,
@@ -669,204 +22,156 @@
    "min_application": {
     "label": "Individual investors (IND) (Min)",
     "lots": 2,
-    "shares": 3200,
-    "amount": 259200.0
+    "shares": 2000,
+    "amount": 250000.0
    },
    "financials": {
     "periods": [
-     "30 Jun 2026",
+     "30 Sep 2026",
      "31 Mar 2026",
-     "31 Mar 2025",
-     "31 Mar 2024"
+     "31 Mar 2025"
     ],
     "rows": {
      "Assets": [
-      42.9,
-      39.58,
-      35.46,
-      26.76
+      32.78,
+      16.39,
+      0.38
      ],
      "Total Income": [
-      16.31,
-      92.34,
-      63.44,
-      68.8
+      29.01,
+      53.45,
+      null
      ],
      "Profit After Tax": [
-      1.09,
-      6.03,
-      1.79,
-      3.13
+      4.58,
+      4.97,
+      -0.02
      ],
      "EBITDA": [
-      2.09,
-      10.18,
-      4.24,
-      5.95
+      6.58,
+      8.47,
+      2.65
      ],
      "NET Worth": [
-      22.39,
-      21.24,
-      15.41,
-      13.6
+      13.71,
+      7.59,
+      2.7
      ],
      "Reserves and Surplus": [
-      21.95,
-      20.8,
-      14.97,
-      13.16
+      4.98,
+      6.68,
+      -0.02
      ],
      "Total Borrowing": [
-      6.95,
-      4.3,
-      5.28,
-      2.45
+      7.6,
+      0.21,
+      null
      ]
     },
     "unit": "Amount in ₹ Crore"
    },
    "objects": [
     {
-     "object": "Funding working capital requirements of the company",
-     "amount_cr": 9.9
+     "object": "Funding working capital requirements of the Company",
+     "amount_cr": 27.7
     },
     {
-     "object": "Repayment/prepayment of all or certain of the borrowings availed of by the Company",
-     "amount_cr": 6.5
+     "object": "Funding Capital expenditure requirements for purchasing of machinery",
+     "amount_cr": 2.5
     },
     {
-     "object": "General Corporate Purposes",
+     "object": "General corporate purposes",
      "amount_cr": null
     }
    ],
    "kpis": {
-    "ROE": "5.00%",
-    "ROCE": "5.90%",
-    "Debt/Equity": "0.31",
-    "RoNW": "4.87%",
-    "PAT Margin": "6.80%",
-    "EBITDA Margin": "12.81%",
-    "NAV": "31.81",
-    "P/B (x)": "2.55"
+    "ROE": "33.41%",
+    "ROCE": "29.91%",
+    "Debt/Equity": "0.55",
+    "RoNW": "33.41%",
+    "PAT Margin": "9.34%",
+    "EBITDA Margin": "22.73%",
+    "NAV": "15.39",
+    "P/B (x)": "8.12"
    },
    "valuation": {
     "EPS (₹)": {
-     "pre": "8.57",
-     "post": "4.53"
+     "pre": "5.58",
+     "post": "7.47"
     },
     "P/E (x)": {
-     "pre": "9.45",
-     "post": "17.88"
+     "pre": "22.4",
+     "post": "16.73"
     },
     "Market Cap at Offer Price": {
-     "pre": "₹57.02 Cr.",
-     "post": "₹78.10 Cr."
+     "pre": "₹111.35 Cr.",
+     "post": "₹153.40 Cr."
     }
    },
    "reviews": {
     "Subscribe": 0,
     "May Apply": 0,
-    "Neutral": 1,
+    "Neutral": 0,
     "Avoid": 0
    },
-   "legal_name": "Conceptia Technologies Ltd.",
+   "legal_name": "Nexa Defence (I) Ltd.",
    "about": [
-    "Incorporated on June 17, 2004, Conceptia Technologies Limited is an engineering technology company with its foundation in naval architecture and marine engineering services. It provides engineering services, engineering software, digital solutions and skilled technical manpower to customers across the marine, shipbuilding, aerospace and defence, engineering, energy and manufacturing sectors. The Company operates through four specialised divisions: C-Marine, C-Konnect, C-MPower and CM Techno. C-Marine provides naval architecture, ship design, marine engineering, offshore engineering and shipyard consultancy services for commercial, defence, offshore and research vessels. C-Konnect operates as a value-added reseller and implementation partner for engineering software solutions, including SOLIDWORKS, SolidCAM, SIMULIA and DriveWorks, along with implementation, technical support and training services. C-MPower supplies skilled and semi-skilled manpower, including design engineers, welders, fitters, electricians, quality inspectors and safety officers, to shipyards and industrial projects. CM Techno provides mechanical and industrial engineering consultancy, including simulation, structural analysis, CFD-based analysis, re-engineering, retrofit engineering, plant design and 3D printing services.",
-    "The Company has also introduced its C-Soft division, which focuses on developing engineering software products. Its upcoming proprietary field-inspection software, VeriSure, is designed to digitise manual inspection workflows through a structured and traceable evaluation process. The Company is also developing software solutions for engineering inspection and engineering manual creation, while exploring the use of artificial intelligence and machine learning to improve engineering design processes. In addition, its C-Marine division offers specialised software products such as Paramarine, SeaWeigh and Ship Weight for naval architecture, vessel stability and ship weight management applications.",
-    "The Company serves customers across marine, shipbuilding, defence, manufacturing, industrial and academic sectors. It operates across multiple locations in India, including Bengaluru, Chennai, Kochi and Visakhapatnam, and seeks to serve customers in domestic and international markets. Its operations are supported by ISO 9001:2015 certification for the design, development and delivery of engineering services in CAD for marine applications. The Company is also a member of the Confederation of Indian Industry and the Indian Marine Designers Association, and is associated with TRACE International.",
-    "During Fiscal 2026, the Company recorded revenue from operations of ₹9,178.14 lakhs, representing a growth of 47.57% over the previous financial year. EBITDA stood at ₹1,018.46 lakhs, with an EBITDA margin of 11.03%, while profit after tax was ₹602.99 lakhs.",
-    "As of November 30, 2026, the Company had 230 on-roll employees across management, finance, administration, sales and marketing, and operations and execution."
+    "Incorporated on March 7, 2025, Nexa Defence (I) Limited. The Company is an engineering-driven manufacturing company engaged in the design, development, manufacturing, assembly, indigenisation, testing, supply and servicing of Ground Support Equipment (GSE), Test Rigs and Test Benches, and Test Equipment for the aerospace and defence sectors. Its product portfolio includes a diverse range of specialised equipment such as aircraft towbars, hydraulic servicing trolleys, ground power units, weapon loading and armament handling equipment, aircraft lifting jacks, aircraft recovery equipment, fuel consumption trolleys, hydraulic and fuel system test rigs, electrical test rigs, pitot-static test sets, pneumatic control panels and charging trolleys. In addition to manufacturing equipment, the Company provides maintenance and servicing support, including the supply of spare parts, repairs and replacement services.",
+    "The Company operates under B2B and B2C business models, catering to Maharatna Central Public Sector Enterprises under the Ministry of Defence, aerospace and defence companies, Air Force stations, the Indian Army, Indian Navy, Indian Coast Guard and defence research organisations. Its products are developed and manufactured through three models: Build-to-Print (BTP), Build-to-Specification (BTS) and Indigenisation. The Company operates two manufacturing facilities at Panvel and Belavali, Maharashtra, with an aggregate annualised installed manufacturing capacity of 240 units as of March 31, 2026. Its quality management and testing processes are supported by certifications including AS9100D, ISO 9001:2015 and DGAQA certification, along with in-house functional, performance, life cycle and durability testing facilities.",
+    "As of November 30, 2026, the Company had 163 employees across engineering, production, testing, quality control, sales, administration and management functions."
    ],
    "about_lists": {
     "Competitive Strengths": [
-     "Established Expertise in Marine and Naval Engineering.",
-     "Diversified Business Divisions.",
-     "Strong Engineering Software Portfolio.",
-     "Integrated Engineering and Technical Capabilities.",
-     "Established Relationships with Global Technology Partners.",
-     "Diversified Presence Across Industry Verticals.",
-     "Growing Order Book Across Business Divisions.",
-     "Focus on Innovation and Product Development.",
-     "Pan-India Operational Presence."
+     "In-house testing infrastructure and quality control processes.",
+     "Focus on indigenisation and alignment with government procurement policies.",
+     "Integrated design, engineering, manufacturing, testing and after-sales service capabilities.",
+     "Diverse product portfolio catering to aviation, aerospace and defence applications.",
+     "Technical expertise and industry entry barriers supported by specialised design, engineering, manufacturing and testing capabilities.",
+     "Established presence in the aviation and defence equipment industry, supported by industry experience and customer relationships."
     ]
    },
    "strengths": [
-    "Established Expertise in Marine and Naval Engineering.",
-    "Diversified Business Divisions.",
-    "Strong Engineering Software Portfolio.",
-    "Integrated Engineering and Technical Capabilities.",
-    "Established Relationships with Global Technology Partners.",
-    "Diversified Presence Across Industry Verticals.",
-    "Growing Order Book Across Business Divisions.",
-    "Focus on Innovation and Product Development.",
-    "Pan-India Operational Presence."
+    "In-house testing infrastructure and quality control processes.",
+    "Focus on indigenisation and alignment with government procurement policies.",
+    "Integrated design, engineering, manufacturing, testing and after-sales service capabilities.",
+    "Diverse product portfolio catering to aviation, aerospace and defence applications.",
+    "Technical expertise and industry entry barriers supported by specialised design, engineering, manufacturing and testing capabilities.",
+    "Established presence in the aviation and defence equipment industry, supported by industry experience and customer relationships."
    ],
-   "status": "open",
+   "status": "upcoming",
    "day_label": "",
-   "subscription": {
-    "as_of": "Dec 30, 2026 12:19",
-    "rows": [
-     {
-      "category": "Qualified Institutional",
-      "times": 29.13
-     },
-     {
-      "category": "Non Institutional",
-      "times": 827.21
-     },
-     {
-      "category": "Retail Individual",
-      "times": 541.56
-     }
-    ],
-    "total": 457.63
-   },
    "insights": {
     "metrics": [
-     "FY26 income ₹92.3 Cr",
-     "PAT ₹6.0 Cr",
-     "PAT margin 6.8%",
-     "Income +46% YoY",
-     "PAT +237% YoY",
-     "Post-issue P/E 17.9x"
+     "FY26 income ₹53.5 Cr",
+     "PAT ₹5.0 Cr",
+     "PAT margin 9.3%",
+     "Post-issue P/E 16.7x"
     ],
     "flags": [
      {
       "tone": "good",
-      "text": "Strong growth: income +46%, profit +237%"
+      "text": "Turned profitable in FY26"
+     },
+     {
+      "tone": "good",
+      "text": "High ROE 33%"
      }
     ],
-    "partial": "Period to 30 Jun 2026: income ₹16.3 Cr, PAT ₹1.1 Cr (part-year, not compared)"
+    "partial": "Period to 30 Sep 2026: income ₹29.0 Cr, PAT ₹4.6 Cr (part-year, not compared)"
    },
    "business_news": [],
    "news": [
     {
-     "title": "Conceptia Technologies IPO Subscription Status Day 3: Frenzy",
-     "source": "Flickonclick",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91cTFDTGN4Zk5XVWExSVNMR0g3QmxHX2tjQUEyaHlwWEtiaWZ6Qmk3cUR1Z2VNYk1QeWZIdDgxVHVoMlZxYmpUZ0t0RUtWS1ZCYXZfNkVLSEdZcVI1UHRzTlZMVnBDaGNJTlB3R2lNYW5odmhZdFMweW1ma2s?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Conceptia Technologies IPO Ends Today, Oversubscribed With 56 Crore Bids",
-     "source": "FlipItMoney",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd2ZiYmNkUzJRMkVMbUJ4NXowXzhSbjZsaDVHaEtqXzVveV9OUGxDeXRWcW1FcENXZVd3NWV1SXBOTVFXNERSamdJWldPX01qUkxnMElrS2NUblVnUHBvaTdIeUc3WHRoTzFoaXhJaURKcWN4aTVFVmVjaTFMaDA0VWNfUkNpbjVsZTJ6c3RHQU9naExvZXZwc0llbmlHNjA?oc=5",
-     "tone": ""
-    },
-    {
-     "title": "Conceptia Technologies IPO Day 2: Subscribed 374x; Retail demand surges to 455x",
-     "source": "scanx.trade",
-     "date": "30 Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdEI1UG1VLTFiUG9MZ0N3cV9xZ2dtZHAxMXFwTDJaZVZlaUtlLXFmdkhnek9VVFAwa2VHMkhqbDlQaGdxcmVtbFZvcmp1VUZ3Z25NZ09EVVk4UGluNlNtUUZ1MHVIZy1qNHdoUEVXUnpwSVpBQTNnektZV1VXRjV5WjZoR2JEdUZtVzc0LTZkMmZYejdHTWZwZklfRVdkaEdEVVd3a1ZZR3c2VnNSQXNpc0RMenVhTDNMTDVmd0o1MlJDdFdfa0hCUm5STWVYRXRNR3Z6M3VnS2U4bTA?oc=5",
+     "title": "Nexa Defence IPO 2026: Dates, Price Band and Review",
+     "source": "Univest",
+     "date": "31 Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qaGVoTW9Jel93UnRkd0RXSzNjeHpMWG91UmVQWGRIb0ZpY0hMMmxJaS1FOV9qVDFLcllnMnBhRmlDTWdrRFUyd2ZvR3BzVUZvR0twa1EyX0hlUEY1ejZXWlZHc1R3NW93REZXaW9nTF9fRXg2eTdV?oc=5",
      "tone": ""
     }
    ],
-   "key": "conceptia technologies",
-   "stale": true
+   "key": "nexa defence"
   }
  ],
- "upcoming": [],
  "market": {
   "performance": [
    {
@@ -2960,8 +2265,6 @@
  "warnings": [
   "Could not load IPOWatch GMP: no GMP rows found (layout change?). Showing last known GMP values.",
   "Chittorgarh Mainboard list page had no IPO links (layout change?)",
-  "Chittorgarh SME list page had no IPO links (layout change?)",
-  "Chittorgarh unavailable: showing the previous day's IPO list.",
   "Could not load Chittorgarh Mainboard performance tracker: no rows found (layout change?)",
   "Could not load Chittorgarh SME performance tracker: no rows found (layout change?)"
  ]
